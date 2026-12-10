@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T07:52:22.667Z",
+  "generatedAt": "2026-12-10T08:34:39.146Z",
   "items": [
     {
       "id": "9b53182092a9d9c2",
@@ -93,9 +93,10 @@
       "sourceName": "Anime Corner",
       "category": "anime",
       "lang": "en",
-      "weight": 0.8,
+      "weight": 1.15,
       "publishedAt": "2026-12-10T01:17:32.000Z",
-      "fetchedAt": "2026-12-10T07:34:45.526Z"
+      "fetchedAt": "2026-12-10T07:34:45.526Z",
+      "dupCount": 2
     },
     {
       "id": "557b76ef7f3f6d51",
@@ -131,9 +132,10 @@
       "sourceName": "Anime Corner",
       "category": "anime",
       "lang": "en",
-      "weight": 0.8,
+      "weight": 1.65,
       "publishedAt": "2026-12-09T23:07:51.000Z",
-      "fetchedAt": "2026-12-10T07:34:45.526Z"
+      "fetchedAt": "2026-12-10T07:34:45.526Z",
+      "dupCount": 3
     },
     {
       "id": "2ae0bf0ddcb1faaf",
@@ -245,9 +247,10 @@
       "sourceName": "Anime Corner",
       "category": "anime",
       "lang": "en",
-      "weight": 0.8,
+      "weight": 1.3,
       "publishedAt": "2026-12-09T09:43:42.000Z",
-      "fetchedAt": "2026-12-10T07:34:45.526Z"
+      "fetchedAt": "2026-12-10T07:34:45.526Z",
+      "dupCount": 2
     },
     {
       "id": "8f75c5690145f94b",
@@ -302,9 +305,10 @@
       "sourceName": "Anime Herald",
       "category": "anime",
       "lang": "en",
-      "weight": 0.7,
+      "weight": 0.95,
       "publishedAt": "2026-12-10T03:12:59.000Z",
-      "fetchedAt": "2026-12-10T07:34:49.924Z"
+      "fetchedAt": "2026-12-10T07:34:49.924Z",
+      "dupCount": 2
     },
     {
       "id": "31d0a4fe6a820460",
@@ -511,9 +515,10 @@
       "sourceName": "MyAnimeList News",
       "category": "anime",
       "lang": "en",
-      "weight": 0.8,
+      "weight": 1.3,
       "publishedAt": "2026-12-10T04:00:39.000Z",
-      "fetchedAt": "2026-12-10T07:34:47.431Z"
+      "fetchedAt": "2026-12-10T07:34:47.431Z",
+      "dupCount": 2
     },
     {
       "id": "cb45d41d94e085bf",
@@ -3523,130 +3528,1799 @@
       "hotValue": 312849,
       "publishedAt": "2026-12-10T07:52:02.820Z",
       "fetchedAt": "2026-12-10T07:52:02.820Z"
+    },
+    {
+      "id": "973759d354f3b135",
+      "title": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
+      "summary": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-10T07:51:26.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z",
+      "dupOf": "764d3f513fe7f0f3"
+    },
+    {
+      "id": "aa78d5add1258a0f",
+      "title": "Anjo the Mischievous Gal Manga Has Anime in the Works",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/anjo-the-mischievous-gal-manga-has-anime-in-the-works/.244639",
+      "summary": "Yūichi Katō's comedy about boy meets trendy, attractive gal in class",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Yūichi Katō's comedy about boy meets trendy, attractive gal in class"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-10T01:40:19.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "4491e03da6d4a2df",
+      "title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
+      "summary": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-10T01:14:34.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z",
+      "dupOf": "6d3d3e5581e2fcf7"
+    },
+    {
+      "id": "d2cd34e1804ee303",
+      "title": "Strategic Lovers Manga Ends with 13th Volume",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/strategic-lovers-manga-ends-with-13th-volume/.244635",
+      "summary": "Series debuted in 2021; 12th volume shipped on Wednesday",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Series debuted in 2021; 12th volume shipped on Wednesday"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T23:30:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "fed7b92c567376ce",
+      "title": "Daiju Yanauchi Launches New Gaaaaaap!!! Manga",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606",
+      "summary": "Gaaaaaap!!! debuts on December 9",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gaaaaaap!!! debuts on December 9"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "846724746ed91f96",
+      "title": "J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629",
+      "summary": "Also: A Wild Last Boss Appeared! , The Eternal Fool's Words of Wisdom",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Also: A Wild Last Boss Appeared! , The Eternal Fool's Words of Wisdom"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T21:30:34.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "32e9dd3c44fea7de",
+      "title": "L'Alliance New York's Animation First 2027 Fest Screens U.S. Premiere of A New Dawn Anime Film on February 6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/lalliance-new-york-animation-first-2027-fest-screens-u.s-premiere-of-a-new-dawn-anime-film-on-/.244630",
+      "summary": "Film screens subbed at Florence Gould Theater in New York",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Film screens subbed at Florence Gould Theater in New York"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T18:00:21.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "5dd078ec5a13b98e",
+      "title": "Magic Knight Rayearth Anime's 2nd Part Airs on January 6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626",
+      "summary": "1st part ended with 10th episode on Wednesday",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1st part ended with 10th episode on Wednesday"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T17:01:38.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "3daf80f53bad7417",
+      "title": "The Fable Season 2 Anime's Main Trailer Reveals Opening Theme Song",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616",
+      "summary": "Reol performs \"NOIR\" for January 9 series",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Reol performs \"NOIR\" for January 9 series"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T15:02:59.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "66f968a7a9c15dc9",
+      "title": "Live-Action Sonic the Hedgehog 4 Film's Trailer Introduces Amy, Metal Sonic",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623",
+      "summary": "Film opens on March 19",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Film opens on March 19"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T14:59:41.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "8b9e6db48cb5a996",
+      "title": "The Apothecary Diaries: The Late Lady's Treasure Film Screens in N. America on March 26",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
+      "summary": "English-subbed trailer streamed",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "English-subbed trailer streamed"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T14:49:10.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "76140e7694a15718",
+      "title": "Golden Kamuy Anime's Final Arc to Play in Japanese Theaters on March 26 Before TV Airing",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/golden-kamuy-anime-final-arc-to-play-in-japanese-theaters-on-march-26-before-tv-airing/.244621",
+      "summary": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T12:08:31.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "4977acafeb9962d1",
+      "title": "'Are You a Landmine, Chihara-san?' Anime Unveils New Video, More Cast, Theme Songs",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/are-you-a-landmine-chihara-san-anime-unveils-new-video-more-cast-theme-songs/.244620",
+      "summary": "Azusa Tachibana, Hiroki Yasumoto, Atsumi Tanezaki join cast of January 7 anime",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Azusa Tachibana, Hiroki Yasumoto, Atsumi Tanezaki join cast of January 7 anime"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T10:35:28.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z",
+      "dupOf": "904d1224ed212786"
+    },
+    {
+      "id": "2cdcd42c2adac74e",
+      "title": "Live-Action I'm Kodama Kawashiri Series Unveils Theme Song Artist",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-im-kodama-kawashiri-series-unveils-theme-song-artist/.244618",
+      "summary": "Protagonist Kanna Hashimoto also performs theme song \"Hare Tokidoki Nonbiri\"",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Protagonist Kanna Hashimoto also performs theme song \"Hare Tokidoki Nonbiri\""
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T10:16:33.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "9b33d7c99235d0eb",
+      "title": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/sss-class-revival-hunter-anime-new-video-unveils-more-staff-opening-song-january-6-debut/.244619",
+      "summary": "THE JET BOY BANGERZ perform \"FEEL ALIVE\" opening",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "THE JET BOY BANGERZ perform \"FEEL ALIVE\" opening"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T09:53:11.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "a50aa77f87399d61",
+      "title": "P.A. Works' Shirobako Anime Gets Live-Action Film Next Spring",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615",
+      "summary": "Anime's Michiko Yokote pens film's script, Atsuhiro Yamada helms film",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime's Michiko Yokote pens film's script, Atsuhiro Yamada helms film"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T06:56:53.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "935b73ce0a694730",
+      "title": "Kono Manga ga Sugoi! Editors Unveil Top 2027 Manga",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/kono-manga-ga-sugoi-editors-unveil-top-2027-manga/.244614",
+      "summary": "Nan Nanga's Room 999 , Fumi Yoshinaga's Talent top male, female readers lists",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nan Nanga's Room 999 , Fumi Yoshinaga's Talent top male, female readers lists"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T06:30:23.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "95bea420b3ee5c02",
+      "title": "Shinovi Nexus: Senran Kagura Game Launches on December 1 After Delay",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/shinovi-nexus-senran-kagura-game-launches-on-december-1-after-delay/.244569",
+      "summary": "Game launches for iOS, Android, PC via DMM Games",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Game launches for iOS, Android, PC via DMM Games"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T05:57:51.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "5d797cea43d1f74c",
+      "title": "The Seven Deadly Sins: Four Knights of the Apocalypse Manga to Enter Final Arc",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608",
+      "summary": "Sequel series teases start of final arc on December 23",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sequel series teases start of final arc on December 23"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T01:38:53.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "fa8c8133fba3bd15",
+      "title": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
+      "summary": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-09T01:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.569Z"
+    },
+    {
+      "id": "ca4c0dd4a18d2b36",
+      "title": "Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part II",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-ii/.244625",
+      "summary": "Creators, artists, fans come together for their farewells",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Creators, artists, fans come together for their farewells"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.587Z"
+    },
+    {
+      "id": "cd3fd3be63f1a4a0",
+      "title": "Even the Student Council Has Its Holes! ‒ Episode 9",
+      "url": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-9/.244637",
+      "summary": "This is not a random, stereotypical outing; the zoo aligns with Komaro's interests, making this slice of life more engaging.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "This is not a random, stereotypical outing; the zoo aligns with Komaro's interests, making this slice of life more engaging."
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-10T00:30:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.587Z"
+    },
+    {
+      "id": "5c014df1b337b853",
+      "title": "Hirayasumi Volumes 1-3 Manga Review",
+      "url": "https://www.animenewsnetwork.com/review/hirayasumi/volumes-1-3/.244212",
+      "summary": "Life is often best appreciated in moments when we stop to slow down, and Hirayasumi is a story all about taking it as it comes.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Life is often best appreciated in moments when we stop to slow down, and Hirayasumi is a story all about taking it as it comes."
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.587Z"
+    },
+    {
+      "id": "035e3288184581ea",
+      "title": "Nia Liston: The Merciless Maiden ‒ Episode 10",
+      "url": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-10/.244609",
+      "summary": "Even if this episode had adult characters being just a little too sexually verbose around children for my liking, it’s still setting up some really interesting television.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Even if this episode had adult characters being just a little too sexually verbose around children for my liking, it’s still setting up some really interesting television."
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-09T13:30:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:33.587Z"
+    },
+    {
+      "id": "9a5af751601cbd73",
+      "title": "Season 2 | E22 - Dungeon Attack - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTTRQQ0paUjg3SG5tMGxJWEY1b3gwdFFkNUdwdnNlNDhNZWI0VXlMUllEOVN5Z0RsRWs5bFAwUlFFcVM0NjNaSExuU19fZk1YU3pfVFhDWVdCdjNYSG5WaVN0cERNOHlFSnkwVlJWQzM?oc=5",
+      "summary": "Season 2 | E22 - Dungeon Attack Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 2 | E22 - Dungeon Attack Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T23:13:08.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "98a2da4f780ec6b1",
+      "title": "The Apothecary Diaries: The Late Lady's Treasure Anime Movie Worldwide Release Dates Announced - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWJOTmZkRWU2bzVUdzV0WTlEUksxbks0TTVoTXo2Y3NZck9jYm5QbWt4M3pKb00xb2kxVEdUQmo2dUx5U0huQ1F5MGNrYVhZcW1kdzlZM2dRTEhpWHFfeTZyeF9hdnRYQ3RjZktoRDItZXBEMHZENXVMVzkxNGQ2QXZSVmhZSHQya1FRV3NDUXVaOS1hU3h4akd4dk01QzRGa0tnWHdPVkRsamp2VU4yVG1IVFhpQjRxUnBOYW5oUUIyVjFIajRoTGpPY2hMcENZUGFWS0lB?oc=5",
+      "summary": "The Apothecary Diaries: The Late Lady's Treasure Anime Movie Worldwide Release Dates Announced Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Apothecary Diaries: The Late Lady's Treasure Anime Movie Worldwide Release Dates Announced Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "fcb9f642c4493ea4",
+      "title": "Season 1 | E10 - Episode 10 - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Nm9DNUJZbHdrbmg2bzBOdnRER0VtcGFITXh5M1IySGFuU1U3aGdlelhxN0VEQ0ZnaHJGcmZRWTdINUJPZDNXc05YSWdSQkRKeFV3dkVFX1NIQ3lRYlEzSjFPU2NEWGdFNXdZ?oc=5",
+      "summary": "Season 1 | E10 - Episode 10 Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E10 - Episode 10 Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T19:01:48.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "0ff10426f26c3188",
+      "title": "Season 2 | E10 - Welcome and Rejection - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zbGxrYTRmTjVoTjE5THJzNncxaHB4aHRJZUhyM0ZYdXVvZnk3dGt6amE3OUxTT2FrMjBHNFp1LWl1cTN1Uk1tcFoyX3BGZExQLW83dkNyMHIxTEh5bXRjU2FCMmRoSFFheXdRQ05sQ2JqQVJxdEZOZTh3?oc=5",
+      "summary": "Season 2 | E10 - Welcome and Rejection Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 2 | E10 - Welcome and Rejection Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T19:15:56.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "4102fb28607c198a",
+      "title": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnYwalJZaGhITU14aFM2SGIyemxNaFFzMTZHSDZ1MVdscGIySk12V0RScjNGWUx2R3FLSkUzRWxUTGFUQm1QVEw3ZnBic1B3V3p1aktsOV85dUVfU1paQjlOd3htUnMtZmxuamZ6eS1mWnRfWk8xTWtwRzBubkpOaTJycnB1R0dhVnRkT0lfbzQ0T1RyeHNsN0JmSUFSZUdVeVB1NXpGSXh3dloz?oc=5",
+      "summary": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T23:37:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z",
+      "dupOf": "6d3d3e5581e2fcf7"
+    },
+    {
+      "id": "68e3a816ff341f78",
+      "title": "Season 1 | E10 - Episode 10: A Witch and a Knight's Long Night - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3lRSURXdHlfX1ZObE02RjZ1WjcwTF91ZkNHQlJMM0VxNFdVc0ZnWE1DNzdaUzNDQkFLZGNuLTB1eUxOWG9VQ3hRVlgwVWpLcnUycVpQQlpWeU9HelUxOHByZjh3dzNneWlKQTFtMEthNlZocWx2ZWZNUE5kZkQ1dkwwMndVX1VWTUMwcnVqN1EtMjc3UXdj?oc=5",
+      "summary": "Season 1 | E10 - Episode 10: A Witch and a Knight's Long Night Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E10 - Episode 10: A Witch and a Knight's Long Night Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-07T13:03:39.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "928c2af3e7e68ed5",
+      "title": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project with Teaser Trailer - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY25GZFZVODBfc1pDbHZjNHZTMTliTGU2TUVOQV84b0hZSExDQTh1dG5WZ0pQTXBrUGlXNDNiUDlyRE5nNWpWR0xxRk1uQmx3T2lpM0tMTHNTenlUOUdDRXltRmNXNi1mUmR6Z0J5Vm5tTGViTkdBOUt2X1JKMkRHeGZ4bDQ1QkU5SERHSUxhV0xuMUt4VV9uemdnUGhpV3pCZFpMa0tqWjJOYmtoTXRCSVo4RDVvX002ekRaRw?oc=5",
+      "summary": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project with Teaser Trailer Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project with Teaser Trailer Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T02:02:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z",
+      "dupOf": "2e0446a6ebc09e08"
+    },
+    {
+      "id": "878a09ee3517cc10",
+      "title": "Watch Huo Wang - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13ZnlKODF1RV9SLXNtS2VnTnBXdnRXck5RSDdxTERucTVXRW5ERE5pZ3NlSUwwU3R0NzFZNkFrV3p3am54M29yUjRRaHdvbkIyOFRDZzR3bnhGRUxWQ3NkUHBoQmM?oc=5",
+      "summary": "Watch Huo Wang Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Watch Huo Wang Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T11:38:29.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "bbaefe7fdb1ca061",
+      "title": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG9VZ3VUS1YxTllNTVhmeXZKOWVfc3RSQUZUZHZ5Ry1veEhVTm1aa2hBbXYzcWxDMy1pSm9Qd0lhUW1VMEJkSFU0WXgtS0NiSUZTU3VYZTJRVkNqNUp6eERGbi1EY0RTMHBSRlhoSlIzT0JlaDhEeWRyV2pYbGltNHdOMnBfa1QxUkMwdS1RODAxUTVvanhTZGZZVEJaOVZrbDh4N053T2tvdTkyLVhaa3lLdTNNZw?oc=5",
+      "summary": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T11:54:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "ce8bee9ec50dd4c0",
+      "title": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5",
+      "summary": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T01:15:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.200Z"
+    },
+    {
+      "id": "17573097a3e2e279",
+      "title": "Chiikawa the Movie: The Secret of the Mermaid Island Anime Film Selected for International Film Festival Rotterdam - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNckUtQ3hBWURINTF2Y2Vqc3FSTnk0WHUzdS1kaWJnMGowTk1lSUxNSXFOWWlSMWtfbVdrTlphT1pYNVB1NkdmR2oyM1hwcVlxQjBhSmc5blJscUpYMF9CQ2hZeFdwOUc1S3JObDJCa0pmWXd2ZGVXRUIyZEVIem9vN2JZS1QxeFNMV0NieWdBa1pyZjVMZjdKN0dJNHN1YWtuN2g1TFV3c0MtS25hQ1JyUEdEZUhpeHNZY1VxYWh4V2JqUlZ5Y3R0T1ktNFFLZkZ3N0tNMHNNS0tUQUg5aG9KOUF2eFc4QQ?oc=5",
+      "summary": "Chiikawa the Movie: The Secret of the Mermaid Island Anime Film Selected for International Film Festival Rotterdam Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chiikawa the Movie: The Secret of the Mermaid Island Anime Film Selected for International Film Festival Rotterdam Crunchyroll"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T04:19:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "01c22e4e01223d70",
+      "title": "Chatting About Cute Things With Author Tsutomu - Anime Herald",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXhia2xrZnpiRVFuRUlHdWZKYXFTdkxBbGZENDFma0RINGllMnhweVAyM3lBUVZEZk9SWDVaQlVCYkVYa3I0aTFqbmpTcTRVZWR5TkxMNVRxamU1LWhOWWVtUjk2M1J6OGdBUzM0T0NxLURfWmtUNDFzMTdaSUNqYV84Mmk3TUtFenc?oc=5",
+      "summary": "Chatting About Cute Things With Author Tsutomu Anime Herald",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chatting About Cute Things With Author Tsutomu Anime Herald"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T03:12:59.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z",
+      "dupOf": "e3224b2d8da08f0f"
+    },
+    {
+      "id": "0350d643dc6ce365",
+      "title": "Anime Pixel Legends Codes (December 2026) - IGN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5",
+      "summary": "Anime Pixel Legends Codes (December 2026) IGN",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Pixel Legends Codes (December 2026) IGN"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T01:19:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "9e131f9e7e21b980",
+      "title": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project - JoJo's Bizarre Encyclopedia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3VqdWQ4Mi04bzF5dm9jZjVtQktkUXh1UHhvaTJlcVJvclJZcURZZW5Ya0RISW85S001TmgyWXQtcEhpVWlzTkdkNEkyNlZwRTlUU0JrdDV4V1Y2bFBCXzdTQ08zZ0dpZTNlZzV6cVpGVGgxelJHVzBrZXVSVktCZ2JFMjZRQ013cDlnSHhhTHBIX0pyNVRWLVhYR0JZZw?oc=5",
+      "summary": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project JoJo's Bizarre Encyclopedia",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project JoJo's Bizarre Encyclopedia"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T01:43:46.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "1fad4114083029f6",
+      "title": "5 Best Anime That Ended Before 2000, Ranked - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maXQxUmJubnJ2bTZocDJZd2VqNTQyVEZJZlgtSy1Wbm0tUHhtdW5NdWYyR1BNT0ZuU1RBNnF6NDZsMDZkSGxCemZMbFlyTXBvTkF4ay1ZcU9PUEFnUnZRRm9YNXp6UjdSZGNJTw?oc=5",
+      "summary": "5 Best Anime That Ended Before 2000, Ranked Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "5 Best Anime That Ended Before 2000, Ranked Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T02:15:12.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "405c42cef3792e30",
+      "title": "Anime Has A Gender Reveal Problem - Gaysi Family",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51M254SzVtSjUxaDU5TGFodFBHR1dKUm80cDRPYmtjbXY3U3V1eDFiOC10TVVvUjhhcV80N3RfVlNINTlNX3hVZXlFNHR4VVJFRVNfR1RRYWFadnVaVF9wNGtPWDdOWW45Q3RGelBBSDAzQVRT?oc=5",
+      "summary": "Anime Has A Gender Reveal Problem Gaysi Family",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Has A Gender Reveal Problem Gaysi Family"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T08:32:26.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "21499798a517bcfa",
+      "title": "Keroro☆ Anime Releases Cour 2 Announcement Video featuring Oisicle Melonpan Ending Song - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Xc0h4TGp0ejBOLVllQTFwckJwOEgyMi1uUGMzcGRjV3dkeWNTVkpDXzk3c2FTX2FRUlR4c2FGWnhmdDcyd2Z0ckxmWmF6cHpRa2ZHMDM1NHFqd25nV0ZqVnNR?oc=5",
+      "summary": "Keroro☆ Anime Releases Cour 2 Announcement Video featuring Oisicle Melonpan Ending Song IMDb",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Keroro☆ Anime Releases Cour 2 Announcement Video featuring Oisicle Melonpan Ending Song IMDb"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-10T07:39:45.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "ba0ba6dcbe99b9fe",
+      "title": "Soul King Guide - Stats and How to Get - IGN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0l3Rl9MYzRRdWVvejNoRVhXY2dxSmx0ZlM3LWphUXpzd250SE5XemhadU5BZ2VUS1lEVkNTaHhvV2paZ0t2bVZhRGVDbG5oQmJEV0lLRERUWXZtUFpFMWFRU3hGQnF2bXVfTFRzWHZHM1FuRXF2ZzkwZm5DSlFqNC1QRUZRTWtabDRESVZvZmstWk0xZFE?oc=5",
+      "summary": "Soul King Guide - Stats and How to Get IGN",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Soul King Guide - Stats and How to Get IGN"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-09T23:01:17.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.259Z"
+    },
+    {
+      "id": "9ed029fd9bc10fdf",
+      "title": "昼はレコード店を経営し，夜は夢の世界を冒険する。リズムADV＆経営シム「ミスター・レコード」，2027年3月25日に発売予定",
+      "url": "https://www.4gamer.net/games/048/G104865/20261210030",
+      "summary": "リズムADV＆経営シム「ミスター・レコード」の発売日が2027年3月25日に決定した。本作では，昼はレコード店を経営し，夜は音楽のリズムに合わせて夢の世界を冒険しながら，主人公の人生をひも解いていく。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "リズムADV＆経営シム「ミスター・レコード」の発売日が2027年3月25日に決定した。本作では，昼はレコード店を経営し，夜は音楽のリズムに合わせて夢の世界を冒険しながら，主人公の人生をひも解いていく。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-10T08:23:34.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.055Z"
+    },
+    {
+      "id": "2a1b953bae96c8dd",
+      "title": "『Path of Exile 2』大型アプデ1.0では「アイテム名だけ英語、UIは日本語」の設定が追加へ。あえて“英語のまま”にできる、嬉しい新機能",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483947",
+      "summary": "Grinding Gear Gamesは12月10日、『Path of Exile 2』の大型アップデート1.0にて追加される新機能を発表した。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483947-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483947-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Grinding Gear Gamesは12月10日、『Path of Exile 2』の大型アップデート1.0にて追加される新機能を発表した。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:26:38.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.488Z"
+    },
+    {
+      "id": "2a1b953aae96c8dc",
+      "title": "『東方紅魔郷：New Classic』“原作より難しかった”十六夜咲夜の「操りドール」「殺人ドール」がアプデで修正。時間加速は意図しない挙動だったとして",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483946",
+      "summary": "サークル上海アリスRepriseは12月10日、『東方紅魔郷：New Classic ～ the Embodiment of Scarlet Devil.』にてアップデートを配信した。十六夜咲夜のスペルカード「操りドール」および「殺人ドール」については意図しない挙動をしていたとして、修正されている。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483946-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483946-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "サークル上海アリスRepriseは12月10日、『東方紅魔郷：New Classic ～ the Embodiment of Scarlet Devil.』にてアップデートを配信した。十六夜咲夜のスペルカード「操りドール」および「殺人ドール」については意図しない挙動をしていたとして、修正されている。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:12:32.000Z",
+      "fetchedAt": "2026-12-10T08:34:34.488Z"
+    },
+    {
+      "id": "cc67b0388a99f79a",
+      "title": "ボリュームが凄い！『勝利の女神：NIKKE』より「エレグ」が1/4スケールフィギュア化、表情・前髪パーツで好みのディスプレイ",
+      "url": "https://www.inside-games.jp/article/2026/12/10/192434.html",
+      "summary": "「エレグ」1/4スケールフィギュアが予約受付実施！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1818653.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「エレグ」1/4スケールフィギュアが予約受付実施！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1818653.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:30:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "ca1287978844cef9",
+      "title": "『ドラクエ』バッグシリーズ第2弾！スライムやドット絵の総柄デザイン4種が素敵―オンライン販売も",
+      "url": "https://www.inside-games.jp/article/2026/12/10/192433.html",
+      "summary": "『ドラゴンクエスト』のバッグシリーズ第2弾が登場！サックスバーグループ一部店舗にて2026年12月11日10時発売。同日12時よりオンライン販売も。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1816291.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『ドラゴンクエスト』のバッグシリーズ第2弾が登場！サックスバーグループ一部店舗にて2026年12月11日10時発売。同日12時よりオンライン販売も。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1816291.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:10:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "c7bd5ef685efa658",
+      "title": "あまりにもニッチ！歴代「ゴジラ」の“背びれ”が手のひらサイズでカプセルトイ化―初代やシン、-1.0まで全6種",
+      "url": "https://www.inside-games.jp/article/2026/12/10/192432.html",
+      "summary": "カプセルトイ「ゴジラ パーツコレクション 背びれ」が2026年12月下旬より順次発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1818730.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "カプセルトイ「ゴジラ パーツコレクション 背びれ」が2026年12月下旬より順次発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1818730.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:05:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "c5683655839a7db7",
+      "title": "必須条件は「1967年4月1日以前に生まれた方」…シニアeスポーツチーム「MATAGI SNIPERS」が格ゲー部門を設立！目標は「EVO Japan」出場",
+      "url": "https://www.inside-games.jp/article/2026/12/10/192431.html",
+      "summary": "シニアeスポーツチーム「MATAGI SNIPERS」に格闘ゲーム部門が設立され、「EVO」「EVO Japan」など国内外の大型大会出場・優勝を目指す60歳以上のプロ志望選手の募集が始まりました。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1818713.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "シニアeスポーツチーム「MATAGI SNIPERS」に格闘ゲーム部門が設立され、「EVO」「EVO Japan」など国内外の大型大会出場・優勝を目指す60歳以上のプロ志望選手の募集が始まりました。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1818713.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-10T08:00:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "016bd5fdfe5cbbdf",
+      "title": "「ゴジラ」どの年代の“背びれ”か分かる…!? 1954年～2023年まで全6種！手のひらサイズで立体化したボールチェーン付きコレクション登場",
+      "url": "https://animeanime.jp/article/2026/12/10/105515.html",
+      "summary": "映画最新作『ゴジラ-0.0』が興行収入40億円を突破し注目を集める「ゴジラ」のカプセルトイ新商品として、歴代ゴジラの背びれを手のひらサイズで立体化した「ゴジラ パーツコレクション 背びれ」が登場。2026年12月下旬より順次、全国のカプセルトイ自販機コーナーにて発売されることがわかった。",
+      "cover": "https://animeanime.jp/imgs/rss/966090.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "映画最新作『ゴジラ-0.0』が興行収入40億円を突破し注目を集める「ゴジラ」のカプセルトイ新商品として、歴代ゴジラの背びれを手のひらサイズで立体化した「ゴジラ パーツコレクション 背びれ」が登場。2026年12月下旬より順次、全国のカプセルトイ自販機コーナーにて発売されることがわかった。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/966090.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:15:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:36.200Z"
+    },
+    {
+      "id": "ff16ad5cfc07933e",
+      "title": "世界限定500本!! スヌーピーが水辺の冒険へ！「PEANUTS」×「SPINNAKER」のコラボ腕時計が登場",
+      "url": "https://animeanime.jp/article/2026/12/10/105514.html",
+      "summary": "スヌーピーがスノーケリングやダイビング、スキューバ、サーフィンに挑戦する姿をデザインしたコラボダイバーズウォッチが登場。2026年12月10日（木）より予約受付中だ。",
+      "cover": "https://animeanime.jp/imgs/rss/965975.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "スヌーピーがスノーケリングやダイビング、スキューバ、サーフィンに挑戦する姿をデザインしたコラボダイバーズウォッチが登場。2026年12月10日（木）より予約受付中だ。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/965975.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:00:03.000Z",
+      "fetchedAt": "2026-12-10T08:34:36.200Z"
+    },
+    {
+      "id": "259da93383bc6495",
+      "title": "大理寺日志 第三季",
+      "url": "https://bgm.tv/subject/449346",
+      "cover": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
+          "alt": "大理寺日志 第三季"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 6.2,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "282787b98646431b",
+      "title": "狂王 第2季",
+      "url": "https://bgm.tv/subject/576783",
+      "cover": "http://lain.bgm.tv/pic/cover/l/c8/1a/576783_a355J.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/c8/1a/576783_a355J.jpg",
+          "alt": "狂王 第2季"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 3,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2827fe348646b996",
+      "title": "仙逆剧场版 弑仙之战",
+      "url": "https://bgm.tv/subject/577237",
+      "cover": "http://lain.bgm.tv/pic/cover/l/33/a4/577237_F15fl.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/33/a4/577237_F15fl.jpg",
+          "alt": "仙逆剧场版 弑仙之战"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 6,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "28486590866720f2",
+      "title": "铁旅！meet with 铁道少女",
+      "url": "https://bgm.tv/subject/590553",
+      "cover": "http://lain.bgm.tv/pic/cover/l/b6/e8/590553_Xz5PO.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/b6/e8/590553_Xz5PO.jpg",
+          "alt": "铁旅！meet with 铁道少女"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 5.6,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2a1fef11883eaa73",
+      "title": "FX战士久留美",
+      "url": "https://bgm.tv/subject/622288",
+      "cover": "http://lain.bgm.tv/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/d3/99/622288_nmbC3.jpg",
+          "alt": "FX战士久留美"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 6.7,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2a57517388760cd5",
+      "title": "冰剑的魔术师将要统一世界 第二季",
+      "url": "https://bgm.tv/subject/654294",
+      "cover": "http://lain.bgm.tv/pic/cover/l/ec/2f/654294_ckrD9.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/ec/2f/654294_ckrD9.jpg",
+          "alt": "冰剑的魔术师将要统一世界 第二季"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 5.4,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2a69fa928888b5f4",
+      "title": "冰之城墙 第二季",
+      "url": "https://bgm.tv/subject/665390",
+      "cover": "http://lain.bgm.tv/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/e4/41/665390_UCHPM.jpg",
+          "alt": "冰之城墙 第二季"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 7.5,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2c4fc8e68a6e8448",
+      "title": "ちょこっとヤバシティ",
+      "url": "https://bgm.tv/subject/700127",
+      "cover": "http://lain.bgm.tv/pic/cover/l/e4/11/700127_gLl6x.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/e4/11/700127_gLl6x.jpg",
+          "alt": "ちょこっとヤバシティ"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2c5214118a70cf73",
+      "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
+      "url": "https://bgm.tv/subject/704737",
+      "cover": "http://lain.bgm.tv/pic/cover/l/7d/06/704737_iWzS7.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/7d/06/704737_iWzS7.jpg",
+          "alt": "シルバニアファミリー フレアのカラフル・エブリデイ"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 5,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2c52a9928a7164f4",
+      "title": "熊出没之神奇宝物 第二季",
+      "url": "https://bgm.tv/subject/705980",
+      "cover": "http://lain.bgm.tv/pic/cover/l/83/75/705980_zVjkX.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/83/75/705980_zVjkX.jpg",
+          "alt": "熊出没之神奇宝物 第二季"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 7.2,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2c654e398a84099b",
+      "title": "乱世千金倪亚‧利斯顿 迷你动画",
+      "url": "https://bgm.tv/subject/716967",
+      "cover": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+          "alt": "乱世千金倪亚‧利斯顿 迷你动画"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 6,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "2c88d0b08aa78c12",
+      "title": "Pupstruction Season 3",
+      "url": "https://bgm.tv/subject/735156",
+      "cover": "http://lain.bgm.tv/pic/cover/l/b1/6c/735156_4jyaY.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "http://lain.bgm.tv/pic/cover/l/b1/6c/735156_4jyaY.jpg",
+          "alt": "Pupstruction Season 3"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bangumi-calendar",
+      "sourceName": "Bangumi 每日放送",
+      "category": "anime",
+      "lang": "zh",
+      "weight": 0.6,
+      "publishedAt": "2026-12-10T08:34:38.222Z",
+      "fetchedAt": "2026-12-10T08:34:38.222Z"
+    },
+    {
+      "id": "77a409c77f5bd769",
+      "title": "UP主把考研老师做进恋爱游戏",
+      "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8A%8A%E8%80%83%E7%A0%94%E8%80%81%E5%B8%88%E5%81%9A%E8%BF%9B%E6%81%8B%E7%88%B1%E6%B8%B8%E6%88%8F",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "29c615d9d753d7fb",
+      "title": "谷歌AI攻克数学难题展现何种能力",
+      "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "dc88776da24a3d8f",
+      "title": "黎曼猜想证明对现有数学框架的影响",
+      "url": "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E8%AF%81%E6%98%8E%E5%AF%B9%E7%8E%B0%E6%9C%89%E6%95%B0%E5%AD%A6%E6%A1%86%E6%9E%B6%E7%9A%84%E5%BD%B1%E5%93%8D",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "b6c1450447bf0ce6",
+      "title": "沪渝蓉高铁崇太长江隧道今日贯通",
+      "url": "https://search.bilibili.com/all?keyword=%E6%B2%AA%E6%B8%9D%E8%93%89%E9%AB%98%E9%93%81%E5%B4%87%E5%A4%AA%E9%95%BF%E6%B1%9F%E9%9A%A7%E9%81%93%E4%BB%8A%E6%97%A5%E8%B4%AF%E9%80%9A",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "56bb4a69544e1c0b",
+      "title": "促就业行动重点为何落在服务业",
+      "url": "https://search.bilibili.com/all?keyword=%E4%BF%83%E5%B0%B1%E4%B8%9A%E8%A1%8C%E5%8A%A8%E9%87%8D%E7%82%B9%E4%B8%BA%E4%BD%95%E8%90%BD%E5%9C%A8%E6%9C%8D%E5%8A%A1%E4%B8%9A",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "f0635ca8cec3f78a",
+      "title": "王者万象棋S2版本速递",
+      "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E4%B8%87%E8%B1%A1%E6%A3%8BS2%E7%89%88%E6%9C%AC%E9%80%9F%E9%80%92",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "e9894e2b3e376d0d",
+      "title": "原神安娜丝塔夏角色攻略",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%AE%89%E5%A8%9C%E4%B8%9D%E5%A1%94%E5%A4%8F%E8%A7%92%E8%89%B2%E6%94%BB%E7%95%A5",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "0c03fa9c8762b6be",
+      "title": "从VOGUE看时尚背后的商业逻辑",
+      "url": "https://search.bilibili.com/all?keyword=%E4%BB%8EVOGUE%E7%9C%8B%E6%97%B6%E5%B0%9A%E8%83%8C%E5%90%8E%E7%9A%84%E5%95%86%E4%B8%9A%E9%80%BB%E8%BE%91",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "d53be74bbb9461ad",
+      "title": "山歌版巴啦啦小魔仙",
+      "url": "https://search.bilibili.com/all?keyword=%E5%B1%B1%E6%AD%8C%E7%89%88%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "80d1a749672a21ab",
+      "title": "三角洲季中更新速览",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E5%AD%A3%E4%B8%AD%E6%9B%B4%E6%96%B0%E9%80%9F%E8%A7%88",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "3f13850ed0114cf0",
+      "title": "猎鹰下放两员大将是要推倒重来吗",
+      "url": "https://search.bilibili.com/all?keyword=%E7%8C%8E%E9%B9%B0%E4%B8%8B%E6%94%BE%E4%B8%A4%E5%91%98%E5%A4%A7%E5%B0%86%E6%98%AF%E8%A6%81%E6%8E%A8%E5%80%92%E9%87%8D%E6%9D%A5%E5%90%97",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-10T08:34:35.196Z",
+      "fetchedAt": "2026-12-10T08:34:35.196Z"
+    },
+    {
+      "id": "ba952960ce76d142",
+      "title": "鸣潮的全新机甲！你到底藏着什么底牌！【水无月菌】",
+      "url": "https://www.bilibili.com/video/BV1tgCqzVEuo",
+      "cover": "https://i0.hdslb.com/bfs/archive/a7e43002b4031ca3d780d15e09ffba893a773d26.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/a7e43002b4031ca3d780d15e09ffba893a773d26.jpg",
+          "alt": "鸣潮的全新机甲！你到底藏着什么底牌！【水无月菌】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 245316,
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "fcaca800108e4fe2",
+      "title": "26下 瑞斯拜四六级必考词汇预测   考前50分",
+      "url": "https://www.bilibili.com/video/BV172CizfEbL",
+      "cover": "https://i0.hdslb.com/bfs/archive/5f8761f6db532c7629b546b7a6662a3ba6a06c81.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/5f8761f6db532c7629b546b7a6662a3ba6a06c81.jpg",
+          "alt": "26下 瑞斯拜四六级必考词汇预测   考前50分"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 295067,
+      "publishedAt": "2026-12-09T07:52:22.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "8721cf119b0376f3",
+      "title": "《白银之城》公测特别影像 | 帷幕之后",
+      "url": "https://www.bilibili.com/video/BV1dYCqz4EnG",
+      "cover": "https://i1.hdslb.com/bfs/archive/804c1037619eeb1da9a8912e892cd7cf25166d2f.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/804c1037619eeb1da9a8912e892cd7cf25166d2f.jpg",
+          "alt": "《白银之城》公测特别影像 | 帷幕之后"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 333413,
+      "publishedAt": "2026-12-10T03:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "0354be2317366605",
+      "title": "《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听",
+      "url": "https://www.bilibili.com/video/BV1AakqzNEGy",
+      "cover": "https://i0.hdslb.com/bfs/archive/14ca5d5b30c8a666edd481333b5cd7420ed40756.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/14ca5d5b30c8a666edd481333b5cd7420ed40756.jpg",
+          "alt": "《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 931780,
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "504aeddc642c95be",
+      "title": "又又又又又又搬家了",
+      "url": "https://www.bilibili.com/video/BV1WBCizNEgk",
+      "cover": "https://i1.hdslb.com/bfs/archive/90542cc3b4c2b54221fd027680ecb8d58bc75022.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/90542cc3b4c2b54221fd027680ecb8d58bc75022.jpg",
+          "alt": "又又又又又又搬家了"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 654956,
+      "publishedAt": "2026-12-09T09:30:52.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "b91c26ecccfdcece",
+      "title": "《宇宙级运动员》",
+      "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+      "cover": "https://i0.hdslb.com/bfs/archive/71f58fca6a0b58dc18f4219eaf28c9962b828d4c.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/71f58fca6a0b58dc18f4219eaf28c9962b828d4c.jpg",
+          "alt": "《宇宙级运动员》"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1438630,
+      "publishedAt": "2026-12-09T04:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:34:35.412Z"
+    },
+    {
+      "id": "4849970dd5ab722f",
+      "title": "扇巴掌老师被辞是否得当学校发声",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%89%87%E5%B7%B4%E6%8E%8C%E8%80%81%E5%B8%88%E8%A2%AB%E8%BE%9E%E6%98%AF%E5%90%A6%E5%BE%97%E5%BD%93%E5%AD%A6%E6%A0%A1%E5%8F%91%E5%A3%B0%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1153645,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "4c09eddb641bc6fd",
+      "title": "厉娜 赛级忍人",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E8%B5%9B%E7%BA%A7%E5%BF%8D%E4%BA%BA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 649942,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "a170c8012ed2a323",
+      "title": "烟台科技学院再通报师生互扇巴掌",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%E5%86%8D%E9%80%9A%E6%8A%A5%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 491349,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "735c0c3be0a137dd",
+      "title": "张萌质问马天宇为什么和公司艺人泄密",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%B4%A8%E9%97%AE%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E5%85%AC%E5%8F%B8%E8%89%BA%E4%BA%BA%E6%B3%84%E5%AF%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 425511,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "8a06c6e3f328c5c5",
+      "title": "大众36万离职奖只限德国员工",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E4%BC%9736%E4%B8%87%E7%A6%BB%E8%81%8C%E5%A5%96%E5%8F%AA%E9%99%90%E5%BE%B7%E5%9B%BD%E5%91%98%E5%B7%A5%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 407181,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "ea939c664b4eb848",
+      "title": "云合",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%91%E5%90%88%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 374923,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "24fb54b88e1d539a",
+      "title": "学校回应师生互扇巴掌老师被辞",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E6%A0%A1%E5%9B%9E%E5%BA%94%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E8%80%81%E5%B8%88%E8%A2%AB%E8%BE%9E%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 373075,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "ac626070e5ff9fd2",
+      "title": "湖北一男子被楼上掉落墙皮砸中身亡",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8C%97%E4%B8%80%E7%94%B7%E5%AD%90%E8%A2%AB%E6%A5%BC%E4%B8%8A%E6%8E%89%E8%90%BD%E5%A2%99%E7%9A%AE%E7%A0%B8%E4%B8%AD%E8%BA%AB%E4%BA%A1%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 371240,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "d529ac950ec6ebf7",
+      "title": "豆包工作给教师免费发价值千元会员",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E7%BB%99%E6%95%99%E5%B8%88%E5%85%8D%E8%B4%B9%E5%8F%91%E4%BB%B7%E5%80%BC%E5%8D%83%E5%85%83%E4%BC%9A%E5%91%98%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 369429,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
+    },
+    {
+      "id": "b3dce9f2ce29e754",
+      "title": "迪丽热巴短发进组",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E7%9F%AD%E5%8F%91%E8%BF%9B%E7%BB%84%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 367148,
+      "publishedAt": "2026-12-10T08:34:37.131Z",
+      "fetchedAt": "2026-12-10T08:34:37.131Z"
     }
   ],
   "sources": [
     {
       "source": "ann-news",
-      "ok": false,
-      "count": 0,
-      "error": "Status code 403",
-      "durationMs": 626,
-      "retried": true
+      "ok": true,
+      "count": 20,
+      "durationMs": 99
     },
     {
       "source": "ann-all",
-      "ok": false,
-      "count": 0,
-      "error": "Status code 403",
-      "durationMs": 614,
-      "retried": true
+      "ok": true,
+      "count": 15,
+      "durationMs": 107
     },
     {
       "source": "animecorner",
       "ok": true,
       "count": 15,
-      "durationMs": 785
+      "durationMs": 184
     },
     {
       "source": "animeherald",
       "ok": true,
       "count": 10,
-      "durationMs": 4946
+      "durationMs": 1453
     },
     {
       "source": "anitrendz",
       "ok": false,
       "count": 0,
       "error": "Status code 404",
-      "durationMs": 596,
+      "durationMs": 327,
       "retried": true
     },
     {
       "source": "mal-news",
       "ok": true,
       "count": 10,
-      "durationMs": 1852
+      "durationMs": 247
     },
     {
       "source": "crunchyroll-news",
-      "ok": false,
-      "count": 0,
-      "error": "Request timed out after 20000ms",
-      "durationMs": 20016,
-      "retried": true
+      "ok": true,
+      "count": 10,
+      "durationMs": 536
     },
     {
       "source": "google-anime-news",
-      "ok": false,
-      "count": 0,
-      "error": "Request timed out after 20000ms",
-      "durationMs": 20013,
-      "retried": true
+      "ok": true,
+      "count": 10,
+      "durationMs": 426
     },
     {
       "source": "4gamer",
       "ok": true,
       "count": 15,
-      "durationMs": 9947
+      "durationMs": 1204
     },
     {
       "source": "automaton",
       "ok": true,
       "count": 10,
-      "durationMs": 1330
+      "durationMs": 288
     },
     {
       "source": "inside-games",
       "ok": true,
       "count": 10,
-      "durationMs": 1997
+      "durationMs": 1152
     },
     {
       "source": "natalie-comic",
       "ok": false,
       "count": 0,
       "error": "Status code 405",
-      "durationMs": 227,
+      "durationMs": 551,
       "retried": true
     },
     {
       "source": "animeanime",
       "ok": true,
       "count": 10,
-      "durationMs": 5444
+      "durationMs": 1266
     },
     {
       "source": "bilibili-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 146
+      "durationMs": 491
     },
     {
       "source": "bilibili-popular",
       "ok": true,
       "count": 20,
-      "durationMs": 154
+      "durationMs": 538
     },
     {
       "source": "bilibili-ranking",
       "ok": true,
       "count": 20,
-      "durationMs": 133
+      "durationMs": 736
     },
     {
       "source": "weibo-hot",
       "ok": true,
-      "count": 29,
-      "durationMs": 110
+      "count": 28,
+      "durationMs": 1181
     },
     {
       "source": "bangumi-calendar",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed",
-      "durationMs": 10714,
-      "retried": true
+      "ok": true,
+      "count": 12,
+      "durationMs": 3168
     }
   ]
 }

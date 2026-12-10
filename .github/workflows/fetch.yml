@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '0 */4 * * *' # UTC，每 4 小时
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
 
 permissions:
   contents: write

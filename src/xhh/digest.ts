@@ -104,3 +104,34 @@ export function parseDigest(md: string): ParsedDigest {
 export function escHtml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
+
+/** 日报 → 小黑盒文章 HTML（结构化排版：加粗条目标题/分区头/内联图片） */
+export function digestToArticleHtml(d: ParsedDigest): { html: string; imageUrls: string[] } {
+  const imageUrls: string[] = []
+  const parts: string[] = []
+
+  if (d.subtitle) parts.push(`<p><b>${escHtml(d.subtitle)}</b></p>`)
+  if (d.lead) parts.push(`<p>${escHtml(d.lead)}</p>`)
+
+  for (const sec of d.sections) {
+    parts.push(`<p><b>【${escHtml(sec.title)}】</b></p>`)
+    for (const it of sec.items) {
+      parts.push(`<p><b>${it.num}. ${escHtml(it.title)}</b></p>`)
+      for (const p of it.paras) parts.push(`<p>${escHtml(p)}</p>`)
+      for (const im of it.images) {
+        imageUrls.push(im.url)
+        parts.push(`<img src="__IMG_${imageUrls.length - 1}__" />`)
+      }
+    }
+  }
+  if (d.closing) parts.push(`<p>${escHtml(d.closing)}</p>`)
+  return { html: parts.join('\n'), imageUrls }
+}
+
+/** 日报纯文本（desc/字数统计用） */
+export function digestPlainText(d: ParsedDigest): string {
+  return (
+    [d.subtitle, d.lead, d.closing].join('\n') +
+    d.sections.flatMap((s) => s.items.flatMap((it) => [it.title, ...it.paras])).join('\n')
+  )
+}

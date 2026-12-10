@@ -1,5 +1,5 @@
 import { createHmac, createHash } from 'node:crypto'
-import { calcHkey, calcRnd, randomNonce32 } from './signer.ts'
+import { calcHkey, calcRnd, calcRnd16, randomNonce32 } from './signer.ts'
 import type { XhhSession } from './session.ts'
 import { cookieHeader } from './session.ts'
 
@@ -28,24 +28,29 @@ function signedQuery(path: string): Record<string, string> {
     hkey: calcHkey(path, _time, nonce),
     _time: String(_time),
     nonce,
-    _rnd: calcRnd(nonce, _time),
   }
 }
 
-/** 公共 query（与网页客户端一致） */
-function baseQuery(path: string): URLSearchParams {
-  const params = new URLSearchParams({
-    os_type: 'web',
+/** 写通道 query（对齐真实网页编辑器抓包契约：v16 _rnd + x_client_version） */
+function writeQuery(path: string, session: XhhSession): URLSearchParams {
+  const _time = Math.floor(Date.now() / 1000)
+  const nonce = randomNonce32()
+  return new URLSearchParams({
     app: 'heybox',
-    client_type: 'web',
-    version: '999.0.4',
-    web_version: '3.0',
+    heybox_id: session.heyboxId ?? '0',
+    os_type: 'web',
     x_app: 'heybox_website',
     x_client_type: 'web',
-    x_os_type: 'Mac',
-    ...signedQuery(path),
+    x_os_type: 'Windows',
+    x_client_version: '',
+    client_type: 'web',
+    web_version: '3.0',
+    version: '999.0.4',
+    hkey: calcHkey(path, _time, nonce),
+    _time: String(_time),
+    nonce,
+    _rnd: calcRnd16(path, _time, nonce),
   })
-  return params
 }
 
 async function parseResult(res: Response, what: string): Promise<any> {
@@ -69,6 +74,26 @@ async function parseResult(res: Response, what: string): Promise<any> {
   return payload?.result ?? payload
 }
 
+/** 读通道 query（已验证可用：Mac 风格 + Workshop _rnd） */
+function readQuery(path: string): URLSearchParams {
+  const _time = Math.floor(Date.now() / 1000)
+  const nonce = randomNonce32()
+  return new URLSearchParams({
+    os_type: 'web',
+    app: 'heybox',
+    client_type: 'web',
+    version: '999.0.4',
+    web_version: '3.0',
+    x_app: 'heybox_website',
+    x_client_type: 'web',
+    x_os_type: 'Mac',
+    hkey: calcHkey(path, _time, nonce),
+    _time: String(_time),
+    nonce,
+    _rnd: calcRnd(nonce, _time),
+  })
+}
+
 /** GET（读接口，带会话） */
 export async function xhhWebGet<T = any>(
   path: string,
@@ -76,7 +101,7 @@ export async function xhhWebGet<T = any>(
   session?: XhhSession,
   timeoutMs = 15000,
 ): Promise<T> {
-  const params = baseQuery(path)
+  const params = readQuery(path)
   for (const [k, v] of Object.entries(query)) params.set(k, v)
   const res = await fetch(`${API_BASE}${path}?${params.toString()}`, {
     headers: {
@@ -91,14 +116,14 @@ export async function xhhWebGet<T = any>(
   return parseResult(res, path)
 }
 
-/** POST（写接口，表单 + 会话 + Workshop 签名） */
+/** POST（写接口，表单 + 会话；link/post 不带 _rnd） */
 export async function xhhWebPost<T = any>(
   path: string,
   form: Record<string, string>,
   session: XhhSession,
   timeoutMs = 30000,
 ): Promise<T> {
-  const params = baseQuery(path)
+  const params = writeQuery(path, session)
   const body = new URLSearchParams()
   for (const [k, v] of Object.entries(form)) body.set(k, v)
   const res = await fetch(`${API_BASE}${path}?${params.toString()}`, {
@@ -240,7 +265,7 @@ export async function uploadImage(
   if (!put.ok) throw new XhhPublishError(`COS PUT HTTP ${put.status}`)
 
   // 4) 回调：拿 CDN 预览地址
-  const cbParams = new URLSearchParams(baseQuery('/bbs/app/api/qcloud/cos/upload/callback/v2'))
+  const cbParams = writeQuery('/bbs/app/api/qcloud/cos/upload/callback/v2', session)
   cbParams.set('is_finished', 'true')
   const cb = await fetch(`${API_BASE}/bbs/app/api/qcloud/cos/upload/callback/v2?${cbParams.toString()}`, {
     method: 'POST',
@@ -293,23 +318,29 @@ export async function createPost(session: XhhSession, input: CreatePostInput) {
   if (!title) throw new XhhPublishError('标题不能为空', 'bad_input')
   if (title.length > 30) throw new XhhPublishError(`标题超长（${title.length}/30）`, 'bad_input')
 
+  // 文章（link_tag=11）：单一 html 块、图片内联；图文（27）才附加 img 元数据块
   const blocks: Record<string, unknown>[] = [{ type: 'html', text: input.html }]
-  for (const im of input.imgBlocks) {
-    blocks.push({ type: 'img', url: im.url, width: im.width, height: im.height })
+  if ((input.linkTag ?? 11) !== 11) {
+    for (const im of input.imgBlocks) {
+      blocks.push({ type: 'img', url: im.url, width: im.width, height: im.height })
+    }
   }
 
   const form: Record<string, string> = {
+    draft: input.draft === false ? '0' : '1',
+    link_tag: String(input.linkTag ?? 11),
     title,
     text: JSON.stringify(blocks),
-    post_type: '1',
-    link_tag: String(input.linkTag ?? 11),
-    draft: input.draft === false ? '0' : '1',
-    view_limit: '1',
-    original: '1',
+    desc: input.plainText.replace(/\s+/g, ' ').slice(0, 100),
     words_count: String(input.plainText.length),
+    hashtags: JSON.stringify(input.hashtags ?? []),
+    schedule_ts: '0',
+    view_limit: '1',
+    post_type: '1',
+    original: '1',
+    declaration: '0',
+    ...(input.topicIds ? { topic_ids: input.topicIds } : {}),
   }
-  if (input.topicIds) form['topic_ids'] = input.topicIds
-  if (input.hashtags?.length) form['hashtags'] = JSON.stringify(input.hashtags)
 
   const result = await xhhWebPost<any>('/bbs/app/api/link/post', form, session)
   const linkId = result?.link_id ?? result?.result?.link_id

@@ -1,4 +1,6 @@
 import { signWebRequest } from './signer.ts'
+import type { XhhSession } from './session.ts'
+import { cookieHeader } from './session.ts'
 
 /**
  * 小黑盒 Web API 只读客户端（免登录公开浏览）。
@@ -32,6 +34,7 @@ export async function xhhGet<T = any>(
   path: string,
   query: Record<string, string | number | undefined | null> = {},
   timeoutMs = 15000,
+  session?: XhhSession,
 ): Promise<T> {
   const params = new URLSearchParams()
   for (const [k, v] of Object.entries({ ...BASE_QUERY, ...signWebRequest(path) })) params.set(k, v)
@@ -39,6 +42,7 @@ export async function xhhGet<T = any>(
     if (v === undefined || v === null || v === '') continue
     params.set(k, String(v))
   }
+  if (session?.heyboxId) params.set('heybox_id', session.heyboxId)
   const url = `${API_BASE}${path}?${params.toString()}`
   const res = await fetch(url, {
     headers: {
@@ -46,6 +50,7 @@ export async function xhhGet<T = any>(
       Referer: `${WEB_ORIGIN}/`,
       Origin: WEB_ORIGIN,
       'User-Agent': UA,
+      ...(session ? { Cookie: cookieHeader(session) } : {}),
     },
     signal: AbortSignal.timeout(timeoutMs),
   })
@@ -117,4 +122,9 @@ export async function generalSearch(q: string, opts: { searchType?: string; offs
 
 export async function topicCategories() {
   return xhhGet('/bbs/app/topic/categories')
+}
+
+/** 校验会话并取回账号 heybox_id */
+export async function restoreLogin(session: XhhSession) {
+  return xhhGet<any>('/account/restore_login', {}, 15000, session)
 }

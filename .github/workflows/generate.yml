@@ -1,0 +1,58 @@
+name: generate
+
+on:
+  schedule:
+    - cron: '0 12 * * *' # UTC 12:00 = 北京 20:00
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '日期 YYYY-MM-DD（留空=今天）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Generate digest
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          DATE="${{ github.event.inputs.date }}"
+          [ -z "$DATE" ] && DATE=$(TZ=Asia/Shanghai date +%F)
+          if [ ! -f "data/items/$DATE.json" ]; then
+            echo "no data for $DATE, run fetch first"
+            exit 1
+          fi
+          node --no-deprecation scripts/generate.ts "$DATE" data
+
+      - name: Commit digest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/digests data/last-prompt.md
+          if git diff --cached --quiet; then
+            echo "no digest generated, skip commit"
+          else
+            git commit -m "digest: $(TZ=Asia/Shanghai date +%F) issue auto"
+            git push
+          fi

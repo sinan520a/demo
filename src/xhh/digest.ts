@@ -1,0 +1,106 @@
+/** 日报 markdown 解析（preview / publish 共享，无副作用） */
+
+export interface ParsedItem {
+  num: number
+  title: string
+  paras: string[]
+  images: { url: string; alt: string }[]
+  sources: { name: string; url: string }[]
+}
+
+export interface ParsedSection {
+  title: string
+  items: ParsedItem[]
+}
+
+export interface ParsedDigest {
+  mainTitle: string
+  subtitle: string
+  lead: string
+  sections: ParsedSection[]
+  closing: string
+}
+
+export function parseDigest(md: string): ParsedDigest {
+  const lines = md.split(/\r?\n/).map((l) => l.trimEnd())
+  // 去 frontmatter
+  let i = 0
+  if (lines[0] === '---') {
+    i = 1
+    while (i < lines.length && lines[i] !== '---') i++
+    i++
+  }
+
+  const digest: ParsedDigest = { mainTitle: '', subtitle: '', lead: '', sections: [], closing: '' }
+  let curSection: ParsedSection | null = null
+  let curItem: ParsedItem | null = null
+  let inClosing = false
+
+  const flushItem = () => {
+    if (curItem && curSection) curSection.items.push(curItem)
+    curItem = null
+  }
+
+  for (; i < lines.length; i++) {
+    const l = lines[i].trim()
+    if (!l) continue
+    if (l === '---') {
+      flushItem()
+      inClosing = !inClosing && digest.sections.length > 0
+      continue
+    }
+    // 主标题
+    if (!digest.mainTitle && /^《ACG 日报》/.test(l)) {
+      digest.mainTitle = l
+      continue
+    }
+    // 副标题 **副标题：xxx**
+    const sub = /^\*\*副标题[：:]\s*(.+?)\*\*$/.exec(l)
+    if (sub) {
+      digest.subtitle = sub[1]
+      continue
+    }
+    // 分区标题
+    const sec = /^###\s+(.+)$/.exec(l)
+    if (sec) {
+      flushItem()
+      curSection = { title: sec[1], items: [] }
+      digest.sections.push(curSection)
+      inClosing = false
+      continue
+    }
+    // 条目标题 **12. xxx**
+    const item = /^\*\*(\d+)[\.、]\s*(.+?)\*\*$/.exec(l)
+    if (item) {
+      flushItem()
+      curItem = { num: Number(item[1]), title: item[2], paras: [], images: [], sources: [] }
+      continue
+    }
+    if (!curItem) {
+      if (inClosing || digest.sections.length > 0) digest.closing += (digest.closing ? '\n' : '') + l
+      else digest.lead += (digest.lead ? '\n' : '') + l
+      continue
+    }
+    // 图片 ![alt](url)
+    const img = /^!\[(.*?)\]\((https?:\/\/[^\s)]+)\)$/.exec(l)
+    if (img) {
+      curItem.images.push({ alt: img[1], url: img[2] })
+      continue
+    }
+    // 来源行
+    if (/^来源[：:]/.test(l)) {
+      for (const m of l.matchAll(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g)) {
+        curItem.sources.push({ name: m[1], url: m[2] })
+      }
+      continue
+    }
+    const text = l.replace(/来源[：:].*$/, '').trim()
+    if (text) curItem.paras.push(text)
+  }
+  flushItem()
+  return digest
+}
+
+export function escHtml(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}

@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import type { DayFile, NewsItem } from '../src/types.ts'
 
@@ -165,9 +165,18 @@ async function main() {
   const args = process.argv.slice(2)
   const date = args[0] ?? shanghaiDate()
   const dataDir = args[1] ?? 'data'
-  const outDir = 'content/digests'
-  const issueNum = Number(args[2] ?? 1)
+  // 期号：显式传入或按已有 digest 文件数自动计算
+  let issueNum = Number(args[2] ?? 0)
+  if (!issueNum) {
+    try {
+      const files = readdirSync(join('content', 'digests')).filter((f) => f.endsWith('.md'))
+      issueNum = files.length + 1
+    } catch {
+      issueNum = 1
+    }
+  }
 
+  const outDir = 'content/digests'
   const dayPath = join(dataDir, 'items', `${date}.json`)
   if (!existsSync(dayPath)) throw new Error(`无数据文件: ${dayPath}`)
   const day = JSON.parse(readFileSync(dayPath, 'utf8')) as DayFile

@@ -1,4 +1,4 @@
-import { createHash, createHmac } from 'node:crypto'
+import { createHash, createHmac, createCipheriv, randomBytes } from 'node:crypto'
 
 /**
  * 小黑盒 Web 请求签名（v15，只读接口）。
@@ -108,5 +108,41 @@ export function signWebRequest(path: string, timestamp?: number, nonce?: string)
     hkey: calcHkey(path, now, n),
     _rnd: calcRnd(n, now),
     version: '999.0.4',
+  }
+}
+
+// ---------- v16：写接口（发帖/评论/上传）用 AES-256-GCM ----------
+
+/** 官方 Web 客户端的公开协议常量，非用户凭证 */
+const RND16_KEY = Buffer.from('HFFSTsqmvG3uGxPNXDQW+1VARfqgG4nT6LS1PX7F8NQ=', 'base64')
+const RND16_AAD = Buffer.from('heybox-rnd:v16')
+
+export function calcRnd16(path: string, timestamp: number, nonce: string): string {
+  const pathname = path.endsWith('/') ? path : path + '/'
+  const iv = randomBytes(12)
+  const plaintext = Buffer.from(JSON.stringify([String(timestamp), nonce, pathname]), 'utf8')
+  const cipher = createCipheriv('aes-256-gcm', RND16_KEY, iv)
+  cipher.setAAD(RND16_AAD)
+  const ct = Buffer.concat([cipher.update(plaintext), cipher.final()])
+  const sealed = Buffer.concat([ct, cipher.getAuthTag()])
+  return '16:' + sealed.toString('base64url')
+}
+
+export interface PostSign {
+  _time: string
+  nonce: string
+  hkey: string
+  _rnd: string
+}
+
+/** 写接口签名（_rnd 为 v16） */
+export function signPostRequest(path: string, timestamp?: number): PostSign {
+  const now = timestamp ?? Math.floor(Date.now() / 1000)
+  const nonce = createHash('md5').update(`${now}${Math.random()}`, 'utf8').digest('hex').toUpperCase()
+  return {
+    _time: String(now),
+    nonce,
+    hkey: calcHkey(path, now, nonce),
+    _rnd: calcRnd16(path, now, nonce),
   }
 }

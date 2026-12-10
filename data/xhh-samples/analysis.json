@@ -1,0 +1,79 @@
+{
+  "total": 18,
+  "byTag": {
+    "1": 1,
+    "11": 5,
+    "27": 12,
+    "other": 0
+  },
+  "title": {
+    "avgLen": 13,
+    "minLen": 0,
+    "maxLen": 22,
+    "withEmoji": 0
+  },
+  "paragraphs": {
+    "avgLen": 248,
+    "medianLen": 317,
+    "p90Len": 398
+  },
+  "images": {
+    "avgCount": 4,
+    "medianCount": 3,
+    "maxCount": 13
+  },
+  "textBeforeFirstImg": {
+    "avg": 166,
+    "median": 42
+  },
+  "emojiTop": [
+    [
+      "[cube_吐]",
+      3
+    ],
+    [
+      "[cube_流口水]",
+      2
+    ]
+  ],
+  "sequencePatterns": [
+    {
+      "pattern": "",
+      "count": 6
+    },
+    {
+      "pattern": "TII",
+      "count": 5
+    },
+    {
+      "pattern": "TIII",
+      "count": 4
+    },
+    {
+      "pattern": "TIIIII",
+      "count": 2
+    },
+    {
+      "pattern": "TIIIIIIIIIIIII",
+      "count": 1
+    }
+  ],
+  "hashtags": {
+    "avg": 3,
+    "max": 5
+  },
+  "topicTags": {
+    "avg": 2,
+    "max": 2
+  },
+  "engagement": {
+    "avgComments": 115,
+    "avgLikes": 465
+  },
+  "blockTypeKinds": [
+    "text",
+    "img",
+    "event_entry",
+    "vote"
+  ]
+}

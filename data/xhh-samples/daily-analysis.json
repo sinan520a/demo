@@ -1,0 +1,45 @@
+{
+  "total": 0,
+  "byTag": {},
+  "title": {
+    "avgLen": 0,
+    "minLen": 0,
+    "maxLen": 0,
+    "withEmoji": 0
+  },
+  "paragraphs": {
+    "avgLen": 0,
+    "medianLen": 0,
+    "p90Len": 0,
+    "count": 0
+  },
+  "images": {
+    "avgCount": 0,
+    "medianCount": 0,
+    "maxCount": 0
+  },
+  "textBeforeFirstImg": {
+    "avg": 0,
+    "median": 0
+  },
+  "emojiTop": [],
+  "sequencePatterns": [],
+  "hashtags": {
+    "avg": 0,
+    "max": 0
+  },
+  "topicTags": {
+    "avg": 0,
+    "max": 0
+  },
+  "structure": {
+    "numberedLists": 0,
+    "dividerSamples": 0
+  },
+  "engagement": {
+    "avgComments": 0,
+    "avgLikes": 0
+  },
+  "blockTypeKinds": [],
+  "sampleTitles": []
+}

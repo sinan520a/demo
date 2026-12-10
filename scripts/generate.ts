@@ -165,14 +165,20 @@ async function main() {
   const args = process.argv.slice(2)
   const date = args[0] ?? shanghaiDate()
   const dataDir = args[1] ?? 'data'
-  // 期号：显式传入或按已有 digest 文件数自动计算
+  // 期号：显式传入 > 同日重生成沿用原期号 > 按已有文件数自动递增
   let issueNum = Number(args[2] ?? 0)
   if (!issueNum) {
-    try {
-      const files = readdirSync(join('content', 'digests')).filter((f) => f.endsWith('.md'))
-      issueNum = files.length + 1
-    } catch {
-      issueNum = 1
+    const existing = join('content', 'digests', `${date}.md`)
+    if (existsSync(existing)) {
+      const fm = /^issue:\s*(\d+)/m.exec(readFileSync(existing, 'utf8'))
+      issueNum = fm ? Number(fm[1]) : 1
+    } else {
+      try {
+        const files = readdirSync(join('content', 'digests')).filter((f) => f.endsWith('.md'))
+        issueNum = files.length + 1
+      } catch {
+        issueNum = 1
+      }
     }
   }
 

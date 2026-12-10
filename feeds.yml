@@ -1,0 +1,185 @@
+sources:
+  # ---------- 海外 RSS ----------
+  - key: ann-news
+    name: Anime News Network
+    type: rss
+    url: https://www.animenewsnetwork.com/news/rss.xml?ann-edition=us
+    category: anime
+    lang: en
+    weight: 1.0
+    maxItems: 20
+    ciOnly: true
+
+  - key: ann-all
+    name: ANN (全部)
+    type: rss
+    url: https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us
+    category: anime
+    lang: en
+    weight: 0.9
+    maxItems: 15
+    ciOnly: true
+
+  - key: animecorner
+    name: Anime Corner
+    type: rss
+    url: https://animecorner.me/feed/
+    category: anime
+    lang: en
+    weight: 0.8
+    maxItems: 15
+
+  - key: animeherald
+    name: Anime Herald
+    type: rss
+    url: https://www.animeherald.com/feed/
+    category: anime
+    lang: en
+    weight: 0.7
+    maxItems: 10
+
+  - key: anitrendz
+    name: Anime Trending
+    type: rss
+    url: https://www.anitrendz.net/feed/
+    category: anime
+    lang: en
+    weight: 0.7
+    maxItems: 10
+    ciOnly: true
+
+  - key: mal-news
+    name: MyAnimeList News
+    type: rss
+    url: https://myanimelist.net/rss/news.xml
+    category: anime
+    lang: en
+    weight: 0.8
+    maxItems: 10
+
+  # Google News RSS 代理（覆盖无 RSS 的站点）
+  - key: crunchyroll-news
+    name: Crunchyroll News
+    type: rss
+    url: https://news.google.com/rss/search?q=site:crunchyroll.com%20anime&hl=en-US&gl=US&ceid=US:en
+    category: anime
+    lang: en
+    weight: 0.7
+    maxItems: 10
+    ciOnly: true
+
+  - key: google-anime-news
+    name: Google News (anime)
+    type: rss
+    url: https://news.google.com/rss/search?q=anime%20when:24h&hl=en-US&gl=US&ceid=US:en
+    category: anime
+    lang: en
+    weight: 0.5
+    maxItems: 10
+    ciOnly: true
+
+  # ---------- 日文站 ----------
+  - key: 4gamer
+    name: 4Gamer
+    type: rss
+    url: https://www.4gamer.net/rss/index.xml
+    category: game
+    lang: ja
+    weight: 0.9
+    maxItems: 15
+
+  - key: automaton
+    name: AUTOMATON
+    type: rss
+    url: https://automaton-media.com/feed/
+    category: game
+    lang: ja
+    weight: 0.8
+    maxItems: 10
+
+  - key: inside-games
+    name: inside-games
+    type: rss
+    url: https://www.inside-games.jp/rss20/index.rdf
+    category: game
+    lang: ja
+    weight: 0.8
+    maxItems: 10
+
+  - key: natalie-comic
+    name: コミックナタリー
+    type: rss
+    url: https://natalie.mu/comic/feed/news
+    category: manga
+    lang: ja
+    weight: 0.8
+    maxItems: 15
+    ciOnly: true
+
+  - key: animeanime
+    name: アニメ！アニメ！
+    type: rss
+    url: https://animeanime.jp/rss20/index.rdf
+    category: anime
+    lang: ja
+    weight: 0.7
+    maxItems: 10
+
+  # ---------- Bangumi 开放 API（api.bgm.tv 国内被墙，仅 CI）----------
+  - key: bangumi-calendar
+    name: Bangumi 每日放送
+    type: api
+    api: bangumi-calendar
+    category: anime
+    lang: zh
+    weight: 0.6
+    maxItems: 40
+    ciOnly: true
+
+  # ---------- B站 ----------
+  - key: bilibili-hot
+    name: B站热搜
+    type: api
+    api: bilibili-hot
+    category: general
+    lang: zh
+    weight: 0.7
+    maxItems: 30
+
+  - key: bilibili-popular
+    name: B站热门视频
+    type: api
+    api: bilibili-popular
+    category: general
+    lang: zh
+    weight: 0.7
+    maxItems: 20
+
+  - key: bilibili-ranking
+    name: B站全站日榜
+    type: api
+    api: bilibili-ranking
+    category: general
+    lang: zh
+    weight: 0.6
+    maxItems: 20
+
+  # ---------- 微博 ----------
+  - key: weibo-hot
+    name: 微博热搜
+    type: api
+    api: weibo-hot
+    category: general
+    lang: zh
+    weight: 0.6
+    maxItems: 30
+
+fetch:
+  concurrency: 4
+  timeoutMs: 20000
+  retryFailed: true
+
+dedup:
+  bigramThreshold: 0.6
+  windowHours: 72
+  seenRetentionDays: 14

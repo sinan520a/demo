@@ -38,10 +38,11 @@ sources:
     weight: 0.7
     maxItems: 10
 
+  # 原 feed 已失效（404），走 Google News 代理
   - key: anitrendz
     name: Anime Trending
     type: rss
-    url: https://www.anitrendz.net/feed/
+    url: https://news.google.com/rss/search?q=site:anitrendz.net&hl=en-US&gl=US&ceid=US:en
     category: anime
     lang: en
     weight: 0.7
@@ -106,10 +107,11 @@ sources:
     weight: 0.8
     maxItems: 10
 
+  # 官方 feed 拦截数据中心 IP（405），走 Google News 代理
   - key: natalie-comic
     name: コミックナタリー
     type: rss
-    url: https://natalie.mu/comic/feed/news
+    url: https://news.google.com/rss/search?q=site:natalie.mu%20comic&hl=ja&gl=JP&ceid=JP:ja
     category: manga
     lang: ja
     weight: 0.8

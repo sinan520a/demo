@@ -21,6 +21,11 @@ export interface ParsedDigest {
   closing: string
 }
 
+/** 行内 markdown 链接 */
+const MD_LINK_RE = /\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g
+/** 整行只由 markdown 链接（可选 来源： 前缀）组成 */
+const LINK_LINE_RE = /^(?:来源[：:])?\s*(?:\[[^\]]*\]\([^)]+\)[\s、,，]*)+$/
+
 export function parseDigest(md: string): ParsedDigest {
   const lines = md.split(/\r?\n/).map((l) => l.trimEnd())
   // 去 frontmatter
@@ -77,8 +82,12 @@ export function parseDigest(md: string): ParsedDigest {
       continue
     }
     if (!curItem) {
-      if (inClosing || digest.sections.length > 0) digest.closing += (digest.closing ? '\n' : '') + l
-      else digest.lead += (digest.lead ? '\n' : '') + l
+      // 纯链接行不进正文
+      if (LINK_LINE_RE.test(l)) continue
+      const stripped = stripInlineLinks(l)
+      if (!stripped) continue
+      if (inClosing || digest.sections.length > 0) digest.closing += (digest.closing ? '\n' : '') + stripped
+      else digest.lead += (digest.lead ? '\n' : '') + stripped
       continue
     }
     // 图片 ![alt](url)
@@ -87,14 +96,14 @@ export function parseDigest(md: string): ParsedDigest {
       curItem.images.push({ alt: img[1], url: img[2] })
       continue
     }
-    // 来源行
-    if (/^来源[：:]/.test(l)) {
-      for (const m of l.matchAll(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g)) {
+    // 来源行 / 纯链接行（可无 来源： 前缀）
+    if (/^来源[：:]/.test(l) || LINK_LINE_RE.test(l)) {
+      for (const m of l.matchAll(MD_LINK_RE)) {
         curItem.sources.push({ name: m[1], url: m[2] })
       }
       continue
     }
-    const text = l.replace(/来源[：:].*$/, '').trim()
+    const text = stripInlineLinks(l.replace(/来源[：:].*$/, '').trim())
     if (text) curItem.paras.push(text)
   }
   flushItem()
@@ -103,6 +112,11 @@ export function parseDigest(md: string): ParsedDigest {
 
 export function escHtml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
+/** 段落文本中的行内 markdown 链接清除（保留文字、去掉 URL） */
+function stripInlineLinks(s: string): string {
+  return s.replace(/\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, '$1').replace(/\s{2,}/g, ' ').trim()
 }
 
 /** 日报 → 小黑盒文章 HTML（结构化排版：加粗条目标题/分区头/内联图片） */

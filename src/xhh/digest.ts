@@ -49,19 +49,19 @@ export function parseDigest(md: string): ParsedDigest {
       inClosing = !inClosing && digest.sections.length > 0
       continue
     }
-    // 主标题
-    if (!digest.mainTitle && /^《ACG 日报》/.test(l)) {
+    // 主标题（容忍《ACG日报》/《ACG 日报》等写法）
+    if (!digest.mainTitle && /《ACG\s*日报》/.test(l)) {
       digest.mainTitle = l
       continue
     }
-    // 副标题 **副标题：xxx**
-    const sub = /^\*\*副标题[：:]\s*(.+?)\*\*$/.exec(l)
+    // 副标题（容忍有无 ** 包裹）
+    const sub = /^(?:\*\*)?副标题[：:]\s*(.+?)(?:\*\*)?$/.exec(l)
     if (sub) {
-      digest.subtitle = sub[1]
+      digest.subtitle = sub[1].trim()
       continue
     }
-    // 分区标题
-    const sec = /^###\s+(.+)$/.exec(l)
+    // 分区标题（## 或 ###）
+    const sec = /^#{2,3}\s+(.+)$/.exec(l)
     if (sec) {
       flushItem()
       curSection = { title: sec[1], items: [] }

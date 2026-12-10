@@ -41,6 +41,12 @@ export function cookieHeader(session: XhhSession): string {
     .join('; ')
 }
 
+/** 从 cookie 提取 heybox_id（登录后网页会种下 heybox_id / user_heybox_id） */
+export function extractHeyboxId(session: XhhSession): string | undefined {
+  const c = session.cookies.find((c) => c.name === 'heybox_id') ?? session.cookies.find((c) => c.name === 'user_heybox_id')
+  return c?.value || undefined
+}
+
 /** 会话有效性粗检：关键 cookie 存在且未过期 */
 export function sessionFresh(session: XhhSession): boolean {
   const pkey = session.cookies.find((c) => c.name === 'pkey')

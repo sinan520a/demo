@@ -106,8 +106,9 @@ const SYSTEM_PROMPT = `你是《ACG 日报》的主编，为中文 ACG 社区（
 4. 语气：亲切、有梗、不啰嗦，像懂行的盒友在聊天，不要新闻腔
 5. 每条新闻后附原文链接（markdown 链接，正文用"来源"或域名短标注）
 6. 如素材中有图片链接（cover 字段），在对应新闻段落下方以 markdown 图片语法插入，仅插入与该新闻直接相关的
-7. 标题格式：《ACG 日报》第 N 期 · YYYY-MM-DD，另拟一个吸引人的副标题
-8. 输出纯 markdown，不要代码块包裹`
+7. 标题格式严格为：一行《ACG日报》第 N 期 · YYYY-MM-DD，下一行"副标题：xxx"（不加粗、不用**），今日看点另起一段
+8. 分区标题用 markdown 二级标题（##），如 ## 动画资讯
+9. 输出纯 markdown，不要代码块包裹`
 
 function buildUserPrompt(date: string, candidates: Candidate[]): string {
   const lines: string[] = [`今天是 ${date}。以下是今日抓取的素材（已去重，按来源配额选取）：`, '']

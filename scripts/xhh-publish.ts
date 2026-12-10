@@ -1,48 +1,79 @@
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
-import { join } from 'node:path'
-import { loadSession, sessionFresh, saveSession } from '../src/xhh/session.ts'
-import { restoreLogin } from '../src/xhh/client.ts'
-import { createPost, topicSelectionSearch, uploadImage } from '../src/xhh/publish.ts'
-import { parseDigest } from '../src/xhh/digest.ts'
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { loadSession, extractHeyboxId, saveSession } from '../src/xhh/session.ts'
+import { resolveSelection, uploadImage, createPost, type ImgBlock } from '../src/xhh/publish.ts'
+import { probeImage } from '../src/xhh/images.ts'
+import { parseDigest, escHtml } from '../src/xhh/digest.ts'
 
 /**
- * 发布日报到小黑盒：
- * 1. 读会话（需先 xhh-login 扫码登录）
- * 2. 解析日报 markdown → XHH 文章 HTML
- * 3. 外链图片逐张转存小黑盒图床（COS）
- * 4. 以文章（link_tag=11）发草稿；--publish 才正式发布
+ * 发布日报到小黑盒（草稿默认，--publish 才正式发布）。
  *
  * 用法：
- *   node scripts/xhh-publish.ts [日期] --community 动漫 --tag ACG日报 --tag 动漫资讯 [--publish]
+ *   node scripts/xhh-publish.ts [日期] --community 动漫 --tag ACG日报 [--publish]
+ *
+ * 流程：解析日报 → 解析分区/话题（精确名称）→ 逐图转存 COS →
+ *       提交文章（html 块 + img 元数据块，link_tag=11）
  */
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
+const UPLOAD_CACHE = 'data/xhh-out/upload-cache.json'
+const REQUEST_GAP_MS = 1500 // 写请求之间的节流间隔（平台风控敏感）
 
-const esc = (s: string) =>
-  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-/** 日报 → 小黑盒文章 HTML（图文混排，段落短小贴近社区阅读习惯） */
-function digestToHtml(d: ReturnType<typeof parseDigest>): { title: string; html: string; imageUrls: string[] } {
+interface CacheEntry {
+  url: string
+  width: number | null
+  height: number | null
+  thumb?: string
+}
+
+function loadCache(): Record<string, CacheEntry> {
+  try {
+    return JSON.parse(readFileSync(UPLOAD_CACHE, 'utf8'))
+  } catch {
+    return {}
+  }
+}
+
+function saveCache(cache: Record<string, CacheEntry>): void {
+  mkdirSync('data/xhh-out', { recursive: true })
+  writeFileSync(UPLOAD_CACHE, JSON.stringify(cache, null, 2), 'utf8')
+}
+
+interface DigestAsset {
+  html: string
+  imageUrls: string[]
+}
+
+/** 日报 → 文章 HTML（外链图用占位符，上传后替换为 CDN 地址） */
+function digestToHtml(mainTitle: string, digest: ReturnType<typeof parseDigest>): DigestAsset {
   const imageUrls: string[] = []
   const parts: string[] = []
 
-  parts.push(`<p><b>${esc(d.subtitle)}</b></p>`)
-  parts.push(`<p>${esc(d.lead)}</p>`)
+  parts.push(`<p><b>${escHtml(digest.subtitle)}</b></p>`)
+  parts.push(`<p>${escHtml(digest.lead)}</p>`)
 
-  for (const sec of d.sections) {
-    parts.push(`<p><b>【${esc(sec.title)}】</b></p>`)
+  for (const sec of digest.sections) {
+    parts.push(`<p><b>【${escHtml(sec.title)}】</b></p>`)
     for (const it of sec.items) {
-      parts.push(`<p><b>${it.num}. ${esc(it.title)}</b></p>`)
-      for (const p of it.paras) parts.push(`<p>${esc(p)}</p>`)
+      parts.push(`<p><b>${it.num}. ${escHtml(it.title)}</b></p>`)
+      for (const p of it.paras) parts.push(`<p>${escHtml(p)}</p>`)
       for (const im of it.images) {
         imageUrls.push(im.url)
-        // 占位：转存后替换为 XHH CDN 地址
-        parts.push(`<img src="__XHH_IMG_${imageUrls.length - 1}__" />`)
+        // 仅当图片标签独立成段时才保留 img 标签（编辑器要求）
+        parts.push(`<img src="__IMG_${imageUrls.length - 1}__" />`)
       }
     }
   }
-  parts.push(`<p>${esc(d.closing)}</p>`)
-  return { title: `${d.mainTitle}`.slice(0, 30), html: parts.join('\n'), imageUrls }
+  parts.push(`<p>${escHtml(digest.closing)}</p>`)
+  return { html: parts.join('\n'), imageUrls }
+}
+
+function plainTextOf(digest: ReturnType<typeof parseDigest>): string {
+  return (
+    [digest.subtitle, digest.lead, digest.closing].join('\n') +
+    digest.sections.flatMap((s) => s.items.flatMap((it) => [it.title, ...it.paras])).join('\n')
+  )
 }
 
 async function main() {
@@ -50,82 +81,95 @@ async function main() {
   const date = (args.find((a) => DATE_RE.test(a)) ??
     new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date())) as string
   const doPublish = args.includes('--publish')
+  const community = args.find((a, i) => args[i - 1] === '--community') ?? '动漫'
   const tags = args.filter((a, i) => args[i - 1] === '--tag')
-  const community = (args.find((a, i) => args[i - 1] === '--community') ?? '动漫') as string
 
   const session = loadSession()
-  if (!sessionFresh(session)) console.log('[warn] 会话 cookie 可能已过期，若失败请重新 xhh-login')
   if (!session.heyboxId) {
+    session.heyboxId = extractHeyboxId(session)
+    if (session.heyboxId) saveSession(session)
+  }
+  console.log(`[auth] heybox_id=${session.heyboxId ?? '(未知)'}，会话 cookie ${session.cookies.length} 个`)
+
+  // 解析日报
+  const md = readFileSync(`content/digests/${date}.md`, 'utf8')
+  const digest = parseDigest(md)
+  const { html, imageUrls } = digestToHtml(digest.mainTitle, digest)
+  const title = digest.mainTitle.slice(0, 30)
+  if (!title) throw new Error('日报标题解析失败，请检查 markdown 格式')
+  console.log(`[post] "${title}" | 分区=${community} | 话题=${tags.join(',')} | 外链图 ${imageUrls.length} 张`)
+
+  // 分区解析（精确名称）
+  let topicId: string | undefined
+  try {
+    const sel = await resolveSelection(session, 'topic', community)
+    topicId = sel.topicId
+    console.log(`[post] 分区 "${community}" -> topic_id=${topicId}`)
+  } catch (e) {
+    console.log(`[warn] 分区解析失败：${e instanceof Error ? e.message : e}（将不带分区提交）`)
+  }
+
+  // 话题标签解析（不存在则跳过，不阻塞发布）
+  const hashtags: string[] = []
+  for (const t of tags.slice(0, 5)) {
     try {
-      const me = await restoreLogin(session)
-      const id = me?.account_detail?.userid ?? me?.profile?.heybox_id
-      if (id) {
-        session.heyboxId = String(id)
-        saveSession(session)
-        console.log(`[auth] heybox_id = ${id}（已回写会话文件）`)
-      }
-    } catch (e) {
-      console.log(`[warn] restore_login 失败：${e instanceof Error ? e.message : e}`)
+      const sel = await resolveSelection(session, 'hashtag', t)
+      if (sel.name) hashtags.push(sel.name)
+      console.log(`[post] 话题 "${t}" OK`)
+    } catch {
+      console.log(`[warn] 话题 "${t}" 不存在，跳过`)
     }
   }
 
-  // 解析日报
-  const md = readFileSync(join('content', 'digests', `${date}.md`), 'utf8')
-  const digest = parseDigest(md)
-  const { title, html, imageUrls } = digestToHtml(digest)
-  console.log(`[post] "${title}" | 分区=${community} | 话题标签=${tags.join(',')} | 外链图 ${imageUrls.length} 张`)
-
-  // 查分区 id
-  let topicId: string | undefined
-  try {
-    const sel = await topicSelectionSearch(community, session)
-    const hit = (sel?.topic_selection ?? sel?.topics ?? sel ?? []).find?.(
-      (t: { name?: string }) => String(t?.name ?? '') === community,
-    )
-    topicId = hit?.topic_id ? String(hit.topic_id) : (sel?.topic_selection?.[0]?.topic_id ? String(sel.topic_selection[0].topic_id) : undefined)
-    console.log(`[post] 分区 "${community}" -> topic_id=${topicId ?? '未找到，稍后需要修正'}`)
-  } catch (e) {
-    console.log(`[warn] 分区查询失败（${e instanceof Error ? e.message : e}），将不带分区 dry-run`)
-  }
-
-  if (!doPublish && !topicId) {
-    // dry-run：不上传不提交，仅落盘 payload 供检查
-    const payload = { title, topic_ids: topicId ? [topicId] : [], hashtags: tags, draft: true, htmlPreview: html.slice(0, 500), imageUrls }
-    mkdirSync('data/xhh-out', { recursive: true })
-    writeFileSync(`data/xhh-out/${date}-payload.json`, JSON.stringify(payload, null, 2), 'utf8')
-    console.log(`[dry-run] payload 已写入 data/xhh-out/${date}-payload.json（未联网写操作）`)
-    return
-  }
-
-  // 转存图片
+  // 图片转存（带缓存：同源图不重复上传，节省风控额度）
+  const cache = loadCache()
+  const imgBlocks: ImgBlock[] = []
   let finalHtml = html
   for (let i = 0; i < imageUrls.length; i++) {
     const url = imageUrls[i]
+    const cached = cache[url]
+    if (cached) {
+      finalHtml = finalHtml.replace(`__IMG_${i}__`, cached.url)
+      imgBlocks.push({ type: 'img', url: cached.url, width: cached.width, height: cached.height })
+      console.log(`[img ${i + 1}/${imageUrls.length}] (cached) ${cached.url.slice(0, 70)}`)
+      continue
+    }
     try {
       const r = await fetch(url, { signal: AbortSignal.timeout(30000) })
       if (!r.ok) throw new Error(`HTTP ${r.status}`)
       const buf = Buffer.from(await r.arrayBuffer())
-      const mime = r.headers.get('content-type')?.split(';')[0] ?? 'image/jpeg'
-      const name = `digest-${date}-${i}.${mime.includes('png') ? 'png' : 'jpg'}`
-      const up = await uploadImage(session, name, buf, mime)
-      finalHtml = finalHtml.replace(`__XHH_IMG_${i}__`, up.previewUrl)
-      console.log(`[img ${i + 1}/${imageUrls.length}] ${url.slice(0, 60)} -> ${up.previewUrl.slice(0, 60)}`)
+      const meta = probeImage(buf) ?? { width: 0, height: 0, mime: 'image/jpeg' }
+      const mime = (r.headers.get('content-type')?.split(';')[0] ?? meta.mime).trim() || meta.mime
+      const name = `digest-${date}-${i}.${mime.includes('png') ? 'png' : mime.includes('webp') ? 'webp' : 'jpg'}`
+      await sleep(REQUEST_GAP_MS)
+      const up = await uploadImage(session, name, buf, mime, meta.width, meta.height)
+      finalHtml = finalHtml.replace(`__IMG_${i}__`, up.url)
+      imgBlocks.push({ type: 'img', url: up.url, width: meta.width || null, height: meta.height || null })
+      cache[url] = { url: up.url, width: meta.width || null, height: meta.height || null, thumb: up.thumb }
+      saveCache(cache)
+      console.log(`[img ${i + 1}/${imageUrls.length}] ${up.url.slice(0, 70)}`)
     } catch (e) {
-      console.log(`[img ${i + 1}/${imageUrls.length}] 转存失败，替换为来源链接：${e instanceof Error ? e.message : e}`)
-      finalHtml = finalHtml.replace(`__XHH_IMG_${i}__`, '')
+      const msg = e instanceof Error ? e.message : String(e)
+      console.log(`[img ${i + 1}/${imageUrls.length}] 失败(${msg})，移除该图`)
+      finalHtml = finalHtml.replace(`<img src="__IMG_${i}__" />`, '')
     }
   }
 
-  // 发草稿 / 发布
+  // 提交（发布前留出节流间隔）
+  await sleep(REQUEST_GAP_MS * 2)
+
+  // 提交
   const result = await createPost(session, {
     title,
-    body: finalHtml,
-    topicIds: topicId ? [topicId] : [],
-    hashtags: tags.length ? tags : ['ACG日报'],
-    rich: true,
+    html: finalHtml,
+    imgBlocks,
+    plainText: plainTextOf(digest),
+    topicIds: topicId,
+    hashtags: hashtags.length ? hashtags : undefined,
     draft: !doPublish,
   })
-  console.log(`[done] ${doPublish ? '已发布' : '已存草稿'}: ${JSON.stringify(result).slice(0, 300)}`)
+  console.log(`\n[done] ${result.isDraft ? '已存入草稿箱' : '已正式发布'}${result.linkId ? ` link_id=${result.linkId}` : ''}`)
+  console.log(`[done] 请到小黑盒 App/网页创作者中心查看与进一步编辑`)
 }
 
 main().catch((e) => {

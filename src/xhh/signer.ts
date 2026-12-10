@@ -91,6 +91,10 @@ function randomNonce(len = 32): string {
   return out
 }
 
+export function randomNonce32(): string {
+  return randomNonce(32)
+}
+
 export interface WebSign {
   _time: string
   nonce: string

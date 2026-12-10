@@ -119,7 +119,7 @@ function stripInlineLinks(s: string): string {
   return s.replace(/\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, '$1').replace(/\s{2,}/g, ' ').trim()
 }
 
-/** 日报 → 小黑盒文章 HTML（结构化排版：加粗条目标题/分区头/内联图片） */
+/** 日报 → 小黑盒文章 HTML（结构化排版：加粗条目标题/分区头/内联图片；不含来源链接与结尾总结） */
 export function digestToArticleHtml(d: ParsedDigest): { html: string; imageUrls: string[] } {
   const imageUrls: string[] = []
   const parts: string[] = []
@@ -138,7 +138,7 @@ export function digestToArticleHtml(d: ParsedDigest): { html: string; imageUrls:
       }
     }
   }
-  if (d.closing) parts.push(`<p>${escHtml(d.closing)}</p>`)
+  // 注意：结尾总结段（d.closing）按需求不进正文
   return { html: parts.join('\n'), imageUrls }
 }
 

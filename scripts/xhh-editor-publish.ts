@@ -127,15 +127,9 @@ async function main() {
       await page.keyboard.type(community, { delay: 30 })
     })
     await page.waitForTimeout(3000)
-    // 弹层诊断 dump
-    const popupHtml = await page.evaluate(() => {
-      const w = document.querySelector('.editor-model__search-wrapper') ?? document.body
-      return (w as HTMLElement).outerHTML.replace(/\s+/g, ' ').slice(0, 1500)
-    })
-    console.log('[debug] popup:', popupHtml.slice(0, 500))
-    // 精确名称匹配
+    // 弹层结构：.editor-model__topic-list-item > .topic-list-item__title（精确名称匹配）
     communityOk = await page
-      .locator(`.editor-model__search-wrapper >> text="${community}"`)
+      .locator(`.topic-list-item__title:text-is("${community}")`)
       .first()
       .click({ timeout: 6000 })
       .then(() => true)
@@ -159,7 +153,7 @@ async function main() {
       await input.fill(t, { timeout: 5000 }).catch(() => {})
       await page.waitForTimeout(2500)
       tagOk = await page
-        .locator(`.editor-model__search-wrapper >> text="${t}"`)
+        .locator(`.topic-list-item__title:text-is("${t}")`)
         .first()
         .click({ timeout: 5000 })
         .then(() => true)

@@ -58,12 +58,14 @@ async function parseResult(res: Response, what: string): Promise<any> {
   } catch {
     throw new XhhPublishError(`${what}: 无效 JSON`)
   }
-  const status = String(payload?.status ?? '')
+  const status = payload?.status
+  // 部分端点无 status 包装（如 user/permission），直接返回本体
+  if (status === undefined || status === null) return payload
   if (status === 'login' || status === 'relogin') {
     throw new XhhPublishError(`${what}: 需要网页登录态`, 'login')
   }
   if (status === 'show_captcha') throw new XhhPublishError(`${what}: 触发验证码`, 'show_captcha')
-  if (status !== 'ok') throw new XhhPublishError(`${what}: ${payload?.msg ?? status}`, status)
+  if (status !== 'ok') throw new XhhPublishError(`${what}: ${payload?.msg ?? status}`, String(status))
   return payload?.result ?? payload
 }
 

@@ -16,7 +16,7 @@ import { parseDigest, escHtml } from '../src/xhh/digest.ts'
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 const UPLOAD_CACHE = 'data/xhh-out/upload-cache.json'
-const REQUEST_GAP_MS = 1500 // 写请求之间的节流间隔（平台风控敏感）
+const REQUEST_GAP_MS = 3000 // 写请求之间的节流间隔（平台风控敏感）
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -78,6 +78,15 @@ function plainTextOf(digest: ReturnType<typeof parseDigest>): string {
 
 async function main() {
   const args = process.argv.slice(2)
+  // --wait-min N：启动前等待 N 分钟（用于风控冷却后的延迟重试）
+  const waitIdx = args.indexOf('--wait-min')
+  if (waitIdx >= 0) {
+    const min = Number(args[waitIdx + 1] ?? 0)
+    if (min > 0) {
+      console.log(`[wait] cooling down ${min} min...`)
+      await sleep(min * 60_000)
+    }
+  }
   const date = (args.find((a) => DATE_RE.test(a)) ??
     new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date())) as string
   const doPublish = args.includes('--publish')

@@ -74,11 +74,17 @@ export function parseDigest(md: string): ParsedDigest {
       inClosing = false
       continue
     }
-    // 条目标题 **12. xxx**
-    const item = /^\*\*(\d+)[\.、]\s*(.+?)\*\*$/.exec(l)
+    // 条目标题：兼容 **N. 标题** 与 N. **标题** 两种写法
+    const item = /^(?:\*\*(\d+)[\.、]\s*(.+?)\*\*|(\d+)[\.、]\s*\*\*(.+?)\*\*)$/.exec(l)
     if (item) {
       flushItem()
-      curItem = { num: Number(item[1]), title: item[2], paras: [], images: [], sources: [] }
+      curItem = {
+        num: Number(item[1] ?? item[3]),
+        title: (item[2] ?? item[4] ?? '').trim(),
+        paras: [],
+        images: [],
+        sources: [],
+      }
       continue
     }
     if (!curItem) {

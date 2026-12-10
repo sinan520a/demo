@@ -1,6 +1,9 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { chromium } from 'playwright'
 import { parseDigest, digestToArticleHtml, escHtml } from '../src/xhh/digest.ts'
+import { loadSession, extractHeyboxId, saveSession } from '../src/xhh/session.ts'
+import { uploadImage } from '../src/xhh/publish.ts'
+import { probeImage } from '../src/xhh/images.ts'
 
 /**
  * 网页编辑器发布（Playwright 驱动真实客户端，规避签名协议变更）：
@@ -11,6 +14,60 @@ import { parseDigest, digestToArticleHtml, escHtml } from '../src/xhh/digest.ts'
 
 const UPLOAD_CACHE = 'data/xhh-out/upload-cache.json'
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
+const UPLOAD_GAP_MS = 3000
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+interface CacheEntry {
+  url: string
+  width: number | null
+  height: number | null
+}
+
+function loadCache(): Record<string, CacheEntry> {
+  try {
+    return JSON.parse(readFileSync(UPLOAD_CACHE, 'utf8'))
+  } catch {
+    return {}
+  }
+}
+
+function saveCache(cache: Record<string, CacheEntry>): void {
+  writeFileSync(UPLOAD_CACHE, JSON.stringify(cache, null, 2))
+}
+
+/** 逐图上传到小黑盒图床（带缓存与节流） */
+async function ensureCdnImages(urls: string[], session: any): Promise<Map<string, string>> {
+  const cache = loadCache()
+  const map = new Map<string, string>()
+  const missing: string[] = []
+  for (const u of urls) {
+    if (cache[u]?.url) map.set(u, cache[u].url)
+    else missing.push(u)
+  }
+  if (missing.length > 0) {
+    console.log(`[img] ${urls.length - missing.length} cached, uploading ${missing.length}...`)
+    for (const u of missing) {
+      try {
+        const r = await fetch(u, { signal: AbortSignal.timeout(30000) })
+        if (!r.ok) throw new Error(`HTTP ${r.status}`)
+        const buf = Buffer.from(await r.arrayBuffer())
+        const meta = probeImage(buf) ?? { width: 0, height: 0, mime: 'image/jpeg' }
+        const mime = (r.headers.get('content-type')?.split(';')[0] ?? meta.mime).trim() || meta.mime
+        const name = `digest-${Date.now()}-${map.size}.${mime.includes('png') ? 'png' : 'jpg'}`
+        await sleep(UPLOAD_GAP_MS)
+        const up = await uploadImage(session, name, buf, mime, meta.width, meta.height)
+        map.set(u, up.url)
+        cache[u] = { url: up.url, width: meta.width, height: meta.height }
+        saveCache(cache)
+        console.log(`[img] ${up.url.slice(0, 70)}`)
+      } catch (e) {
+        console.log(`[img] 失败(${e instanceof Error ? e.message : e})：${u.slice(0, 60)}`)
+      }
+    }
+  }
+  return map
+}
 
 async function main() {
   const args = process.argv.slice(2)
@@ -20,15 +77,20 @@ async function main() {
   const community = args.find((a, i) => args[i - 1] === '--community') ?? '动漫'
   const tags = args.filter((a, i) => args[i - 1] === '--tag').slice(0, 5)
 
-  // 解析日报 + 图片缓存（CDN 地址替换）
+  // 解析日报 + 图片全部转存到 CDN（未缓存的先上传）
   const md = readFileSync(`content/digests/${date}.md`, 'utf8')
   const digest = parseDigest(md)
   const { html: rawHtml, imageUrls } = digestToArticleHtml(digest)
-  const cache: Record<string, { url: string }> = JSON.parse(readFileSync(UPLOAD_CACHE, 'utf8'))
+  const session = JSON.parse(readFileSync('.xhh-session.json', 'utf8'))
+  if (!session.heyboxId) {
+    session.heyboxId = extractHeyboxId(session)
+    if (session.heyboxId) saveSession(session)
+  }
+  const cdnMap = await ensureCdnImages(imageUrls, session)
   let finalHtml = rawHtml
   let imgOk = 0
   for (let i = 0; i < imageUrls.length; i++) {
-    const cdn = cache[imageUrls[i]]?.url
+    const cdn = cdnMap.get(imageUrls[i])
     if (cdn) {
       finalHtml = finalHtml.replace(`__IMG_${i}__`, cdn)
       imgOk++
@@ -36,9 +98,8 @@ async function main() {
       finalHtml = finalHtml.replace(`<img src="__IMG_${i}__" />`, '')
     }
   }
-  console.log(`[editor] "${digest.mainTitle.slice(0, 30)}" | 图片 ${imgOk}/${imageUrls.length} 张用缓存CDN`)
+  console.log(`[editor] "${digest.mainTitle.slice(0, 30)}" | 图片 ${imgOk}/${imageUrls.length} 张已就绪`)
 
-  const session = JSON.parse(readFileSync('.xhh-session.json', 'utf8'))
   const browser = await chromium.launch({ headless: false, channel: 'msedge' })
   const context = await browser.newContext({
     userAgent:

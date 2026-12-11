@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { htmlToBlocks } from '../src/sources/rss.ts'
+import { parseDigest } from '../src/xhh/digest.ts'
+import { bigramSimilarity, bigrams, normalizeTitle } from '../src/dedup.ts'
 import type { DayFile, NewsItem } from '../src/types.ts'
 
 /**
@@ -286,22 +288,45 @@ async function callLLM(userPrompt: string, jsonMode: boolean): Promise<any> {
   return extractJson(content)
 }
 
-/** 校验并过滤 LLM 输出（图片 URL 必须来自素材，防编造） */
-function sanitizeDigest(raw: any, allowedImages: Set<string>, allowedUrls: Set<string>): LlmDigest {
+/** 校验过滤 LLM 输出：URL 必须来自素材；跨天标题查重；昨日已用图片剔除；当日图片去重 */
+function sanitizeDigest(
+  raw: any,
+  allowedImages: Set<string>,
+  allowedUrls: Set<string>,
+  prev: PrevDigest | null,
+): LlmDigest {
   if (!raw || !Array.isArray(raw.sections)) throw new Error('JSON 结构缺 sections')
   const sections: LlmSection[] = []
+  const usedImages = new Set<string>() // 当日跨条目去重
+  let dupTitles = 0
+  let dupImages = 0
   for (const s of raw.sections) {
     if (!s?.title || !Array.isArray(s.items)) continue
     const items: LlmItem[] = []
     for (const it of s.items) {
       if (!it?.title || !it?.text) continue
-      const images = (Array.isArray(it.images) ? (it.images as unknown[]) : [])
+      const title = String(it.title).trim().slice(0, 60)
+      // 跨天标题查重：与昨日报道过的事件重复则丢弃
+      if (similarToPrev(title, prev)) {
+        dupTitles++
+        console.log(`[gen] 跨天查重丢弃: "${title.slice(0, 40)}"`)
+        continue
+      }
+      let images = (Array.isArray(it.images) ? (it.images as unknown[]) : [])
         .map((u) => String(u))
         .filter((u: string) => allowedImages.has(u) || allowedUrls.has(u))
         .slice(0, 4)
-      // 无图条目允许（有图优先在选题层控制）
+      images = images.filter((u: string) => {
+        if (prev?.images.has(u)) {
+          dupImages++
+          return false
+        }
+        if (usedImages.has(u)) return false // 当日条目间重复
+        return true
+      })
+      images.forEach((u) => usedImages.add(u))
       items.push({
-        title: String(it.title).trim().slice(0, 60),
+        title,
         text: String(it.text).trim(),
         images,
         sources: (Array.isArray(it.sources) ? (it.sources as unknown[]) : [])
@@ -312,7 +337,10 @@ function sanitizeDigest(raw: any, allowedImages: Set<string>, allowedUrls: Set<s
     }
     if (items.length > 0) sections.push({ title: String(s.title).trim(), items })
   }
-  if (sections.length === 0) throw new Error('JSON 无有效板块')
+  if (dupTitles > 0 || dupImages > 0) {
+    console.log(`[gen] 查重统计: 丢弃重复标题 ${dupTitles} 条、昨日用图 ${dupImages} 张`)
+  }
+  if (sections.length === 0) throw new Error('JSON 无有效板块（可能全部与昨日重复）')
   return {
     subtitle: String(raw.subtitle ?? '').trim().slice(0, 50),
     lead: String(raw.lead ?? '').trim(),
@@ -347,6 +375,43 @@ function renderDigestMd(date: string, issue: number, d: LlmDigest): string {
     lines.push('')
   }
   return lines.join('\n').replace(/\n{3,}/g, '\n\n').trim() + '\n'
+}
+
+// ---------- 跨天查重 ----------
+
+function prevDay(date: string): string {
+  const d = new Date(`${date}T12:00:00Z`)
+  d.setUTCDate(d.getUTCDate() - 1)
+  return d.toISOString().slice(0, 10)
+}
+
+interface PrevDigest {
+  titles: string[]
+  titleGrams: Set<string>[]
+  images: Set<string>
+}
+
+/** 载入上一天日报（标题+图片），用于选材查重 */
+function loadPrevDigest(date: string): PrevDigest | null {
+  const p = join('content', 'digests', `${prevDay(date)}.md`)
+  if (!existsSync(p)) return null
+  try {
+    const d = parseDigest(readFileSync(p, 'utf8'))
+    return {
+      titles: d.sections.flatMap((s) => s.items.map((i) => i.title)),
+      titleGrams: d.sections.flatMap((s) => s.items.map((i) => bigrams(normalizeTitle(i.title)))),
+      images: new Set(d.sections.flatMap((s) => s.items.flatMap((i) => i.images.map((x) => x.url)))),
+    }
+  } catch {
+    return null
+  }
+}
+
+/** 与昨日任一标题的二元组相似度是否超阈 */
+function similarToPrev(title: string, prev: PrevDigest | null, threshold = 0.55): boolean {
+  if (!prev) return false
+  const g = bigrams(normalizeTitle(title))
+  return prev.titleGrams.some((pg) => bigramSimilarity(g, pg) >= threshold)
 }
 
 // ---------- 主流程 ----------
@@ -386,7 +451,17 @@ async function main() {
   const added = await enrichImages(candidates)
   console.log(`[gen] enriched images: +${added}`)
 
-  const prompt = buildUserPrompt(date, candidates)
+  const prev = loadPrevDigest(date)
+  if (prev) {
+    console.log(`[gen] 跨天查重：昨日 ${prev.titles.length} 条标题、${prev.images.size} 张图`)
+  }
+
+  let prompt = buildUserPrompt(date, candidates)
+  if (prev && prev.titles.length > 0) {
+    prompt +=
+      '\n\n昨日日报已报道以下内容，禁止重复这些事件/作品（同事件的后续消息除非有重大新进展也不要选），请改选其他素材：\n' +
+      prev.titles.map((t) => `- ${t}`).join('\n')
+  }
   writeFileSync('data/last-prompt.md', prompt, 'utf8')
 
   const allowedImages = new Set(candidates.flatMap((c) => c.images))
@@ -395,13 +470,13 @@ async function main() {
   // JSON 模式失败自动降级重试
   let digest: LlmDigest
   try {
-    digest = sanitizeDigest(await callLLM(prompt, true), allowedImages, allowedUrls)
+    digest = sanitizeDigest(await callLLM(prompt, true), allowedImages, allowedUrls, prev)
   } catch (e) {
     console.log(`[warn] JSON 模式失败（${e instanceof Error ? e.message : e}），重试纯文本模式`)
-    digest = sanitizeDigest(await callLLM(prompt, false), allowedImages, allowedUrls)
+    digest = sanitizeDigest(await callLLM(prompt, false), allowedImages, allowedUrls, prev)
   }
-  const totalItems = digest.sections.reduce((n, s) => n + s.items.length, 0)
-  const totalImgs = digest.sections.reduce((n, s) => n + s.items.reduce((m, i) => m + i.images.length, 0), 0)
+  let totalItems = digest.sections.reduce((n, s) => n + s.items.length, 0)
+  let totalImgs = digest.sections.reduce((n, s) => n + s.items.reduce((m, i) => m + i.images.length, 0), 0)
   console.log(`[gen] sections=${digest.sections.length} items=${totalItems} images=${totalImgs}`)
 
   const md = renderDigestMd(date, issueNum, digest)

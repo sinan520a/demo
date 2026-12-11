@@ -36,23 +36,44 @@ function saveCache(cache: Record<string, CacheEntry>): void {
   writeFileSync(UPLOAD_CACHE, JSON.stringify(cache, null, 2))
 }
 
-/** 逐图上传到小黑盒图床（带缓存与节流） */
+/** 尺寸闸门：缩略图/小图（<400×250）不上传 */
+const MIN_W = 400
+const MIN_H = 250
+
+function imgUsable(w: number | null, h: number | null): boolean {
+  if (w === null || h === null) return true // 探测失败不拦截
+  if (w === 0 || h === 0) return false
+  return w >= MIN_W && h >= MIN_H
+}
+
+/** 逐图上传到小黑盒图床（带缓存与节流；小图直接跳过） */
 async function ensureCdnImages(urls: string[], session: any): Promise<Map<string, string>> {
   const cache = loadCache()
   const map = new Map<string, string>()
   const missing: string[] = []
   for (const u of urls) {
-    if (cache[u]?.url) map.set(u, cache[u].url)
-    else missing.push(u)
+    const e = cache[u]
+    if (e?.url) {
+      if (imgUsable(e.width, e.height)) map.set(u, e.url)
+      continue
+    }
+    if (e && !e.url) continue // 已判定为小图，跳过
+    missing.push(u)
   }
   if (missing.length > 0) {
-    console.log(`[img] ${urls.length - missing.length} cached, uploading ${missing.length}...`)
+    console.log(`[img] ${map.size} cached ok, uploading ${missing.length}...`)
     for (const u of missing) {
       try {
         const r = await fetch(u, { signal: AbortSignal.timeout(30000) })
         if (!r.ok) throw new Error(`HTTP ${r.status}`)
         const buf = Buffer.from(await r.arrayBuffer())
         const meta = probeImage(buf) ?? { width: 0, height: 0, mime: 'image/jpeg' }
+        if (!imgUsable(meta.width, meta.height)) {
+          console.log(`[img] 跳过小图 ${meta.width}x${meta.height}: ${u.slice(0, 60)}`)
+          cache[u] = { url: '', width: meta.width, height: meta.height } // 标记已判定，避免重复下载
+          saveCache(cache)
+          continue
+        }
         const mime = (r.headers.get('content-type')?.split(';')[0] ?? meta.mime).trim() || meta.mime
         const name = `digest-${Date.now()}-${map.size}.${mime.includes('png') ? 'png' : 'jpg'}`
         await sleep(UPLOAD_GAP_MS)

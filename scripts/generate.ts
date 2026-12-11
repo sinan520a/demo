@@ -122,7 +122,9 @@ const ENRICHABLE = new Set([
   '4gamer', 'automaton', 'inside-games', 'ann-news', 'ann-all', 'anitrendz',
 ])
 
-/** 图片不足 2 张的重点条目抓原文页补图（best-effort，相对路径按文章 base 解析） */
+const JUNK_IMG_RE = /logo|icon|avatar|banner|facebook|twitter|analytics|pixel|spacer|1x1|noimage|\/ad[_s]|\/ads\/|common\/|\/assets\/|sprite|badge|ranking|footer|header_|nav_|button|emoji|stamp/i
+
+/** 图片不足 2 张的重点条目抓原文页补图（best-effort；≥2 篇共用的 URL 判为站点公共图丢弃） */
 async function enrichImages(candidates: Candidate[], maxFetch = 30): Promise<number> {
   const need = candidates
     .filter((c) => c.images.length < 2 && ENRICHABLE.has(c.source))
@@ -131,6 +133,7 @@ async function enrichImages(candidates: Candidate[], maxFetch = 30): Promise<num
   let added = 0
   let active = 0
   const results = new Map<string, string[]>()
+  const urlRefCount = new Map<string, number>() // URL 出现在几篇文章里
   await new Promise<void>((resolve) => {
     for (const c of need) {
       active++
@@ -150,9 +153,12 @@ async function enrichImages(candidates: Candidate[], maxFetch = 30): Promise<num
                   return ''
                 }
               })
-              .filter((u) => u && !/logo|icon|avatar|banner|facebook|analytics|pixel|spacer|1x1|noimage/i.test(u))
+              .filter((u) => u && !JUNK_IMG_RE.test(u))
             const unique = [...new Set(imgs)].filter((u) => !c.images.includes(u)).slice(0, 3)
-            if (unique.length > 0) results.set(c.url, unique)
+            if (unique.length > 0) {
+              results.set(c.url, unique)
+              for (const u of unique) urlRefCount.set(u, (urlRefCount.get(u) ?? 0) + 1)
+            }
           }
         })
         .catch(() => {})
@@ -163,6 +169,12 @@ async function enrichImages(candidates: Candidate[], maxFetch = 30): Promise<num
     }
     if (need.length === 0) resolve()
   })
+  // 站点公共图（≥2 篇共用）剔除
+  for (const [url, urls] of results) {
+    const kept = urls.filter((u) => (urlRefCount.get(u) ?? 0) < 2)
+    if (kept.length > 0) results.set(url, kept)
+    else results.delete(url)
+  }
   for (const c of candidates) {
     const extra = results.get(c.url)
     if (extra) {
@@ -306,11 +318,21 @@ function sanitizeDigest(
     for (const it of s.items) {
       if (!it?.title || !it?.text) continue
       const title = String(it.title).trim().slice(0, 60)
+      const text = String(it.text).trim()
       // 跨天标题查重：与昨日报道过的事件重复则丢弃
       if (similarToPrev(title, prev)) {
         dupTitles++
-        console.log(`[gen] 跨天查重丢弃: "${title.slice(0, 40)}"`)
+        console.log(`[gen] 跨天查重丢弃(标题相似): "${title.slice(0, 40)}"`)
         continue
+      }
+      // 作品级查重：昨日报过的作品，今天任何相关新闻一律丢弃
+      if (prev?.workNames.length) {
+        const hit = prev.workNames.find((w) => title.includes(w) || text.includes(w))
+        if (hit) {
+          dupTitles++
+          console.log(`[gen] 跨天查重丢弃(作品「${hit}」已报道): "${title.slice(0, 40)}"`)
+          continue
+        }
       }
       let images = (Array.isArray(it.images) ? (it.images as unknown[]) : [])
         .map((u) => String(u))
@@ -387,8 +409,28 @@ function prevDay(date: string): string {
 
 interface PrevDigest {
   titles: string[]
+  texts: string[]
   titleGrams: Set<string>[]
   images: Set<string>
+  /** 昨日报道过的作品名（含去"的"前缀变体），任何相关新闻一律排除 */
+  workNames: string[]
+}
+
+/** 从标题/正文提取《》「」『』内作品名，并生成去"的"前缀变体 */
+function extractWorkNames(titles: string[], texts: string[]): string[] {
+  const names = new Set<string>()
+  const corpus = [...titles, ...texts]
+  const re = /[《「『]([^《》「」『』]{2,24})[》」』]/g
+  for (const t of corpus) {
+    for (const m of t.matchAll(re)) {
+      const n = m[1].trim()
+      if (!n || /^(第|Season|剧场版|TV|new|the)/i.test(n)) continue
+      names.add(n)
+      const de = n.split(/的|之/)[0]
+      if (de && de.length >= 3) names.add(de)
+    }
+  }
+  return [...names]
 }
 
 /** 载入上一天日报（标题+图片），用于选材查重 */
@@ -397,10 +439,14 @@ function loadPrevDigest(date: string): PrevDigest | null {
   if (!existsSync(p)) return null
   try {
     const d = parseDigest(readFileSync(p, 'utf8'))
+    const titles = d.sections.flatMap((s) => s.items.map((i) => i.title))
+    const texts = d.sections.flatMap((s) => s.items.map((i) => i.paras.join(' ')))
     return {
-      titles: d.sections.flatMap((s) => s.items.map((i) => i.title)),
-      titleGrams: d.sections.flatMap((s) => s.items.map((i) => bigrams(normalizeTitle(i.title)))),
+      titles,
+      texts,
+      titleGrams: titles.map((t) => bigrams(normalizeTitle(t))),
       images: new Set(d.sections.flatMap((s) => s.items.flatMap((i) => i.images.map((x) => x.url)))),
+      workNames: extractWorkNames(titles, texts),
     }
   } catch {
     return null
@@ -459,8 +505,13 @@ async function main() {
   let prompt = buildUserPrompt(date, candidates)
   if (prev && prev.titles.length > 0) {
     prompt +=
-      '\n\n昨日日报已报道以下内容，禁止重复这些事件/作品（同事件的后续消息除非有重大新进展也不要选），请改选其他素材：\n' +
+      '\n\n【绝对禁令】昨日日报已报道以下内容。这些作品/事件的一切新闻今天一律禁止选用——包括后续进展、新发售日期、新预告、衍生消息，无论多重要都不要选，改选完全未报道过的新作品/新事件：\n' +
       prev.titles.map((t) => `- ${t}`).join('\n')
+    if (prev.workNames.length > 0) {
+      prompt +=
+        '\n以下作品名已出现在昨天的日报中，选材时遇到这些作品（含外文原名，如日文/英文标题中的同一作品）的任何新闻直接跳过：\n' +
+        prev.workNames.map((w) => `「${w}」`).join(' ')
+    }
   }
   writeFileSync('data/last-prompt.md', prompt, 'utf8')
 

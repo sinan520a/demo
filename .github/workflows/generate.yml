@@ -1,8 +1,6 @@
 name: generate
 
 on:
-  schedule:
-    - cron: '0 12 * * *' # UTC 12:00 = 北京 20:00
   workflow_dispatch:
     inputs:
       date:

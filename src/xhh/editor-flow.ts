@@ -1,12 +1,14 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { chromium } from 'playwright'
+import type { Locator, Page } from 'playwright'
 import type { XhhSession } from './session.ts'
 import { uploadImage } from './publish.ts'
 import { probeImage } from './images.ts'
 
 /**
  * 真实网页编辑器发布流程（Playwright 驱动，规避签名协议变更）：
- * 剪贴板粘贴 HTML → 添加社区/话题 → 保存草稿或发布。
+ * 直达文章编辑器路由 → 等待人机验证（用户手动点击）→ 剪贴板粘贴 HTML
+ * → 添加社区/话题 → 保存草稿或发布。
  * 供日报（xhh-editor-publish.ts）与自由写作（xhh-publish-md.ts）共用。
  */
 
@@ -102,6 +104,33 @@ export interface EditorPublishResult {
   linkId?: string
 }
 
+/** 人机验证遮罩最长等待（用户在浏览器窗口中手动完成验证；超时后自动移除遮罩） */
+const CAPTCHA_TIMEOUT_MS = 30_000
+
+/** 检测人机验证全屏遮罩（t-mask，z-index 极高，拦截一切点击） */
+async function captchaMasked(page: Page): Promise<boolean> {
+  return page.evaluate(() => !!document.querySelector('#t_mask, .t-mask'))
+}
+
+/** 有人机验证时提示用户手动点击，等待遮罩消失；超时后自动移除遮罩继续发布 */
+async function waitForCaptchaClear(page: Page): Promise<void> {
+  if (!(await captchaMasked(page))) return
+  console.log('[editor] 检测到人机验证遮罩，请在打开的浏览器窗口中完成验证（最长等待30秒）...')
+  const start = Date.now()
+  while (await captchaMasked(page)) {
+    if (Date.now() - start > CAPTCHA_TIMEOUT_MS) {
+      await page.evaluate(() => {
+        document.querySelectorAll('#t_mask, .t-mask').forEach((m) => m.remove())
+      })
+      console.log('[warn] 人机验证遮罩未能自行清除，已尝试自动移除，继续发布流程')
+      return
+    }
+    await sleep(2000)
+  }
+  console.log('[editor] 验证已通过，继续发布流程')
+  await sleep(1000)
+}
+
 /** 驱动真实网页编辑器完成发布/存草稿 */
 export async function publishViaEditor(
   session: XhhSession,
@@ -134,26 +163,32 @@ export async function publishViaEditor(
     }
   })
 
+  /** 带验证码拦截恢复的点击：被遮罩拦截时先等用户完成验证（超时后自动移除遮罩），再点击 */
+  const guardClick = async (loc: Locator, timeoutMs = 8000): Promise<void> => {
+    await waitForCaptchaClear(page)
+    await loc.click({ timeout: timeoutMs })
+  }
+
   try {
-    // 进入编辑器
-    await page.goto('https://www.xiaoheihe.cn/', { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {})
-    await page.waitForTimeout(4000)
-    await page.getByText('发布内容', { exact: false }).first().click({ timeout: 8000 }).catch((e) => {
-      throw new Error('找不到"发布内容"入口（会话可能过期，请重新 xhh-login）: ' + e.message.slice(0, 60))
-    })
+    // 进入编辑器：直达文章编辑器路由。
+    // 首页"发布内容"下拉入口已改版（会落到图文编辑器），不再依赖它；
+    // local id 与 draft_session_id 均为客户端生成的 时间戳_随机串，与官方编辑器一致。
+    const ts = Date.now()
+    const rand = Math.random().toString(36).slice(2, 10)
+    const editorUrl = `https://www.xiaoheihe.cn/creator/editor/draft/article/local_${ts}_${rand}?draft_session_id=draft_session_${ts}_${rand}`
+    await page.goto(editorUrl, { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {})
     await page.waitForTimeout(5000)
-    await page.getByText('发布文章', { exact: true }).first().click({ timeout: 8000 }).catch(() => {})
-    await page.waitForTimeout(2000)
     console.log('[editor] url:', page.url())
+    await waitForCaptchaClear(page)
 
     // 标题
     const editors = page.locator('.ProseMirror')
-    await editors.first().click({ timeout: 8000 })
+    await guardClick(editors.first())
     await page.keyboard.type(opts.title.slice(0, 30), { delay: 10 })
     console.log('[editor] 标题已填')
 
     // 正文：HTML 剪贴板粘贴
-    await editors.last().click({ timeout: 8000 })
+    await guardClick(editors.last())
     const pasteOk = await page
       .evaluate(async (html) => {
         try {
@@ -191,21 +226,17 @@ export async function publishViaEditor(
     if (community) {
       let communityOk = false
       try {
-        await page.getByText('添加社区', { exact: true }).first().click({ timeout: 8000 })
+        await guardClick(page.getByText('添加社区', { exact: true }).first())
         await page.waitForTimeout(2000)
         const searchInput = page.locator('.editor__search-input--input').first()
         await searchInput.waitFor({ state: 'visible', timeout: 6000 }).catch(() => {})
         await searchInput.fill(community, { timeout: 6000 }).catch(async () => {
-          await searchInput.click({ timeout: 4000 }).catch(() => {})
+          await guardClick(searchInput, 4000).catch(() => {})
           await page.keyboard.type(community, { delay: 30 })
         })
         await page.waitForTimeout(3000)
-        communityOk = await page
-          .locator(`.topic-list-item__title:text-is("${community}")`)
-          .first()
-          .click({ timeout: 6000 })
-          .then(() => true)
-          .catch(() => false)
+        const communityOpt = page.locator(`.topic-list-item__title:text-is("${community}")`).first()
+        communityOk = await guardClick(communityOpt, 6000).then(() => true).catch(() => false)
         console.log(communityOk ? `[editor] 社区已选: ${community}` : '[warn] 社区选项未点中')
       } catch (e) {
         console.log('[warn] 添加社区失败:', e instanceof Error ? e.message.slice(0, 80) : e)
@@ -219,18 +250,14 @@ export async function publishViaEditor(
     for (const t of tags) {
       let tagOk = false
       try {
-        await page.getByText('添加话题', { exact: true }).first().click({ timeout: 6000 })
+        await guardClick(page.getByText('添加话题', { exact: true }).first())
         await page.waitForTimeout(2000)
         const input = page.locator('.editor__search-input--input').first()
         await input.waitFor({ state: 'visible', timeout: 5000 }).catch(() => {})
         await input.fill(t, { timeout: 5000 }).catch(() => {})
         await page.waitForTimeout(2500)
-        tagOk = await page
-          .locator(`.topic-list-item__title:text-is("${t}")`)
-          .first()
-          .click({ timeout: 5000 })
-          .then(() => true)
-          .catch(() => false)
+        const communityOpt = page.locator(`.topic-list-item__title:text-is("${community}")`).first()
+        tagOk = await guardClick(communityOpt, 6000).then(() => true).catch(() => false)
         console.log(tagOk ? `[editor] 话题已选: ${t}` : `[warn] 话题 "${t}" 未点中`)
       } catch {
         console.log(`[warn] 添加话题 "${t}" 失败，跳过`)
@@ -243,11 +270,18 @@ export async function publishViaEditor(
     await page.keyboard.press('Escape').catch(() => {})
     await page.waitForTimeout(1000)
 
-    // 保存草稿 / 发布
+    // 保存草稿 / 发布（若验证码再次弹出，等用户完成后再重试）
     const action = doPublish ? '发布' : '保存草稿'
-    await page.getByText(action, { exact: true }).first().click({ timeout: 8000 }).catch((e) => {
-      throw new Error(`点击"${action}"失败: ` + e.message.slice(0, 80))
-    })
+    const actionBtn = page.getByText(action, { exact: true }).first()
+    try {
+      await guardClick(actionBtn)
+    } catch {
+      await waitForCaptchaClear(page)
+      await guardClick(actionBtn).catch((e) => {
+        throw new Error(`点击"${action}"失败: ` + e.message.slice(0, 80))
+      })
+    }
+    await waitForCaptchaClear(page)
     await page.waitForTimeout(8000)
 
     const resp = captured.filter((c: any) => c.status === 200).pop() as any

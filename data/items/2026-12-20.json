@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T19:33:14.554Z",
+  "generatedAt": "2026-12-19T22:48:51.189Z",
   "items": [
     {
       "id": "0d6eedd56a430337",
@@ -4779,6 +4779,770 @@
       "hotValue": 73936,
       "publishedAt": "2026-12-19T19:33:14.237Z",
       "fetchedAt": "2026-12-19T19:33:14.237Z"
+    },
+    {
+      "id": "c83e7d41effc5763",
+      "title": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGJDb0N0ODRCY1gxQ0NGSFI2cXpoeFZGLWxKVm9OeGJHZUhFUURqVXRYWlFlU3l1c25fQjVzclp4R3BjLU9ZZ0xPbUt3dFFIdk9RZ2xvaWs2NWQxU1JYZURzb2FMLUxaaTdUdVhmWmstWHNhalIzdFk2RmZQNlpqWlk5N3g5U0w0R2JtSjd4TFdVWmFOTHp6RHRmdTJLdlAwckxiQVBLMEN4TFk?oc=5",
+      "summary": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:47.965Z"
+    },
+    {
+      "id": "3d2526dd164133ff",
+      "title": "My Hero Academia is Getting A New Movie - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOckQ4ajFLLXVWcXVVWEU3bGtoYkxFdy1TMGZLdDd3RzZqRXlNN3J6b3RLUzJBRWNqMTNFSGRTbEg1QjBUNmY1QXk0R3NWcTBpVlNwNjhrLWhUbjJQdXlPVENwdnRKd0pIMmlEbmE5cjFzRlF0dzEzX3BZQVN5RGMzNEtJZFc?oc=5",
+      "summary": "My Hero Academia is Getting A New Movie Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "My Hero Academia is Getting A New Movie Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T15:26:58.000Z",
+      "fetchedAt": "2026-12-19T22:48:47.965Z"
+    },
+    {
+      "id": "e98f832a971d454c",
+      "title": "Season 1 | E12 - Trust - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SdnZlT29fOGg5S2plN2hYTTRJaFVseUZxZ3NWcndGNDdnQzZNUER6cHk2SGticVpzRDh6aW9vUUlWYnpiNXd1ZmtLODZ0ZTBNRmQ5THYyUVVrVzRfNkJMREN1aWY?oc=5",
+      "summary": "Season 1 | E12 - Trust Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E12 - Trust Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T19:59:22.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.520Z"
+    },
+    {
+      "id": "e2483d0bcdaa306d",
+      "title": "Season 1 | E13 - The Man Who'll Become the Strongest - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXJvZml4eExCeWd5SmJqNUVEekV1dlpaSWtWT1ZjVzRndjhEOVlMLTNCWndfRUV2OERRWTlZandpZmhNLW9iSDM1dGp2WndGQ0ZnYV9CUnY2ZUw1b1k3SXpmQ1RVYzhkWDVzczh4azU0QTY2bTByWUxGaTFqTEJMX3lLS2hLR2dyaHV3?oc=5",
+      "summary": "Season 1 | E13 - The Man Who'll Become the Strongest Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E13 - The Man Who'll Become the Strongest Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T16:43:14.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.520Z"
+    },
+    {
+      "id": "5306b3d5009475f7",
+      "title": "Anime Review: Overgeared - The Outerhaven",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LaEh4X2xreUZySUo4cW40VWZDTXR4eHRIdGdVQWtXNTdRZEFPbXZSZ0pXdVRhWjBidWU4REF1aTVqMEpaZ3J1NUg3V3ROSGlJUnZMNzBSbUhhSW03NzBNZmhBUTA?oc=5",
+      "summary": "Anime Review: Overgeared The Outerhaven",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Review: Overgeared The Outerhaven"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T21:00:03.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "405b63a5fff76ac7",
+      "title": "Anime Pixel Legends codes (December 2026) - Rock Paper Shotgun",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ca25Qcld0VzdHTkVIOG5lUDlxSGdQM1VPUE5TNTV1OGtCRGFnTGEzLWVoa3RCVDZBZXdZdHpGdWFxYWJ2VDNxb1RJbTZ3N1gzTHhMbURDNnM0NmdBbG5MRWJ1YUJ2RE9RRWRhQzFDTExFNHM?oc=5",
+      "summary": "Anime Pixel Legends codes (December 2026) Rock Paper Shotgun",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Pixel Legends codes (December 2026) Rock Paper Shotgun"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T16:27:10.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "80911db3cc3d7195",
+      "title": "Jump Festa 2027: Every Major Anime Announced So Far - ComicBook.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRllWaDI4bWh0bE9xVVJqeWVLR3pMMjh2bERLejhVUUNnLVE0UFM4Yk1WYU1KMzYwLVA1TC1ZdFhaS0pZMHpxdUUtUlFRR0J4SFJfUXl2VVVTNTNWdG1rSzBfd2dXS21oZDRoVG5MdzFzTFg4dGNMMXhibXNyc2xZMnFRVm9PNWI3MjBidw?oc=5",
+      "summary": "Jump Festa 2027: Every Major Anime Announced So Far ComicBook.com",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jump Festa 2027: Every Major Anime Announced So Far ComicBook.com"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T19:59:31.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "8b8b9a0b5b3c23ed",
+      "title": "6 Best Oscar-Worthy Anime Movies of 2026 - FandomWire",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EN0c4R29iWmtsb2JuZHlFNUZ5SzQ2d01jRW4zUG9mUERxaHJXNHU2allUNjNRRE55RkZkOXZVeUplTkd5SzZYX1ZtM2s3a19CVDRWY2FIN1VSN3VmQUYwcm1rd1NiYkNoSldLV2lsWQ?oc=5",
+      "summary": "6 Best Oscar-Worthy Anime Movies of 2026 FandomWire",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "6 Best Oscar-Worthy Anime Movies of 2026 FandomWire"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T21:31:39.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "f39dbf38bb26331a",
+      "title": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video - Anime News Network",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQzFnX1kzSThzaWJsT0xyVXllNFhnOVoxNHpTb21KbnZRaVVRVVp0elowNWdJTjJleDhxZFVxcTR4NnNzbTk4MXRTbTJOOEdCNkc3LWRZeWFUVUxIeHJHRmYtRDZCMHRrQ3F0N1dBVDBoMGhJZzNvTU9ld3BkeHc3STFBWWc1U2lTbkJ4TWdlX1VYRFltbDhfUEtRUXB3RWgxMHZtS1QtcVVVcXo1T1Q5ZmZ2VzZJNnh6bjRIVy1fdkhla09kbG1TSnYwQm04RWxKeDV6N1BNX3IwZ3BtRzBHRjg2LUZoaTNnNmZPeg?oc=5",
+      "summary": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video Anime News Network",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video Anime News Network"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T07:08:50.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "bb42b5482048b86a",
+      "title": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZNXJqMElYd2hEck9Od0NWdnlxeXMwVWtJMldfYnhzOGdmbnB3RDlwZC10S1k3ZkhYV3I4NnpYMUwyX1hBWnV1d0lMN0JNeEhOLWJZMXczYS1pSkdDSTFOREFwS2x2OG8?oc=5",
+      "summary": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-19T22:35:56.000Z",
+      "fetchedAt": "2026-12-19T22:48:48.610Z"
+    },
+    {
+      "id": "eb2dcaf6a9601258",
+      "title": "『ポケモン』メガライチュウX・Yがビッグサイズ＆ハイクオリティな可動フィギュアに！90φカプセル「組立可動！」がガシャポン展開",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193007.html",
+      "summary": "ガシャポン「ポケットモンスター 組立可動！メガライチュウX・メガライチュウY」が12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1820253.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「ポケットモンスター 組立可動！メガライチュウX・メガライチュウY」が12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1820253.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T22:30:03.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "e8d8a255a70ae9b7",
+      "title": "ガシャポン「コードギアス 反逆のルルーシュ」めじるしアクセサリーが発売！20th衣装ver.ルルーシュやC.C.など全5種",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193006.html",
+      "summary": "ガシャポン「コードギアス 反逆のルルーシュ めじるしアクセサリー」が12月第4週発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1771139.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「コードギアス 反逆のルルーシュ めじるしアクセサリー」が12月第4週発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1771139.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T22:10:03.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "e68379b4a4b5c116",
+      "title": "ガシャポン『にゃんこ大戦争』スイングコレクション第8弾！ダブルチャーム仕様の「運命の子フォノ」や「かぐやひめ」など全6種",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193005.html",
+      "summary": "ガシャポン「にゃんこ大戦争 スイングコレクション08」が12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1821393.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「にゃんこ大戦争 スイングコレクション08」が12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1821393.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T21:50:02.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "e42e5113a2609875",
+      "title": "「ジョジョ」ガシャポンフィギュア「JOJO球」第5弾！花京院典明、吉良吉影などの特徴的な立ち姿を再現",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193004.html",
+      "summary": "ガシャポン「ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05」が2026年12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1814912.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05」が2026年12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1814912.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T21:30:03.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "e1d92872a00b6fd4",
+      "title": "雪遊びする「プーさん」たち！陶器のようなツヤツヤ彩色が特徴のプラ製フィギュア全4種がガシャポン展開",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193003.html",
+      "summary": "ガシャポン「Winnie the Pooh Classical Mode」が12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1821400.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「Winnie the Pooh Classical Mode」が12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1821400.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T21:10:03.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "df83ffd19db64733",
+      "title": "名探偵コナン「めじるしアクセサリー」第4弾！キック力増強シューズ、トランプ銃など全6種",
+      "url": "https://www.inside-games.jp/article/2026/12/20/193002.html",
+      "summary": "ガシャポン「名探偵コナン めじるしアクセサリー4」が2026年12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1814920.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「名探偵コナン めじるしアクセサリー4」が2026年12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1814920.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T21:00:02.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.630Z"
+    },
+    {
+      "id": "bd6748f6e9250318",
+      "title": "「SHIROBAKO」乃木坂46賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和が出演（コメントあり） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlMi01X2luQUNtaWVqbnFFb3pkVlI2a0RoTWE4RkhWeDNQdWVtSld1S0JIOW03MmxzZlZ6d19zcDlkSklQM05razc5RzA?oc=5",
+      "summary": "「SHIROBAKO」乃木坂46賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和が出演（コメントあり） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「SHIROBAKO」乃木坂46賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和が出演（コメントあり） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.021Z"
+    },
+    {
+      "id": "8d36e31fb8f49d41",
+      "title": "「僕のヒーローアカデミア」完全新作アニメ映画の制作決定！製作総指揮は堀越耕平（コメントあり / 動画あり） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tOU1HVHNoTFRvVVlmSnJKTXk3UzZkNU1JNmttSUVpWEZmVWRvSjB0UVNuMmVWdE4zSUF5VzdJMEpPdTRqSzJzZEltRDU?oc=5",
+      "summary": "「僕のヒーローアカデミア」完全新作アニメ映画の制作決定！製作総指揮は堀越耕平（コメントあり / 動画あり） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「僕のヒーローアカデミア」完全新作アニメ映画の制作決定！製作総指揮は堀越耕平（コメントあり / 動画あり） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T08:21:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.021Z"
+    },
+    {
+      "id": "9fe49d00cba25722",
+      "title": "「呪術廻戦」ファンからの質問に、榎木淳弥らが芥見下々書き下ろしの回答で答える（イベントレポート） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83djJsTG1NSjlRUXhsMXhpUlI5azBlam9uX1NNQ3RHaUtiR0ZjMkpiZUZUQ0xMdVM4TVRrOG1fV0N6S1dpOTBkZ0MwLTI?oc=5",
+      "summary": "「呪術廻戦」ファンからの質問に、榎木淳弥らが芥見下々書き下ろしの回答で答える（イベントレポート） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「呪術廻戦」ファンからの質問に、榎木淳弥らが芥見下々書き下ろしの回答で答える（イベントレポート） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-19T09:13:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.021Z"
+    },
+    {
+      "id": "017077fe48347520",
+      "title": "当复联成员参加宿舍校运会",
+      "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E5%A4%8D%E8%81%94%E6%88%90%E5%91%98%E5%8F%82%E5%8A%A0%E5%AE%BF%E8%88%8D%E6%A0%A1%E8%BF%90%E4%BC%9A",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "8a69027a2c8ab89c",
+      "title": "HappyWan视频生成能力如何",
+      "url": "https://search.bilibili.com/all?keyword=HappyWan%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E8%83%BD%E5%8A%9B%E5%A6%82%E4%BD%95",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "e3a3dff2c7ca9414",
+      "title": "考研数学考前急救",
+      "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E8%80%83%E5%89%8D%E6%80%A5%E6%95%91",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "9ffc7f11e6c07c33",
+      "title": "霍格沃兹东北校区开学典礼",
+      "url": "https://search.bilibili.com/all?keyword=%E9%9C%8D%E6%A0%BC%E6%B2%83%E5%85%B9%E4%B8%9C%E5%8C%97%E6%A0%A1%E5%8C%BA%E5%BC%80%E5%AD%A6%E5%85%B8%E7%A4%BC",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "7fa316b29e305f54",
+      "title": "我们跟毁灭博士拼了吧",
+      "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E4%BB%AC%E8%B7%9F%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E6%8B%BC%E4%BA%86%E5%90%A7",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "fce3f8fad425165c",
+      "title": "日本北海道发生7.2级地震",
+      "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "7d11bde7d1bfdcc9",
+      "title": "考研数学选择题蒙题技巧",
+      "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%80%89%E6%8B%A9%E9%A2%98%E8%92%99%E9%A2%98%E6%8A%80%E5%B7%A7",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "c5a643b9fe57a31b",
+      "title": "博后用AI研究密码学被封号",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8D%9A%E5%90%8E%E7%94%A8AI%E7%A0%94%E7%A9%B6%E5%AF%86%E7%A0%81%E5%AD%A6%E8%A2%AB%E5%B0%81%E5%8F%B7",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T22:48:49.243Z",
+      "fetchedAt": "2026-12-19T22:48:49.243Z"
+    },
+    {
+      "id": "ef26cae2030872c4",
+      "title": "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林",
+      "url": "https://www.bilibili.com/video/BV1m2UezUED9",
+      "cover": "https://i1.hdslb.com/bfs/archive/a6455967dbb7f599678a1472a6c18a69eb7dd93b.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/a6455967dbb7f599678a1472a6c18a69eb7dd93b.jpg",
+          "alt": "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1431618,
+      "publishedAt": "2026-12-18T11:03:17.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "492e98695d10404b",
+      "title": "保持安静，直到好运来",
+      "url": "https://www.bilibili.com/video/BV1dBUBz6EtK",
+      "cover": "https://i0.hdslb.com/bfs/archive/137662048e776eda64eaaa096f9de69c315d6f2a.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/137662048e776eda64eaaa096f9de69c315d6f2a.jpg",
+          "alt": "保持安静，直到好运来"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 266862,
+      "publishedAt": "2026-12-19T03:36:05.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "06bb6a571a9d1239",
+      "title": "小时候我就这样打架",
+      "url": "https://www.bilibili.com/video/BV168U7zxEkC",
+      "cover": "https://i1.hdslb.com/bfs/archive/1ec3c2a1cf9eec608653ecc68ec7df2380d44be1.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/1ec3c2a1cf9eec608653ecc68ec7df2380d44be1.jpg",
+          "alt": "小时候我就这样打架"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 126374,
+      "publishedAt": "2026-12-19T14:00:50.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "cddda9a8e1bf518a",
+      "title": "“这回忆的漩涡 快要吞没我.”|《海屿你（凑企鹅版）》1.02x",
+      "url": "https://www.bilibili.com/video/BV1sVmDzpEmz",
+      "cover": "https://i0.hdslb.com/bfs/archive/4d07dfd6740c05edefaf0636a96053b508f25f0b.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/4d07dfd6740c05edefaf0636a96053b508f25f0b.jpg",
+          "alt": "“这回忆的漩涡 快要吞没我.”|《海屿你（凑企鹅版）》1.02x"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 882313,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "dbf71441efd8bc23",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+      "cover": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
+          "alt": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 304659,
+      "publishedAt": "2026-12-18T10:01:39.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "ed7444de0155ecc0",
+      "title": "《伪面庄园》小心他们的伪装。。",
+      "url": "https://www.bilibili.com/video/BV1QjmSzhEZJ",
+      "cover": "https://i1.hdslb.com/bfs/archive/f68d30a98d5ba63ad705296cb80bddee8fc5c0c5.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/f68d30a98d5ba63ad705296cb80bddee8fc5c0c5.jpg",
+          "alt": "《伪面庄园》小心他们的伪装。。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 658305,
+      "publishedAt": "2026-12-19T03:00:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "8f5a7ca1a33c2483",
+      "title": "国民舅舅想和我一起评车，这能行吗？",
+      "url": "https://www.bilibili.com/video/BV1ZjU8zXEXi",
+      "cover": "https://i1.hdslb.com/bfs/archive/ff72ee16c58bc46ea1887ddb473d836df214e457.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/ff72ee16c58bc46ea1887ddb473d836df214e457.jpg",
+          "alt": "国民舅舅想和我一起评车，这能行吗？"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1088893,
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "fetchedAt": "2026-12-19T22:48:49.495Z"
+    },
+    {
+      "id": "ade074ef3b425011",
+      "title": "中国以自身发展为世界提供新机遇",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 326192,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "92e7651a2049403c",
+      "title": "王菲几乎零宣发拿下年度卓越歌手",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%8F%B2%E5%87%A0%E4%B9%8E%E9%9B%B6%E5%AE%A3%E5%8F%91%E6%8B%BF%E4%B8%8B%E5%B9%B4%E5%BA%A6%E5%8D%93%E8%B6%8A%E6%AD%8C%E6%89%8B%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 57718,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "407d1fec523aba0e",
+      "title": "梁朝伟去看刘德华演唱会",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E6%9C%9D%E4%BC%9F%E5%8E%BB%E7%9C%8B%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 43906,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "9ef9e46eddc42150",
+      "title": "蔚来et5t",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%94%9A%E6%9D%A5et5t%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 40128,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "16ec03128e78adb4",
+      "title": "青稚咳嗽成这个样子还是赢了",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%92%B3%E5%97%BD%E6%88%90%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90%E8%BF%98%E6%98%AF%E8%B5%A2%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 40034,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "f429c9ae701b6610",
+      "title": "白日提灯",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E6%97%A5%E6%8F%90%E7%81%AF%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 39642,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "0f33fcd186c0a773",
+      "title": "舔我的人直播火了后把我删了",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%88%94%E6%88%91%E7%9A%84%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%81%AB%E4%BA%86%E5%90%8E%E6%8A%8A%E6%88%91%E5%88%A0%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 38853,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "89a7e0e8f2c9dfca",
+      "title": "沈阳保洁大叔火了之后活动不断",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%81%AB%E4%BA%86%E4%B9%8B%E5%90%8E%E6%B4%BB%E5%8A%A8%E4%B8%8D%E6%96%AD%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 37691,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
+    },
+    {
+      "id": "023f0fea3bdc4f4c",
+      "title": "大西洋一场病或催生出中国首个王朝",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E8%A5%BF%E6%B4%8B%E4%B8%80%E5%9C%BA%E7%97%85%E6%88%96%E5%82%AC%E7%94%9F%E5%87%BA%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%B8%AA%E7%8E%8B%E6%9C%9D%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 34990,
+      "publishedAt": "2026-12-19T22:48:50.891Z",
+      "fetchedAt": "2026-12-19T22:48:50.891Z"
     }
   ],
   "sources": [
@@ -4786,111 +5550,111 @@
       "source": "ann-news",
       "ok": true,
       "count": 20,
-      "durationMs": 266
+      "durationMs": 1087
     },
     {
       "source": "ann-all",
       "ok": true,
       "count": 15,
-      "durationMs": 303
+      "durationMs": 979
     },
     {
       "source": "animecorner",
       "ok": true,
       "count": 15,
-      "durationMs": 161
+      "durationMs": 427
     },
     {
       "source": "animeherald",
       "ok": true,
       "count": 10,
-      "durationMs": 1627
+      "durationMs": 1232
     },
     {
       "source": "anitrendz",
       "ok": true,
       "count": 10,
-      "durationMs": 438
+      "durationMs": 446
     },
     {
       "source": "mal-news",
       "ok": true,
       "count": 10,
-      "durationMs": 245
+      "durationMs": 261
     },
     {
       "source": "crunchyroll-news",
       "ok": true,
       "count": 10,
-      "durationMs": 432
+      "durationMs": 448
     },
     {
       "source": "google-anime-news",
       "ok": true,
       "count": 10,
-      "durationMs": 401
+      "durationMs": 439
     },
     {
       "source": "4gamer",
       "ok": true,
       "count": 15,
-      "durationMs": 1248
+      "durationMs": 1267
     },
     {
       "source": "automaton",
       "ok": true,
       "count": 10,
-      "durationMs": 123
+      "durationMs": 263
     },
     {
       "source": "inside-games",
       "ok": true,
       "count": 10,
-      "durationMs": 1638
+      "durationMs": 1110
     },
     {
       "source": "natalie-comic",
       "ok": true,
       "count": 15,
-      "durationMs": 524
+      "durationMs": 432
     },
     {
       "source": "animeanime",
       "ok": true,
       "count": 10,
-      "durationMs": 1226
+      "durationMs": 1084
     },
     {
       "source": "bangumi-calendar",
       "ok": true,
       "count": 27,
-      "durationMs": 546
+      "durationMs": 221
     },
     {
       "source": "bilibili-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 518
+      "durationMs": 519
     },
     {
       "source": "bilibili-popular",
       "ok": true,
       "count": 20,
-      "durationMs": 570
+      "durationMs": 578
     },
     {
       "source": "bilibili-ranking",
       "ok": false,
       "count": 0,
       "error": "bili code=-352 -352",
-      "durationMs": 231,
+      "durationMs": 259,
       "retried": true
     },
     {
       "source": "weibo-hot",
       "ok": true,
-      "count": 30,
-      "durationMs": 1201
+      "count": 29,
+      "durationMs": 1196
     }
   ]
 }

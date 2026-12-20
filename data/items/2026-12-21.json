@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T16:56:17.075Z",
+  "generatedAt": "2026-12-20T23:06:38.156Z",
   "items": [
     {
       "id": "0d6eedd56a430337",
@@ -568,9 +568,10 @@
       "sourceName": "Anime Corner",
       "category": "anime",
       "lang": "en",
-      "weight": 0.8,
+      "weight": 1.2,
       "publishedAt": "2026-12-20T08:54:17.000Z",
-      "fetchedAt": "2026-12-20T16:56:14.357Z"
+      "fetchedAt": "2026-12-20T16:56:14.357Z",
+      "dupCount": 2
     },
     {
       "id": "c9549b86c7528ea8",
@@ -1426,9 +1427,10 @@
       "sourceName": "Crunchyroll News",
       "category": "anime",
       "lang": "en",
-      "weight": 0.7,
+      "weight": 1.05,
       "publishedAt": "2026-12-19T19:59:22.000Z",
-      "fetchedAt": "2026-12-20T16:56:15.144Z"
+      "fetchedAt": "2026-12-20T16:56:15.144Z",
+      "dupCount": 2
     },
     {
       "id": "0657b122601d3084",
@@ -4511,6 +4513,972 @@
       "hotValue": 701051,
       "publishedAt": "2026-12-20T16:56:16.784Z",
       "fetchedAt": "2026-12-20T16:56:16.784Z"
+    },
+    {
+      "id": "c56508f8632f341a",
+      "title": "GKIDS Brings Chiikawa the Movie: The Secret of the Mermaid Island Anime Film to North America in April 2027 - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2F5bmFHZDd3RDJkWHNkNE1vek8xX2RTbHgxTUFFZUtWNHJGYXlWRDBsdkJQRU1XS09QbmlvdVhCZ3NOVE5JX2lyckdpVjMzYm9FN0NkSDFkSnlZWUlyQ2VtN3dlNjRsNnU5WFJCUnNheXJMdExJYjNRdDhXUXZqYUNPOWYyUUpRenk3RjZmM2Jiajk5d2VIWTAtQ1NUQkZOOHhuaHRNdW9xR0VNelR1UkUwLTQ5dUxGenZ6RnhxQXhPNHoxNWI3c2hmZ1ZWa05rbkVlN21Va3pZZ2Nab1E?oc=5",
+      "summary": "GKIDS Brings Chiikawa the Movie: The Secret of the Mermaid Island Anime Film to North America in April 2027 Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "GKIDS Brings Chiikawa the Movie: The Secret of the Mermaid Island Anime Film to North America in April 2027 Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-16T19:22:45.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.091Z"
+    },
+    {
+      "id": "e8d99620b27447c2",
+      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+      "url": "https://myanimelist.net/news/75073792?_location=rss",
+      "summary": "The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime movie is scheduled to open in theaters on August 6, 2027. Yasunori Koyama (One Piece) is directing th",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime movie is scheduled to open in theaters on August 6, 2027. Yasunori Koyama (One Piece) is directing the movie, while Tomohiro Nakayama (Tousouchuu: Great Mission) is handling the screenplay. Eiichiro Oda is credited as the executive producer. The first movie of the One Piece franchise premiered in Mar..."
+        }
+      ],
+      "source": "mal-news",
+      "sourceName": "MyAnimeList News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T17:06:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:34.979Z",
+      "dupOf": "025612b4cf3a4316"
+    },
+    {
+      "id": "068a6400ce19ac62",
+      "title": "Season 1 | E11 - Episode 11 - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WenQtTG1UMGEwSWhxcExvRmlEa1RQa0l1bXBWMVctZE1wcEJwb2F3Vl9ReGJBX3QzYnIyaEFGMzJWaWJRYVRsbUZPX0hqLWVUZjhNM0RJTFJEcVdPOFVNb3N5a3NfemhlNkhz?oc=5",
+      "summary": "Season 1 | E11 - Episode 11 Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E11 - Episode 11 Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T16:13:45.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.343Z",
+      "dupOf": "e98f832a971d454c"
+    },
+    {
+      "id": "c02409d94d1f9c3b",
+      "title": "Season 1 | E11 - Makoto Takatsuki Attends a Party - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZk8xbUszLUxJdmQyUzZtQ253b0lrWUZGT2dadVp6T2M1R1BxdENXeUdiS1hTMzlOVk9YUFdrU09jVGJMOWo3UEJtSGNaek1hVmVXWUo4REZfcldMYWgtWWU2LWlsNjk0RzNaczg5ZXM0a1Z0WXY2RTkxQnpiSmE2dVFNX0VHRDhO?oc=5",
+      "summary": "Season 1 | E11 - Makoto Takatsuki Attends a Party Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E11 - Makoto Takatsuki Attends a Party Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T14:49:59.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.343Z"
+    },
+    {
+      "id": "32b5f3e632160308",
+      "title": "Season 1 | E12 - What Happens Twice Happens Thrice - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUM0ekRxZ2tFYllhUXd3Qjd1ZktjT0VOdk1ZTlRqd05Qc1Y0c2RybHFKamxjU055V2cwcHJZMWxIdTBEVDVFd21MNzVxNUwwRVV3VlE2OWotSUdIcUxOQU9Fa0ViQ2hEX0l5aFlGYzFRbHlTNWhjVlgxMndZUHVVN1FfRS1Cbngwb3c?oc=5",
+      "summary": "Season 1 | E12 - What Happens Twice Happens Thrice Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E12 - What Happens Twice Happens Thrice Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T14:08:38.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.343Z"
+    },
+    {
+      "id": "102c051e15f26c80",
+      "title": "7 New Sci-Fi Anime of 2026 Worth Watching - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10Sk1MdVd6WWM5bEtJZTBOTzYyUkRZQmJpTS1XVnBPcmJyUzJUUUVNOWxMaDlMenVFLW43OUtXZGZ0dDk3d2ttajA3ME1XZ0syTGh5NmdFNk5YZnZBTXlGeUVTaWhsLWs2?oc=5",
+      "summary": "7 New Sci-Fi Anime of 2026 Worth Watching Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "7 New Sci-Fi Anime of 2026 Worth Watching Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T21:15:11.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "4c735499fb14acfb",
+      "title": "Qatar Airways takes its brand story on an anime adventure - Fast Company Middle East",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORk9TRjZOSEY3WHpSTHg2aGFhMDdUZXBMQWVScU82NTh6Ul9QZjV3d1dnNnNpSWM3OFJvdVJkNWFLLTdnLVlBRDJLZE0yN1M3eWJLUEdnZ0wzLVZMaTNKT0w0TXhXRFFuaFFIN2MzT2dvN1drM2F3Q2hKX1R4WDNmem56VU9Fc096d1hlVXNvS20zWllUREZFalhR?oc=5",
+      "summary": "Qatar Airways takes its brand story on an anime adventure Fast Company Middle East",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Qatar Airways takes its brand story on an anime adventure Fast Company Middle East"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T18:31:54.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "cd8875bd5c189adf",
+      "title": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song - Anime News Network",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNck1oZ0ZIYWZmSC1Dc3VEZGlaQ3Z2TUdXRHI4MWFOUG41Ni1NT3JlWmRSRmRRMF9oU0hWa2FoQjMyamJfY2dKWjExN28yLVBEY2VqY1p0Rm90OEpPUTdyMFhZbF9NTkdGNzFGUWN4VXh1RWlDSG9nZFBXS3BJUTlFZFRZS1pCQUZQeXROdjZZTW5OVDNrX2VkWVVSQXZ6OVUyRlE5cXpRM3JSWGMzbHc1WlZXMUNUS3pVd29aRnRVQ2tnVmpoY3oyMFp4ajY?oc=5",
+      "summary": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song Anime News Network",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song Anime News Network"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T17:10:38.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "a44195bd91fb721f",
+      "title": "Official Trailer Dropped For New \"Ghost Of Tsushima Legends\" Anime Series - Animation Scoop",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLThEcTVPRy1xcG9kMDJkc2M0OW4yUWZOVFRHLXlYOEh2VWxoUzVmcEZLSDNyaTRsLXR5U2tDVzNTbThLXzhtUWR1VUVNRGZ6OVVLdURZTkhuT1htNEQ4YXNmYXJMdUJUcGsxbXhEbHFSbzYxV2dVUllnZTM2d29TQWNZckI0VUdYdHJUQTFFNS1hOFFHcmVnYXljTldESjhnUElWMGNR?oc=5",
+      "summary": "Official Trailer Dropped For New \"Ghost Of Tsushima Legends\" Anime Series Animation Scoop",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Official Trailer Dropped For New \"Ghost Of Tsushima Legends\" Anime Series Animation Scoop"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T20:37:55.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "34f5973f49d640a1",
+      "title": "21 Years Later, One Cartoon Network Anime Is Aging Worse Than Any Other - ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02MTJLblJOR296OXpFNWR3MEE3NjNCRk1ac1V4SGRjV1FwMDZBcnBmRGt3dk81dHpIdjNkZTl2Tnl5NWVDRmZ4QlBJNWdSblVpWFR2c2hKbDJYcy1UalJYX29JRkczYUl1WVJveWd3?oc=5",
+      "summary": "21 Years Later, One Cartoon Network Anime Is Aging Worse Than Any Other ScreenRant",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "21 Years Later, One Cartoon Network Anime Is Aging Worse Than Any Other ScreenRant"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T19:00:18.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "43c0c4436f4e9665",
+      "title": "Jump Festa 2027: All the Big News from the Event! - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFhZYWxMSlFTZE1LQ25HUG5nQjlPWDRFQ3JKN2RRakRFRmpkcDl5T2EwX0RBbTlGY2hWQjNDUG4zVHFtZ0RNT2oxVU5PLVA0U1JXM0N5ck43am5oTXN4amJXVHpWd2k4NEUzN2pzanZ6c1ZHVWR0UDhyemozNGxSbFMwR2ZzWVZ5M1FjR21iRlI5M2s?oc=5",
+      "summary": "Jump Festa 2027: All the Big News from the Event! Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jump Festa 2027: All the Big News from the Event! Crunchyroll"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T17:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "f8b6e48ae139cd6c",
+      "title": "10 Crunchyroll Anime Where Every Episode Earns a 10/10 - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kbzgwMTVSTFRPeXJ0X2czQkNCNlVBNUJVaU03NkF3b1lGemJ4eGxxRUphSWRnY0lrTmJvOWpvSEp3eFBPQXFUUFJ6Ny1abk00bWg3MEZyd0xvZTROVklNV0EwQTlPYm9sVDlmZg?oc=5",
+      "summary": "10 Crunchyroll Anime Where Every Episode Earns a 10/10 Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "10 Crunchyroll Anime Where Every Episode Earns a 10/10 Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T19:20:12.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "8ad2e3d8507f50ba",
+      "title": "Japan’s No. 1 Anime Movie of 2026 Officially Sets U.S. Release Date - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nNkI2NjdmMmtKdnE3Zml6UmpSbnBOMWQwbjhyTFBuLUVqVEQ4Y3lBbGtSb1N0X2VXZW5hRDBEOU1waEZUVXZ2Y1NPNnJVMWhMclJ2dFRuRUVxT2lvR0Y1V0c2Vlp5RDJoOGY5cFM0VGlaSXV4cURCRw?oc=5",
+      "summary": "Japan’s No. 1 Anime Movie of 2026 Officially Sets U.S. Release Date Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Japan’s No. 1 Anime Movie of 2026 Officially Sets U.S. Release Date Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-20T18:04:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:35.466Z"
+    },
+    {
+      "id": "0aa3d5ee0794bbd0",
+      "title": "【今週のモチベ】パズドラを題材にした常駐型ゲーム「タスクバー＆ドラゴンズ」の早期アクセスが始まる 2026年12月21日〜12月27日【PR】",
+      "url": "https://www.4gamer.net/games/954/G095479/20261220003",
+      "summary": "「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，「パズル＆ドラゴンズ」シリーズを題材にした，デスクトップ常駐型の放置ディフェンスゲーム「タスクバー＆ドラゴンズ」が配信される。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，「パズル＆ドラゴンズ」シリーズを題材にした，デスクトップ常駐型の放置ディフェンスゲーム「タスクバー＆ドラゴンズ」が配信される。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-20T23:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.202Z"
+    },
+    {
+      "id": "fd65b0d3fa5696b5",
+      "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月14日〜12月20日",
+      "url": "https://www.4gamer.net/games/040/G004099/20261220002",
+      "summary": "2026年12月14日〜12月20日，4Gamerに掲載された記事は276本でした。2026年もそろそろ終わりですが，先週もゲームのレビューやイベントレポートなど，年末おかまいなしで多数の記事を掲載しました。そんな4Gamerと世界のゲーム業界の1週間を振り返ってみましょう。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月14日〜12月20日，4Gamerに掲載された記事は276本でした。2026年もそろそろ終わりですが，先週もゲームのレビューやイベントレポートなど，年末おかまいなしで多数の記事を掲載しました。そんな4Gamerと世界のゲーム業界の1週間を振り返ってみましょう。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.202Z"
+    },
+    {
+      "id": "bd78b09fba699681",
+      "title": "Access Accepted第883回：2026年のゲーム産業に見られた3つの矛盾",
+      "url": "https://www.4gamer.net/games/036/G003691/20261218023",
+      "summary": "「グランド・セフト・オートVI」が記録的なヒットを飛ばし，ゲーム市場がさらなる成長を遂げた2026年。一方で，華やかな数字の陰では，レイオフやスタジオの閉鎖，プレイヤーのための企業努力が投資家から評価されないといった事態も生じている。2026年のゲーム産業に見られた3つの矛盾を通して，この1年を振り返ってみたい。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「グランド・セフト・オートVI」が記録的なヒットを飛ばし，ゲーム市場がさらなる成長を遂げた2026年。一方で，華やかな数字の陰では，レイオフやスタジオの閉鎖，プレイヤーのための企業努力が投資家から評価されないといった事態も生じている。2026年のゲーム産業に見られた3つの矛盾を通して，この1年を振り返ってみたい。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.202Z"
+    },
+    {
+      "id": "b4708a5972a2d1bb",
+      "title": "「サンリオキャラクターズ」いたずらこあくまスイングが限定再販！コスチュームに身を包んだハローキティ、マイメロディたち全5種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193054.html",
+      "summary": "ガシャポン「サンリオキャラクターズ いたずらこあくまスイング」が再販！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1821978.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「サンリオキャラクターズ いたずらこあくまスイング」が再販！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1821978.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T23:00:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "b21b61b8704da91a",
+      "title": "ミッキーマウスやプーさんが、可愛い3Dラテアートに！ガシャポン「ディズニーキャラクター」ミニチュアスイング全4種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193053.html",
+      "summary": "ガシャポン「“ディズニーキャラクター” ラテアートミニチュアスイング」が12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1822490.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「“ディズニーキャラクター” ラテアートミニチュアスイング」が12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1822490.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T22:30:02.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "afc639176df88079",
+      "title": "「ちいかわ」ブックマークコレクション第6弾！漫画風デザインや箔押し含む全25種と、収納できるファイル第4弾が発売",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193052.html",
+      "summary": "「ちいかわ」ブックマークコレクション第6弾とコレクションファイル第4弾が12月21日発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1820541.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「ちいかわ」ブックマークコレクション第6弾とコレクションファイル第4弾が12月21日発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1820541.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T22:10:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "ad7110766ba357d8",
+      "title": "【コスプレ】へそ出し×ミニスカのロック衣装で魅せる美脚が最高！「エヴァ」アスカの強気な表情にグッとくる美女レイヤー【写真8枚】",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193051.html",
+      "summary": "10月10日開催された「acosta!＠TFTビル」参加の美女レイヤーをピックアップしてお届けします。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1813366.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "10月10日開催された「acosta!＠TFTビル」参加の美女レイヤーをピックアップしてお届けします。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1813366.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T22:00:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "ab1be7d5694e2f37",
+      "title": "「たまごっち」シャカシャカテトラチャームがガシャポン展開！まめっちなど、フィギュア＆小物パーツがパッケージに入った全6種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193050.html",
+      "summary": "ガシャポン「たまごっち シャカシャカテトラチャーム」が12月第4週より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1821987.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ガシャポン「たまごっち シャカシャカテトラチャーム」が12月第4週より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1821987.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T21:50:02.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "732018bd3152601f",
+      "title": "「ポチャッコ」と楽しいお料理！キャラクターや料理・小物のフィギュアセット全8種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193049.html",
+      "summary": "「ポチャッコのふんわりレシピ」が12月21日発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1811098.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「ポチャッコのふんわりレシピ」が12月21日発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1811098.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T21:30:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "70caf01c2efd377e",
+      "title": "「パンどろぼう」丸いコレクション缶「プチキャン」が発売！パンどろぼう、おにぎりぼうやなどデザイン全10種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193048.html",
+      "summary": "「プチキャンパンどろぼう」が12月21日より発売予定！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1820549.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「プチキャンパンどろぼう」が12月21日より発売予定！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1820549.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T21:10:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "6e75c77b2ca80edd",
+      "title": "「サンリオキャラクターズ」\"誕生石\"イメージの描き下ろしに注目！ファンシーな缶「すらいどきゃん」に、ハローキティやクロミなど全12種",
+      "url": "https://www.inside-games.jp/article/2026/12/21/193047.html",
+      "summary": "「すらいどきゃん サンリオキャラクターズ バースジュエルコレクション」が12月21日より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1821185.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「すらいどきゃん サンリオキャラクターズ バースジュエルコレクション」が12月21日より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1821185.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T21:00:03.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.571Z"
+    },
+    {
+      "id": "0375456c2f32ff8e",
+      "title": "「ふつつかな悪女」放送直前PV公開 慧月と入れ替わった玲琳が黒幕の陰謀へと迫る（動画あり / コメントあり） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kNEE0OWxVT2JOekVULUM1WGJENFI3WTdDVUFDbUpaX01RWHE4U1otVnd3cGd6WXVwMjNWMVJ2SXY3anpQOUtsNlJkLXc?oc=5",
+      "summary": "「ふつつかな悪女」放送直前PV公開 慧月と入れ替わった玲琳が黒幕の陰謀へと迫る（動画あり / コメントあり） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「ふつつかな悪女」放送直前PV公開 慧月と入れ替わった玲琳が黒幕の陰謀へと迫る（動画あり / コメントあり） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.288Z"
+    },
+    {
+      "id": "f25e3f221e1bf944",
+      "title": "劇場版「SPY×FAMILY」第2弾は2027年冬公開 遠藤達哉完全監修のオリジナルストーリー - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RUzU5dHBfSGdWcXlrRnQwLXVaUzFNcE9XZEN4NlQ1UzFlSDRZYVN3UUZoeUw3V3pQZnNaUWRPVzAxd05ieVdZaWxTcHg?oc=5",
+      "summary": "劇場版「SPY×FAMILY」第2弾は2027年冬公開 遠藤達哉完全監修のオリジナルストーリー ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "劇場版「SPY×FAMILY」第2弾は2027年冬公開 遠藤達哉完全監修のオリジナルストーリー ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T05:30:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.288Z"
+    },
+    {
+      "id": "021b17762dd8d198",
+      "title": "「ONE PIECE FILM GOD VALLEY」公開は来年8月6日！ティザービジュアル＆特報も公開（動画あり） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PT1FZdDFEbXcwOG90d2tnb3FDU25Ec0pWYldNTHNuaVFubXBvdnhKWWZRaEMxTlZZUXdnMEhyczlHclhPOTBVQkFWUnc?oc=5",
+      "summary": "「ONE PIECE FILM GOD VALLEY」公開は来年8月6日！ティザービジュアル＆特報も公開（動画あり） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「ONE PIECE FILM GOD VALLEY」公開は来年8月6日！ティザービジュアル＆特報も公開（動画あり） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-20T09:10:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.288Z"
+    },
+    {
+      "id": "27a14cce462e9570",
+      "title": "新一轮猪周期开始了吗",
+      "url": "https://search.bilibili.com/all?keyword=%E6%96%B0%E4%B8%80%E8%BD%AE%E7%8C%AA%E5%91%A8%E6%9C%9F%E5%BC%80%E5%A7%8B%E4%BA%86%E5%90%97",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "2c13344916852f6b",
+      "title": "B站跨年五月天阿信笑忘歌",
+      "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E7%AC%91%E5%BF%98%E6%AD%8C",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "b70ed4424dc0a524",
+      "title": "WBG官宣Ming加盟",
+      "url": "https://search.bilibili.com/all?keyword=WBG%E5%AE%98%E5%AE%A3Ming%E5%8A%A0%E7%9B%9F",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "5c2f07a85521e30a",
+      "title": "2026网络热门歌曲排行榜",
+      "url": "https://search.bilibili.com/all?keyword=2026%E7%BD%91%E7%BB%9C%E7%83%AD%E9%97%A8%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "c2b4ca660978c788",
+      "title": "太好了是玛薇卡我们有救了",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%AA%E5%A5%BD%E4%BA%86%E6%98%AF%E7%8E%9B%E8%96%87%E5%8D%A1%E6%88%91%E4%BB%AC%E6%9C%89%E6%95%91%E4%BA%86",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "d86e94a9d601664b",
+      "title": "电诈团伙为何向马达加斯加转移",
+      "url": "https://search.bilibili.com/all?keyword=%E7%94%B5%E8%AF%88%E5%9B%A2%E4%BC%99%E4%B8%BA%E4%BD%95%E5%90%91%E9%A9%AC%E8%BE%BE%E5%8A%A0%E6%96%AF%E5%8A%A0%E8%BD%AC%E7%A7%BB",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-20T23:06:36.289Z",
+      "fetchedAt": "2026-12-20T23:06:36.289Z"
+    },
+    {
+      "id": "8366cfbb9748779d",
+      "title": "根本没有这样的联动方式！！！！！",
+      "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
+      "cover": "https://i1.hdslb.com/bfs/archive/ff3d2a200f50cb1d4096f659c4211945e0961c26.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/ff3d2a200f50cb1d4096f659c4211945e0961c26.jpg",
+          "alt": "根本没有这样的联动方式！！！！！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 119343,
+      "publishedAt": "2026-12-20T13:29:58.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.474Z"
+    },
+    {
+      "id": "51bd1e96659ec678",
+      "title": "《子弹般の拳头》",
+      "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
+      "cover": "https://i2.hdslb.com/bfs/archive/8d51d5c3aef7a5e39fb2c03f03b93c234b8715a5.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/8d51d5c3aef7a5e39fb2c03f03b93c234b8715a5.jpg",
+          "alt": "《子弹般の拳头》"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1021452,
+      "publishedAt": "2026-12-20T04:00:00.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.474Z"
+    },
+    {
+      "id": "b8462ddacc27d5bc",
+      "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
+      "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
+      "cover": "https://i2.hdslb.com/bfs/archive/7d80dada84222b9189020338fa113f1adae285bd.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/7d80dada84222b9189020338fa113f1adae285bd.jpg",
+          "alt": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1068781,
+      "publishedAt": "2026-12-19T14:21:18.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.474Z"
+    },
+    {
+      "id": "8a2c8e6e9e0e3650",
+      "title": "《天下第一刀》【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV17mUGzzEYD",
+      "cover": "https://i2.hdslb.com/bfs/archive/4969339d39c21a129bb12b4e2428b2a1f4bcf866.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/4969339d39c21a129bb12b4e2428b2a1f4bcf866.jpg",
+          "alt": "《天下第一刀》【年度动画巡礼】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1458149,
+      "publishedAt": "2026-12-19T07:42:19.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.474Z"
+    },
+    {
+      "id": "04fcbec918de66ab",
+      "title": "⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》",
+      "url": "https://www.bilibili.com/video/BV117ULzdEpU",
+      "cover": "https://i0.hdslb.com/bfs/archive/6b09111acea02f2f7357d8617accd290ecc5a13a.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/6b09111acea02f2f7357d8617accd290ecc5a13a.jpg",
+          "alt": "⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 513813,
+      "publishedAt": "2026-12-19T10:11:56.000Z",
+      "fetchedAt": "2026-12-20T23:06:36.474Z"
+    },
+    {
+      "id": "a83122eb0c1dcc8d",
+      "title": "过得好本身就得罪人",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%BF%87%E5%BE%97%E5%A5%BD%E6%9C%AC%E8%BA%AB%E5%B0%B1%E5%BE%97%E7%BD%AA%E4%BA%BA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 491504,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "d993296e42b52850",
+      "title": "我国培育壮大高质量发展增长极",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E5%9F%B9%E8%82%B2%E5%A3%AE%E5%A4%A7%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E5%A2%9E%E9%95%BF%E6%9E%81%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 383945,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "92016f4aff469aec",
+      "title": "现在KTV已经不满足于给你放MV了",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8KTV%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%BB%A1%E8%B6%B3%E4%BA%8E%E7%BB%99%E4%BD%A0%E6%94%BEMV%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 137552,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "123fa43c9fa17f5e",
+      "title": "冬天空调开22度比30度更暖和",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%A4%A9%E7%A9%BA%E8%B0%83%E5%BC%8022%E5%BA%A6%E6%AF%9430%E5%BA%A6%E6%9B%B4%E6%9A%96%E5%92%8C%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 119970,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "e658527f2fc930e1",
+      "title": "PEL按闹分配处罚太傲慢",
+      "url": "https://s.weibo.com/weibo?q=%23PEL%E6%8C%89%E9%97%B9%E5%88%86%E9%85%8D%E5%A4%84%E7%BD%9A%E5%A4%AA%E5%82%B2%E6%85%A2%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 114517,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "c33cc748dd89c4aa",
+      "title": "孙千走得太好看了",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%8D%83%E8%B5%B0%E5%BE%97%E5%A4%AA%E5%A5%BD%E7%9C%8B%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 113552,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "fc8df68c0e4b90ae",
+      "title": "约基奇怎么下滑成这样了",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BA%A6%E5%9F%BA%E5%A5%87%E6%80%8E%E4%B9%88%E4%B8%8B%E6%BB%91%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107151,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "e9fc2ecc6188d96e",
+      "title": "明星们看王楚然黄景瑜的表情",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E4%BB%AC%E7%9C%8B%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%BB%84%E6%99%AF%E7%91%9C%E7%9A%84%E8%A1%A8%E6%83%85%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107151,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "745f1ba301c0f6c5",
+      "title": "专家称养老金提高将多重刺激消费",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%85%BB%E8%80%81%E9%87%91%E6%8F%90%E9%AB%98%E5%B0%86%E5%A4%9A%E9%87%8D%E5%88%BA%E6%BF%80%E6%B6%88%E8%B4%B9%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107150,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "4422ce7f5a0d6e61",
+      "title": "黑龙江省纪委监委已对5人采取留置措施",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%BA%AA%E5%A7%94%E7%9B%91%E5%A7%94%E5%B7%B2%E5%AF%B95%E4%BA%BA%E9%87%87%E5%8F%96%E7%95%99%E7%BD%AE%E6%8E%AA%E6%96%BD%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107147,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "fc6c0fef377e3051",
+      "title": "英伟达回应Anthropic限制AI研究",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107146,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "6b4ae98f4cccc771",
+      "title": "邻居开地暖我家跟着暖",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%82%BB%E5%B1%85%E5%BC%80%E5%9C%B0%E6%9A%96%E6%88%91%E5%AE%B6%E8%B7%9F%E7%9D%80%E6%9A%96%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107146,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "68272001d1491ee3",
+      "title": "知识到不了的地方病毒也到不了",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%9F%A5%E8%AF%86%E5%88%B0%E4%B8%8D%E4%BA%86%E7%9A%84%E5%9C%B0%E6%96%B9%E7%97%85%E6%AF%92%E4%B9%9F%E5%88%B0%E4%B8%8D%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107144,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "8bcf786af4f1774c",
+      "title": "穿袜子和不穿袜子哪种睡觉更香",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A9%BF%E8%A2%9C%E5%AD%90%E5%92%8C%E4%B8%8D%E7%A9%BF%E8%A2%9C%E5%AD%90%E5%93%AA%E7%A7%8D%E7%9D%A1%E8%A7%89%E6%9B%B4%E9%A6%99%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 107143,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "e5bdf477731fcf99",
+      "title": "许飞不是第一次因为不结尾款被告",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E4%B8%8D%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%A0%E4%B8%BA%E4%B8%8D%E7%BB%93%E5%B0%BE%E6%AC%BE%E8%A2%AB%E5%91%8A%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 106771,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "8bda9512efc73eb4",
+      "title": "胡先煦截爆星光小赏",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E6%88%AA%E7%88%86%E6%98%9F%E5%85%89%E5%B0%8F%E8%B5%8F%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 106705,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
+    },
+    {
+      "id": "cf02bc06089ffb68",
+      "title": "婴儿心脏手术被做肺组织剥离后病逝",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A9%B4%E5%84%BF%E5%BF%83%E8%84%8F%E6%89%8B%E6%9C%AF%E8%A2%AB%E5%81%9A%E8%82%BA%E7%BB%84%E7%BB%87%E5%89%A5%E7%A6%BB%E5%90%8E%E7%97%85%E9%80%9D%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 105407,
+      "publishedAt": "2026-12-20T23:06:37.852Z",
+      "fetchedAt": "2026-12-20T23:06:37.852Z"
     }
   ],
   "sources": [
@@ -4518,111 +5486,111 @@
       "source": "ann-news",
       "ok": true,
       "count": 20,
-      "durationMs": 389
+      "durationMs": 368
     },
     {
       "source": "ann-all",
       "ok": true,
       "count": 15,
-      "durationMs": 311
+      "durationMs": 308
     },
     {
       "source": "animecorner",
       "ok": true,
       "count": 15,
-      "durationMs": 95
+      "durationMs": 192
     },
     {
       "source": "animeherald",
       "ok": true,
       "count": 10,
-      "durationMs": 1302
+      "durationMs": 1626
     },
     {
       "source": "anitrendz",
       "ok": true,
       "count": 10,
-      "durationMs": 433
+      "durationMs": 546
     },
     {
       "source": "mal-news",
       "ok": true,
       "count": 10,
-      "durationMs": 176
+      "durationMs": 320
     },
     {
       "source": "crunchyroll-news",
       "ok": true,
       "count": 10,
-      "durationMs": 499
+      "durationMs": 629
     },
     {
       "source": "google-anime-news",
       "ok": true,
       "count": 10,
-      "durationMs": 483
+      "durationMs": 486
     },
     {
       "source": "4gamer",
       "ok": true,
       "count": 15,
-      "durationMs": 708
+      "durationMs": 1112
     },
     {
       "source": "automaton",
       "ok": true,
       "count": 10,
-      "durationMs": 72
+      "durationMs": 473
     },
     {
       "source": "inside-games",
       "ok": true,
       "count": 10,
-      "durationMs": 475
+      "durationMs": 1106
     },
     {
       "source": "natalie-comic",
       "ok": true,
       "count": 15,
-      "durationMs": 420
+      "durationMs": 472
     },
     {
       "source": "animeanime",
       "ok": true,
       "count": 10,
-      "durationMs": 718
+      "durationMs": 975
     },
     {
       "source": "bangumi-calendar",
       "ok": true,
       "count": 14,
-      "durationMs": 305
+      "durationMs": 271
     },
     {
       "source": "bilibili-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 367
+      "durationMs": 498
     },
     {
       "source": "bilibili-popular",
       "ok": true,
       "count": 20,
-      "durationMs": 273
+      "durationMs": 611
     },
     {
       "source": "bilibili-ranking",
       "ok": false,
       "count": 0,
       "error": "bili code=-352 -352",
-      "durationMs": 210,
+      "durationMs": 269,
       "retried": true
     },
     {
       "source": "weibo-hot",
       "ok": true,
       "count": 29,
-      "durationMs": 819
+      "durationMs": 1067
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T19:57:18.369Z",
+  "generatedAt": "2026-12-26T23:29:20.084Z",
   "items": [
     {
       "id": "ac223e6759a3ec89",
@@ -36,9 +36,10 @@
       "sourceName": "Anime News Network",
       "category": "anime",
       "lang": "en",
-      "weight": 1,
+      "weight": 1.25,
       "publishedAt": "2026-12-26T15:14:27.000Z",
-      "fetchedAt": "2026-12-26T19:57:15.482Z"
+      "fetchedAt": "2026-12-26T19:57:15.482Z",
+      "dupCount": 2
     },
     {
       "id": "6ee2ab1043f29a32",
@@ -557,10 +558,10 @@
       "sourceName": "ANN (全部)",
       "category": "anime",
       "lang": "en",
-      "weight": 3.6,
+      "weight": 4.5,
       "publishedAt": "2026-12-25T16:45:29.000Z",
       "fetchedAt": "2026-12-26T19:57:15.472Z",
-      "dupCount": 7
+      "dupCount": 9
     },
     {
       "id": "a5b3d7adcb1c914f",
@@ -653,10 +654,10 @@
       "sourceName": "Anime Corner",
       "category": "anime",
       "lang": "en",
-      "weight": 1.3,
+      "weight": 1.65,
       "publishedAt": "2026-12-26T13:38:24.000Z",
       "fetchedAt": "2026-12-26T19:57:15.478Z",
-      "dupCount": 2
+      "dupCount": 3
     },
     {
       "id": "101e30e9fb4aba4b",
@@ -4834,6 +4835,670 @@
       "hotValue": 38107,
       "publishedAt": "2026-12-26T19:57:18.071Z",
       "fetchedAt": "2026-12-26T19:57:18.071Z"
+    },
+    {
+      "id": "d636d8b9b865ce9b",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part X",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
+      "summary": "Featuring Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest , Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest , Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-26T20:30:00.000Z",
+      "fetchedAt": "2026-12-26T23:29:16.814Z",
+      "dupOf": "77d2958f9fe047b1"
+    },
+    {
+      "id": "4b8dbcff739b6f21",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part IX",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
+      "summary": "Featuring Dragon Ball, Naruto, Digimon, Danmachi, Mega Man , Yui Ogura, MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves, Hikaru Iida, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Dragon Ball, Naruto, Digimon, Danmachi, Mega Man , Yui Ogura, MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves, Hikaru Iida, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-26T19:30:00.000Z",
+      "fetchedAt": "2026-12-26T23:29:16.814Z",
+      "dupOf": "77d2958f9fe047b1"
+    },
+    {
+      "id": "3bc2523dd212c99f",
+      "title": "Cosmic Princess Kaguya! Spin-off Food Manga Gets Anime - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbmRScFNsRzlMTEpqTG8zeG5Ienh3NmszQ0ktNWcxeWxoVUN2bEE0MFN0QkRibm9rcnRSZWpTTFNYMVRqaVdJNTNGQWFqY2ZtOUR2RDZrcWpTOHJsZUtFUVM3TGZQMmlJdHF3SU1VTTVHS3hid2lKNGVGVDR3N1NfTThybDlyQy03U09LTXlDMHNoN1RyWEJn?oc=5",
+      "summary": "Cosmic Princess Kaguya! Spin-off Food Manga Gets Anime Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cosmic Princess Kaguya! Spin-off Food Manga Gets Anime Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-26T14:58:12.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.364Z",
+      "dupOf": "8b51d3f29d207c14"
+    },
+    {
+      "id": "3126c4bcf8b60d1e",
+      "title": "Season 1 | E12 - Episode 12 - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBSTlkMWUzOE85MkkzbmhHY1NPVjZWZzkwem95TjVTMVRGV0pYY0pNNXhVOWpMb2RpdFdPb05uM2RtWFpFbGlkZ0lVT3hTNjQyZHFTS1Q3Z2FXREM3QkNaZFNFSTF3WHhSb3I0?oc=5",
+      "summary": "Season 1 | E12 - Episode 12 Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Season 1 | E12 - Episode 12 Crunchyroll"
+        }
+      ],
+      "source": "crunchyroll-news",
+      "sourceName": "Crunchyroll News",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-26T11:26:31.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.378Z"
+    },
+    {
+      "id": "405b63a5fff76ac7",
+      "title": "Anime Pixel Legends codes (December 2026) - Rock Paper Shotgun",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ca25Qcld0VzdHTkVIOG5lUDlxSGdQM1VPUE5TNTV1OGtCRGFnTGEzLWVoa3RCVDZBZXdZdHpGdWFxYWJ2VDNxb1RJbTZ3N1gzTHhMbURDNnM0NmdBbG5MRWJ1YUJ2RE9RRWRhQzFDTExFNHM?oc=5",
+      "summary": "Anime Pixel Legends codes (December 2026) Rock Paper Shotgun",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Pixel Legends codes (December 2026) Rock Paper Shotgun"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-26T19:36:30.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.648Z"
+    },
+    {
+      "id": "3d6d6a59a9b9423b",
+      "title": "Coverage on Anime Detour 2026, in preparation for 2027! - - Metro State University",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHBEQTBIbHNXX1YydHlIUHA5QzB5VVJkTmRIbW50dmV4OU9ZMDU5VjBKYW0xWXNRNkxzVU1XOHlXM0tUOS1QeDdNekVETVBLQkdlYmlqbl84NEI2eUpWaEJEV2xFbFhQY0taenZqMmNUaUZ6NnFqbS1Vcl9zcWtoaklTakNUWV9GeE1DNTZwSHc0WE9vaXFxcg?oc=5",
+      "summary": "Coverage on Anime Detour 2026, in preparation for 2027! - Metro State University",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Coverage on Anime Detour 2026, in preparation for 2027! - Metro State University"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-26T23:16:23.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.648Z"
+    },
+    {
+      "id": "6efaf425db46cc07",
+      "title": "Black Clover Anime Gets 'Final Season' - Anime News Network",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5",
+      "summary": "Black Clover Anime Gets 'Final Season' Anime News Network",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Black Clover Anime Gets 'Final Season' Anime News Network"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-26T15:14:27.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.648Z",
+      "dupOf": "48d8b1e2b3e75e04"
+    },
+    {
+      "id": "d53e1e63a3361d85",
+      "title": "2026's 5 Best Romance Anime Include Some Surprising Picks - ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52X1RsT2R5TU9mSWFsRE8yYXJCT0Q0REVFSWJKREtaeVEwbUN4d3oybkZnc2tYSnliR3VtYzNCaUU5dGt2RVFyR1hqT0hRRGxzZ1hwSkZGdDNEWE0?oc=5",
+      "summary": "2026's 5 Best Romance Anime Include Some Surprising Picks ScreenRant",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026's 5 Best Romance Anime Include Some Surprising Picks ScreenRant"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-26T21:29:10.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.648Z"
+    },
+    {
+      "id": "26db1f89ab62ebeb",
+      "title": "10 Manga Battles So Powerful Anime Has Never Dared Animate Them - Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mWGdlTThxeW5wcE5BWHNIR1ZNYTE0M2cxQkdlUU9FSFVxWmhnY1lOWjE3T0ZJTEdRZllmTGNjejNOa0wzYWRzdHNTY3FjZTdpMHMwRFpXWjA0QWJXNjNSN2tuQU1XaGxMWGhQUkE5aHlhbm5sbGkw?oc=5",
+      "summary": "10 Manga Battles So Powerful Anime Has Never Dared Animate Them Comic Book Resources",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "10 Manga Battles So Powerful Anime Has Never Dared Animate Them Comic Book Resources"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-26T19:15:11.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.648Z"
+    },
+    {
+      "id": "1466f01c98e223be",
+      "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+      "url": "https://automaton-media.com/articles/newsjp/20261227-487324",
+      "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487324-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487324-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T16:00:54.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.523Z"
+    },
+    {
+      "id": "28251afeaca04ea0",
+      "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
+      "url": "https://automaton-media.com/articles/newsjp/20261226-487309",
+      "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487309-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487309-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T10:53:42.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.523Z"
+    },
+    {
+      "id": "beb148edd398984f",
+      "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
+      "url": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255",
+      "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/automaton-awards-2026-trophy-20261226-487255-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/automaton-awards-2026-trophy-20261226-487255-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T09:34:30.000Z",
+      "fetchedAt": "2026-12-26T23:29:17.523Z"
+    },
+    {
+      "id": "be79be7d7cac05df",
+      "title": "「ちいかわベーカリー」がチャームになった！パンの質感や焼き色までこだわって再現した「うさぎパン」など全10種",
+      "url": "https://www.inside-games.jp/article/2026/12/27/193403.html",
+      "summary": "「ちいかわベーカリー カフェチュアチャーム ビスケットつき」が2027年2月より発売予定！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1822507.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「ちいかわベーカリー カフェチュアチャーム ビスケットつき」が2027年2月より発売予定！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1822507.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T23:10:02.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.578Z"
+    },
+    {
+      "id": "bc2495dc7a56dd3e",
+      "title": "【コスプレ】網タイツの花嫁『NIKKE』マリアン、『原神』やブラマジガールなど眩しい美脚が集結！スタイル抜群な台湾美女レイヤー6選【写真25枚】",
+      "url": "https://www.inside-games.jp/article/2026/12/27/193402.html",
+      "summary": "台北の美女コスプレイヤーが集結。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1825653.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "台北の美女コスプレイヤーが集結。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1825653.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T23:00:03.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.578Z"
+    },
+    {
+      "id": "b9cf6d3b7801b49d",
+      "title": "チョコボックス「たまごっち」が可愛い！パッケージ風ボックス入りフィギュアチャーム全11種",
+      "url": "https://www.inside-games.jp/article/2026/12/27/193401.html",
+      "summary": "「たまごっち チョコボックス ボックスフィギュアコレクション」が12月28日より全国量販店の菓子売場等にて発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1814415.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「たまごっち チョコボックス ボックスフィギュアコレクション」が12月28日より全国量販店の菓子売場等にて発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1814415.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T22:30:02.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.578Z"
+    },
+    {
+      "id": "b77a449a75ac8bfc",
+      "title": "ユニクロの『ファイナルファンタジー』コラボUTが胸アツ！歴代主人公のドット絵やアイテムなど、40周年を記念したラインナップ",
+      "url": "https://www.inside-games.jp/article/2026/12/27/193400.html",
+      "summary": "ユニクロより『ファイナルファンタジー（FF）』の40周年記念UTコレクションが2027年3月上旬に発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1822956.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ユニクロより『ファイナルファンタジー（FF）』の40周年記念UTコレクションが2027年3月上旬に発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1822956.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T22:00:02.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.578Z"
+    },
+    {
+      "id": "9503002b5335478d",
+      "title": "なんというハイレグ！「楽園追放」アンジェラの1/6フィギュアから目が離せない",
+      "url": "https://www.inside-games.jp/article/2026/12/27/193399.html",
+      "summary": "「楽園追放 -Expelled from Paradise-」より、アンジェラ バルザックが齋藤将嗣氏による描き下ろしイラストで1/6スケールフィギュア化！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1817812.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「楽園追放 -Expelled from Paradise-」より、アンジェラ バルザックが齋藤将嗣氏による描き下ろしイラストで1/6スケールフィギュア化！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1817812.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-26T21:10:03.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.578Z"
+    },
+    {
+      "id": "15f5f9f45cb9f716",
+      "title": "剧版哈利波特选角合不合理",
+      "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E9%80%89%E8%A7%92%E5%90%88%E4%B8%8D%E5%90%88%E7%90%86",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-26T23:29:18.458Z",
+      "fetchedAt": "2026-12-26T23:29:18.458Z"
+    },
+    {
+      "id": "948ea191db529eb3",
+      "title": "杜姆开启斗界后的糜烂生活",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9D%9C%E5%A7%86%E5%BC%80%E5%90%AF%E6%96%97%E7%95%8C%E5%90%8E%E7%9A%84%E7%B3%9C%E7%83%82%E7%94%9F%E6%B4%BB",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-26T23:29:18.458Z",
+      "fetchedAt": "2026-12-26T23:29:18.458Z"
+    },
+    {
+      "id": "cea542dd15693fff",
+      "title": "火影阳之力鸣人技能初爆料",
+      "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E5%88%9D%E7%88%86%E6%96%99",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-26T23:29:18.458Z",
+      "fetchedAt": "2026-12-26T23:29:18.458Z"
+    },
+    {
+      "id": "93bda272a79f4a54",
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "cover": "https://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg",
+          "alt": "和Links徒步三天，拍出了影视飓风最长的一期"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 2419626,
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.467Z"
+    },
+    {
+      "id": "d4a837ace889df8e",
+      "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
+      "url": "https://www.bilibili.com/video/BV1CrS3zmE94",
+      "cover": "https://i1.hdslb.com/bfs/archive/afcfb75bc9ee8c9318f55e5efbfaa618810f1f28.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/afcfb75bc9ee8c9318f55e5efbfaa618810f1f28.jpg",
+          "alt": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1199101,
+      "publishedAt": "2026-12-25T15:22:15.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.467Z"
+    },
+    {
+      "id": "39f8703d4dda181f",
+      "title": "蒲公英不屈",
+      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
+      "cover": "https://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg",
+          "alt": "蒲公英不屈"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 2647369,
+      "publishedAt": "2026-12-25T11:41:08.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.467Z"
+    },
+    {
+      "id": "56dd975b6abf3f3d",
+      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+      "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
+      "cover": "https://i1.hdslb.com/bfs/archive/56bc20f0419af80c94530e99bb469e2612d5a7c9.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/56bc20f0419af80c94530e99bb469e2612d5a7c9.jpg",
+          "alt": "假如你的爸爸是观察者，你的妈妈是静听者"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 3710668,
+      "publishedAt": "2026-12-25T09:48:44.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.467Z"
+    },
+    {
+      "id": "347c186e485dc050",
+      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
+      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
+      "cover": "https://i1.hdslb.com/bfs/archive/4cedd0765f75c49927815fa624fac91303c71000.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/4cedd0765f75c49927815fa624fac91303c71000.jpg",
+          "alt": "当搜打撤遇上无畏契约手游，会发生什么？"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 369813,
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "fetchedAt": "2026-12-26T23:29:18.467Z"
+    },
+    {
+      "id": "e5c9bf94c74b9d76",
+      "title": "多项硬核举措托稳经济",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%A1%B9%E7%A1%AC%E6%A0%B8%E4%B8%BE%E6%8E%AA%E6%89%98%E7%A8%B3%E7%BB%8F%E6%B5%8E%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 440753,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "64cb27209e686682",
+      "title": "三甲医生回应百斤成人踩孩子做康复",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E7%99%BE%E6%96%A4%E6%88%90%E4%BA%BA%E8%B8%A9%E5%AD%A9%E5%AD%90%E5%81%9A%E5%BA%B7%E5%A4%8D%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 67611,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "eff960cd2996a02f",
+      "title": "凌晨到男友门外语音被拒听到女生笑",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%87%8C%E6%99%A8%E5%88%B0%E7%94%B7%E5%8F%8B%E9%97%A8%E5%A4%96%E8%AF%AD%E9%9F%B3%E8%A2%AB%E6%8B%92%E5%90%AC%E5%88%B0%E5%A5%B3%E7%94%9F%E7%AC%91%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 67410,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "33d25e769cf45d58",
+      "title": "博主质疑林更新虞书欣澄清时机",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E8%B4%A8%E7%96%91%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%97%B6%E6%9C%BA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 66537,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "6dbd9c68880a99ca",
+      "title": "许飞深情人设争议",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E6%B7%B1%E6%83%85%E4%BA%BA%E8%AE%BE%E4%BA%89%E8%AE%AE%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 66416,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "9916d1b0e287b012",
+      "title": "王楚然被cue午餐肉小姐",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%A2%ABcue%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 66229,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "5468412b4e8d69cd",
+      "title": "曝厉娜抽烟",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%8E%89%E5%A8%9C%E6%8A%BD%E7%83%9F%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 65838,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "793bf92ef0c8a3d0",
+      "title": "欧美人不穿秋裤因为吃肉多吗",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AC%A7%E7%BE%8E%E4%BA%BA%E4%B8%8D%E7%A9%BF%E7%A7%8B%E8%A3%A4%E5%9B%A0%E4%B8%BA%E5%90%83%E8%82%89%E5%A4%9A%E5%90%97%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 65750,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "0611ffa3e793dd85",
+      "title": "原来我一直在无效送礼",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%9F%E6%9D%A5%E6%88%91%E4%B8%80%E7%9B%B4%E5%9C%A8%E6%97%A0%E6%95%88%E9%80%81%E7%A4%BC%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 65517,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "56282f8437aa0d66",
+      "title": "美国文化衰败速度太快",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%96%87%E5%8C%96%E8%A1%B0%E8%B4%A5%E9%80%9F%E5%BA%A6%E5%A4%AA%E5%BF%AB%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 62226,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
+    },
+    {
+      "id": "563309b367f0a3d5",
+      "title": "曾辉韩雨彤恋综恋爱3年",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%81%8B%E7%BB%BC%E6%81%8B%E7%88%B13%E5%B9%B4%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 57718,
+      "publishedAt": "2026-12-26T23:29:19.839Z",
+      "fetchedAt": "2026-12-26T23:29:19.839Z"
     }
   ],
   "sources": [
@@ -4841,111 +5506,111 @@
       "source": "ann-news",
       "ok": true,
       "count": 20,
-      "durationMs": 87
+      "durationMs": 268
     },
     {
       "source": "ann-all",
       "ok": true,
       "count": 15,
-      "durationMs": 72
+      "durationMs": 141
     },
     {
       "source": "animecorner",
       "ok": true,
       "count": 15,
-      "durationMs": 76
+      "durationMs": 170
     },
     {
       "source": "animeherald",
       "ok": true,
       "count": 10,
-      "durationMs": 1651
+      "durationMs": 1781
     },
     {
       "source": "anitrendz",
       "ok": true,
       "count": 10,
-      "durationMs": 417
+      "durationMs": 549
     },
     {
       "source": "mal-news",
       "ok": true,
       "count": 10,
-      "durationMs": 178
+      "durationMs": 264
     },
     {
       "source": "crunchyroll-news",
       "ok": true,
       "count": 10,
-      "durationMs": 492
+      "durationMs": 443
     },
     {
       "source": "google-anime-news",
       "ok": true,
       "count": 10,
-      "durationMs": 437
+      "durationMs": 537
     },
     {
       "source": "4gamer",
       "ok": true,
       "count": 15,
-      "durationMs": 700
+      "durationMs": 1102
     },
     {
       "source": "automaton",
       "ok": true,
       "count": 10,
-      "durationMs": 65
+      "durationMs": 146
     },
     {
       "source": "inside-games",
       "ok": true,
       "count": 10,
-      "durationMs": 768
+      "durationMs": 1055
     },
     {
       "source": "natalie-comic",
       "ok": true,
       "count": 15,
-      "durationMs": 428
+      "durationMs": 374
     },
     {
       "source": "animeanime",
       "ok": true,
       "count": 10,
-      "durationMs": 424
+      "durationMs": 395
     },
     {
       "source": "bangumi-calendar",
       "ok": true,
       "count": 27,
-      "durationMs": 284
+      "durationMs": 286
     },
     {
       "source": "bilibili-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 459
+      "durationMs": 535
     },
     {
       "source": "bilibili-popular",
       "ok": true,
       "count": 20,
-      "durationMs": 326
+      "durationMs": 505
     },
     {
       "source": "bilibili-ranking",
       "ok": false,
       "count": 0,
       "error": "bili code=-352 -352",
-      "durationMs": 209,
+      "durationMs": 206,
       "retried": true
     },
     {
       "source": "weibo-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 1017
+      "durationMs": 1137
     }
   ]
 }

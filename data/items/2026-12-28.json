@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T20:25:23.595Z",
+  "generatedAt": "2026-12-28T05:00:13.069Z",
   "items": [
     {
       "id": "e0ac30fd887eaadf",
@@ -519,10 +519,10 @@
       "sourceName": "ANN (全部)",
       "category": "anime",
       "lang": "en",
-      "weight": 2.7,
+      "weight": 4.95,
       "publishedAt": "2026-12-26T14:56:27.000Z",
       "fetchedAt": "2026-12-27T20:25:19.700Z",
-      "dupCount": 5
+      "dupCount": 10
     },
     {
       "id": "8e2999e77e79ce89",
@@ -4512,6 +4512,2466 @@
       "hotValue": 34919,
       "publishedAt": "2026-12-27T20:25:23.277Z",
       "fetchedAt": "2026-12-27T20:25:23.277Z"
+    },
+    {
+      "id": "c7731f2a852f768c",
+      "title": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
+      "summary": "Manga returns on March 29",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Manga returns on March 29"
+        }
+      ],
+      "source": "ann-news",
+      "sourceName": "Anime News Network",
+      "category": "anime",
+      "lang": "en",
+      "weight": 1,
+      "publishedAt": "2026-12-28T01:29:57.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.452Z"
+    },
+    {
+      "id": "9fa3e470c7b19692",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XV",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
+      "summary": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T02:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "accc7c7fd4da2ea1"
+    },
+    {
+      "id": "61b873d88b7c6a3a",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XIV",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
+      "summary": "Featuring Mononoke, Quintessential Quintuplets, Café Terrace and Its Goddesses, Witchblade, A Lull in the Sea, Cogimyun, Daisuke Sakuma, Let's Make a Mug Too, Hell's Paradise, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Mononoke, Quintessential Quintuplets, Café Terrace and Its Goddesses, Witchblade, A Lull in the Sea, Cogimyun, Daisuke Sakuma, Let's Make a Mug Too, Hell's Paradise, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "accc7c7fd4da2ea1"
+    },
+    {
+      "id": "238e6924e6ceb606",
+      "title": "Spirit Circle Episodes 1-7 Anime Review",
+      "url": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
+      "summary": "It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on."
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "fb6ff193f031bfb5"
+    },
+    {
+      "id": "7c0d333ade4ff5dc",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XIII",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
+      "summary": "Featuring JoJo's Bizarre Adventure , Cinnamoroll, Takopi's Original Sin, Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, Pac-Man , Spike Chunsoft, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring JoJo's Bizarre Adventure , Cinnamoroll, Takopi's Original Sin, Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, Pac-Man , Spike Chunsoft, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "accc7c7fd4da2ea1"
+    },
+    {
+      "id": "7766b6afa12aad11",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XII",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
+      "summary": "Featuring Final Fantasy, Spice & Wolf, Mushoku Tensei, Prince of Tennis, Girl Meets Rock!, Dara-san of Reiwa, Tamon's B-Side, Kikuko Inoue, Hamtaro, Project Eevee, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Final Fantasy, Spice & Wolf, Mushoku Tensei, Prince of Tennis, Girl Meets Rock!, Dara-san of Reiwa, Tamon's B-Side, Kikuko Inoue, Hamtaro, Project Eevee, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "accc7c7fd4da2ea1"
+    },
+    {
+      "id": "b5522745dd5fd967",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part XI",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
+      "summary": "Featuring Chainsaw Man, Street Fighter 6 , Sonic the Hedgehog , Chiikawa, Haruhi Suzumiya, Nintendo, Kodansha, Space Brothers, Ryu Ga Gotoku Studio, Tezuka Productions, & more!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Featuring Chainsaw Man, Street Fighter 6 , Sonic the Hedgehog , Chiikawa, Haruhi Suzumiya, Nintendo, Kodansha, Space Brothers, Ryu Ga Gotoku Studio, Tezuka Productions, & more!"
+        }
+      ],
+      "source": "ann-all",
+      "sourceName": "ANN (全部)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.9,
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.442Z",
+      "dupOf": "accc7c7fd4da2ea1"
+    },
+    {
+      "id": "6d2bf57c779586de",
+      "title": "Discussing “Firefly Wedding” With Rowan Silvie and Kieran Flitton",
+      "url": "https://animeherald.com/2026/12/27/discussing-firefly-wedding-with-rowan-silvie-and-kieran-flitton",
+      "summary": "Interview Format: One-on-One Anime Herald: What was your initial impression of Firefly Wedding? Rowan Silvie: The first thing I saw from it was our key art. I was blown away by just how gorgeous it was. Then you start to look at all of the specifics. Satoko was dressed in ceremonial garb for a weddi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Interview Format: One-on-One Anime Herald: What was your initial impression of Firefly Wedding? Rowan Silvie: The first thing I saw from it was our key art. I was blown away by just how gorgeous it was. Then you start to look at all of the specifics. Satoko was dressed in ceremonial garb for a wedding, […] Discussing “Firefly Wedding” With Rowan Silvie and Kieran Flitton - Seth Burn"
+        }
+      ],
+      "source": "animeherald",
+      "sourceName": "Anime Herald",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T00:10:20.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.258Z",
+      "dupOf": "fd3f46661b5be0c8"
+    },
+    {
+      "id": "6f976bb97cb949db",
+      "title": "Magic Knight Rayearth TV Anime Unveils 2nd Cour Key Visual & January 6 Premiere - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeS1TME1VZGZzZllYY3oybHBWdEEyUjZFbXI4Z1NNLUtmUlQxeW84S2NEcVJIMFNwM09aV3NkbjRWX0FGLVJQM2MybWZMRmpaTkZLYWpXY29KMzdpSF8yOGJ0eEpzdlkwVjVCaG1uVFFJWE5OazdmV1ZaM3Q5LXA4SURYQndIZFlCbld0dG94WnNrTld0dTVrZWp0TUp5SUlMd3VJZzBMbmtkZEtmQVJNTFJ3cmdXVW8?oc=5",
+      "summary": "Magic Knight Rayearth TV Anime Unveils 2nd Cour Key Visual & January 6 Premiere Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Magic Knight Rayearth TV Anime Unveils 2nd Cour Key Visual & January 6 Premiere Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.871Z"
+    },
+    {
+      "id": "e55b60d56f63b137",
+      "title": "Last Boss Shojo Akari Anime Announced - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQklCcktlWm1HaVo0Vm5Zb2RtQ3JjTUJwczlDamZGeC1EOVlaQmJ2eEZzN0d6Tm1pSlRlQUNXUTl1ejN2ZURsMFUtQnRkWkttT2RKVmxTNGhkY0FVa2ROb1h3b2YwNEZvNkhhcElCV2NGQzFReHJwYWJzUmhtb0dWeHJn?oc=5",
+      "summary": "Last Boss Shojo Akari Anime Announced Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Last Boss Shojo Akari Anime Announced Anime Trending"
+        }
+      ],
+      "source": "anitrendz",
+      "sourceName": "Anime Trending",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.7,
+      "publishedAt": "2026-12-19T02:28:18.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.871Z"
+    },
+    {
+      "id": "fd3f46661b5be0c8",
+      "title": "Discussing \"Firefly Wedding\" With Rowan Silvie and Kieran Flitton - Anime Herald",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUxVdjFZWlpTYk9MeDJId1RsTWxEY1U4T1pnMnBUVHVZZWFhSlJTbWp3eXZlNU1LX2NXRlMtdzRGNGJzUU1LVHBHaHZnWHRaRFhHMVlYaTR2ay1LcnNRY1pWVllMTENhZ1RPSHhmSnVsQ2NWSEFQSktHcEFBeVdDVXZGNlhuZEM1dW5RVGlsRWV1UHN4R2Q4MXdfcWw2eGtF?oc=5",
+      "summary": "Discussing \"Firefly Wedding\" With Rowan Silvie and Kieran Flitton Anime Herald",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Discussing \"Firefly Wedding\" With Rowan Silvie and Kieran Flitton Anime Herald"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.85,
+      "publishedAt": "2026-12-28T00:10:20.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z",
+      "dupCount": 2
+    },
+    {
+      "id": "fb6ff193f031bfb5",
+      "title": "Spirit Circle Episodes 1-7 Anime Review - Anime News Network",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFZNdGg1Y3ZZVmY5YUxmTFBiaG9MTkxnSzFiNUhOT2NtdUo4REIzenhDS1BFYzh3eDRrcGpfd1RMeDNmYUx0RThIUkdlZGF3aGxmRWtHOTBQV0lHRUxxNHBhRTBaZEpYSXdoNTd2N0diZldyc0Zqd1QzcmV6R3dVeWVWRXg5ODg?oc=5",
+      "summary": "Spirit Circle Episodes 1-7 Anime Review Anime News Network",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Spirit Circle Episodes 1-7 Anime Review Anime News Network"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.95,
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z",
+      "dupCount": 2
+    },
+    {
+      "id": "bb10f4b2da7e9694",
+      "title": "Jujutsu Kaisen Season 3 Is the Coolest Anime of 2026 & I’ll Fight Anyone About It - ComicBook.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzdLem1OblZ2UUl0Q3pDX0lxdl9hVFJTakRVZWZfdXFZcEFtN3I2M0NVTW1xSWxEVS1wSzJoc1dNM3I5MGs0R0lMNWYwRUFSMTI4dTlmbWs4VGlVdlJ5Nm5EMUc5Zk1lQkVzalQ5NjNBMWRaVmU3b1lEaklLcUJjcjNCX3ppVVBYMU1ORGJZTFVlZG5SWlFiZVRoalI0SVZwNC1YaHJ1WmNkbGhMU1d6SFNLcFo2QQ?oc=5",
+      "summary": "Jujutsu Kaisen Season 3 Is the Coolest Anime of 2026 & I’ll Fight Anyone About It ComicBook.com",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jujutsu Kaisen Season 3 Is the Coolest Anime of 2026 & I’ll Fight Anyone About It ComicBook.com"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-27T21:12:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z"
+    },
+    {
+      "id": "14db6a8fda87d771",
+      "title": "8 Best Cartoon Network Shonen Anime That Are Aging Better Than Naruto - ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yUzNVem5DTGZaOUNmcUxDY1pqbXJhSTFxTjA0cXRNUW5ZU29ZeTMzalpHMno5bE04MkpWOGJXdy04U3Y0QzI1WF8yVUFuNnVOR0hPcFdHbnNnYVc2aWJxeTlFQXNyN0hvcGZzQVNyV1RSa3lkbnNheg?oc=5",
+      "summary": "8 Best Cartoon Network Shonen Anime That Are Aging Better Than Naruto ScreenRant",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "8 Best Cartoon Network Shonen Anime That Are Aging Better Than Naruto ScreenRant"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-28T04:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z"
+    },
+    {
+      "id": "7b833e0da505592f",
+      "title": "Millennium Family’s 1st Trailer Reveals April 2027 Premiere Date - Anime Trending",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNENHSm1wR2F4QmpfOE1MblFRMnc5N0lMc3hSMjBueVlFU0RmQ0VqX3MxdXlVMlZiakotSnBRR1F4N3ZzdllIT0lwc3BjMnlyMXBDNksxQnZWamhFNXRlMTNrcWtCVFNsNTM3Rmp5V2NwbU1PU0ZtaW9CTUFxU3FVWkpzQ3dCUlF4Y1VtMFhKaU90aXo5dXF5WENOWnV0QXJybjJ1ZlRKRVE1RzFnZHc?oc=5",
+      "summary": "Millennium Family’s 1st Trailer Reveals April 2027 Premiere Date Anime Trending",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Millennium Family’s 1st Trailer Reveals April 2027 Premiere Date Anime Trending"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-28T02:05:21.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z"
+    },
+    {
+      "id": "c4576b07744470e9",
+      "title": "Anime Pixel Legends Guild Guide: Boss, Shop & Rework - GamsGo",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nYWxaOGowUDRBOXlUUlJIOW5jQ1hYUDJHcXB3ZTByM2RPZkRXekU1RjJfY2N4aGxyeVdJUENBeDI4akl3YkhjSmZGZGdXU0k3NC15VGFTSUdfWjVSdUxPN3hmMA?oc=5",
+      "summary": "Anime Pixel Legends Guild Guide: Boss, Shop & Rework GamsGo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anime Pixel Legends Guild Guide: Boss, Shop & Rework GamsGo"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-28T04:21:06.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z"
+    },
+    {
+      "id": "04ce1a1a2e50353c",
+      "title": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUJXN2FSOVR6bkpVNG0xYmZpQXNkS3NkZlJob3gwZkVEV1BMdng1RjRZYlhieVBFTHNsYTlfWncxTjVxTUFOcEs0RTltWVMzeHhDLWRVaUtWSTdiNTdjazRNckpCTE9aWWdETmNOMnRFVk5GMmdFN2xTNkFJaHlpZV94eld0N3VhdV8wLUJSOUVLVGtuU29ZaW56UXZYbE52dnpOR2N2U09ZZHBHTXc?oc=5",
+      "summary": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video Crunchyroll",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video Crunchyroll"
+        }
+      ],
+      "source": "google-anime-news",
+      "sourceName": "Google News (anime)",
+      "category": "anime",
+      "lang": "en",
+      "weight": 0.5,
+      "publishedAt": "2026-12-28T00:55:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.107Z"
+    },
+    {
+      "id": "5952e2955643c877",
+      "title": "にじさんじのリゼ・ヘルエスタと鈴原るるがパジャマ姿で登場。「LizeLulu Naisho-Log」グッズが2027年1月1日発売",
+      "url": "https://www.4gamer.net/games/004/G100451/20261228016",
+      "summary": "2026年12月28日，「にじさんじ」を運営するANYCOLORは，リゼ・ヘルエスタと鈴原るるがパジャマ姿を描いた新グッズ「LizeLuluNaisho-Log」全8種類を，にじさんじオフィシャルストアで2027年1月1日12：00に発売すると発表した。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月28日，「にじさんじ」を運営するANYCOLORは，リゼ・ヘルエスタと鈴原るるがパジャマ姿を描いた新グッズ「LizeLuluNaisho-Log」全8種類を，にじさんじオフィシャルストアで2027年1月1日12：00に発売すると発表した。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T04:50:16.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "0135eb6dfe26d14f",
+      "title": "「ファイアーエムブレム ヒーローズ」，超英雄召喚イベント「温かな新年」を2027年1月1日に開始。晴れ着姿のキャラクターたちに注目",
+      "url": "https://www.4gamer.net/games/369/G036904/20261228015",
+      "summary": "任天堂は本日（2026年12月28日），スマホアプリ「ファイアーエムブレムヒーローズ」で，超英雄召喚イベント「温かな新年」を2027年1月1日16：00から2月1日15：59まで開催すると発表した。今回は晴れ着姿のフィンブルヴェト，ミカエラを含む4名が参戦する。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "任天堂は本日（2026年12月28日），スマホアプリ「ファイアーエムブレムヒーローズ」で，超英雄召喚イベント「温かな新年」を2027年1月1日16：00から2月1日15：59まで開催すると発表した。今回は晴れ着姿のフィンブルヴェト，ミカエラを含む4名が参戦する。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T04:41:21.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "6e3e15f16b2efbd3",
+      "title": "ゲームダンジョン主催・岩崎氏「ゴタクはいいからゲームをつくろう」から2年半。AIで形にするハードルが下がった今，自分の作りたいゲームを作るために必要なこと［インタビュー］",
+      "url": "https://www.4gamer.net/games/991/G999101/20261228002",
+      "summary": "2026年12月26日に開催された「大阪ゲームダンジョン2」で，主催の岩崎匠史氏に話を聞いた。会場1.9倍拡大や年2回化構想，「インディー」という言葉の揺らぎ，生成AI時代の作家性と先着順への悩みまでをまとめる。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月26日に開催された「大阪ゲームダンジョン2」で，主催の岩崎匠史氏に話を聞いた。会場1.9倍拡大や年2回化構想，「インディー」という言葉の揺らぎ，生成AI時代の作家性と先着順への悩みまでをまとめる。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T04:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "3da77b193a9860fb",
+      "title": "歩き方すら忘れた少女と，水たまりに映る逆さまの世界を歩く。短編マルチエンディングADV「月と、映し夜を歩く。」，Steamストアページを公開",
+      "url": "https://www.4gamer.net/games/070/G107055/20261228010",
+      "summary": "ANOYOGamesは2026年12月27日，PC用ソフト「月と、映し夜を歩く。」のSteamストアページを公開した。本作は，引きこもったまま歩き方すら忘れた物憂げな少女と，水たまりに映る逆さまの世界を歩く短編マルチエンディングADVだ。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ANOYOGamesは2026年12月27日，PC用ソフト「月と、映し夜を歩く。」のSteamストアページを公開した。本作は，引きこもったまま歩き方すら忘れた物憂げな少女と，水たまりに映る逆さまの世界を歩く短編マルチエンディングADVだ。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T04:26:04.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "8d06849b89f76a7d",
+      "title": "迫りくる水とクリーチャーから逃れ，ビルの1000階を目指すサバイバルホラー「REACH 1000」，2027年春に発売決定",
+      "url": "https://www.4gamer.net/games/070/G107056/20261228011",
+      "summary": "映画の企画・製作を手掛けるNOTHINGNEWは，PC向けサバイバルホラー「REACH1000」を2027年春にSteamで発売すると発表した。精神世界にそびえ立つビルを舞台に，足元から迫る水やクリーチャーをかわしながら，資源を集めて1000階への到達を目指す作品だ。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "映画の企画・製作を手掛けるNOTHINGNEWは，PC向けサバイバルホラー「REACH1000」を2027年春にSteamで発売すると発表した。精神世界にそびえ立つビルを舞台に，足元から迫る水やクリーチャーをかわしながら，資源を集めて1000階への到達を目指す作品だ。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:55:45.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "002b54fdfd1c3adf",
+      "title": "クーポンを組み合わせてデカい割引コンボをキメるデッキ構築ローグライク「スーパークーポンクラブ」，プレイテストを実施中",
+      "url": "https://www.4gamer.net/games/070/G107051/20261228009",
+      "summary": "FundayGamesは，Gizmo199氏とGearheadGamesが開発する日本語対応のPCゲーム「スーパークーポンクラブ」のプレイテストを実施している。本作は，割引クーポンを組み合わせてコンボを決め，お会計の金額をどんどん安くしていくデッキ構築ローグライクだ。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "FundayGamesは，Gizmo199氏とGearheadGamesが開発する日本語対応のPCゲーム「スーパークーポンクラブ」のプレイテストを実施している。本作は，割引クーポンを組み合わせてコンボを決め，お会計の金額をどんどん安くしていくデッキ構築ローグライクだ。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:51:55.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "5952e2755643c857",
+      "title": "にじさんじのぬいぐるみマスコット「にじたうん 11ちょうめ」が1月1日発売",
+      "url": "https://www.4gamer.net/games/004/G100451/20261228007",
+      "summary": "2026年12月27日，ANYCOLORは，にじさんじ所属ライバーをテーマにしたぬいぐるみマスコット「にじたうん」の第11弾となる「にじたうん11ちょうめ」の全7種類を，にじさんじオフィシャルストアで2027年1月1日12時に発売すると発表した。税込価格は2000円。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月27日，ANYCOLORは，にじさんじ所属ライバーをテーマにしたぬいぐるみマスコット「にじたうん」の第11弾となる「にじたうん11ちょうめ」の全7種類を，にじさんじオフィシャルストアで2027年1月1日12時に発売すると発表した。税込価格は2000円。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:32:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "3fe3675e3cd44d40",
+      "title": "半年分のレシートや領収書を1枚ずつ仕訳して，帳簿にまとめていくSLG「レシート整理」，Steamストアページを公開",
+      "url": "https://www.4gamer.net/games/070/G107049/20261228003",
+      "summary": "弥生開発は本日，PC用ソフト「レシート整理」のSteamストアページを公開した。本作は，半年分のレシートや領収書を1枚ずつ仕訳し，帳簿にまとめていくシミュレーションゲームだ。リリース時期は2027年の確定申告シーズン（1月）。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "弥生開発は本日，PC用ソフト「レシート整理」のSteamストアページを公開した。本作は，半年分のレシートや領収書を1枚ずつ仕訳し，帳簿にまとめていくシミュレーションゲームだ。リリース時期は2027年の確定申告シーズン（1月）。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:10:46.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "d8292306d51a08e8",
+      "title": "「勝利の女神：NIKKE」，新SSRニケ「ドロシー：ゴッデス」を公開。新年特典やイベント報酬などで115回以上の無料募集が可能に",
+      "url": "https://www.4gamer.net/games/456/G045622/20261228005",
+      "summary": "LevelInfiniteは2026年12月27日，「勝利の女神：NIKKE」の新年SP放送で，新SSRニケ「ドロシー：ゴッデス」や新年イベントの情報を公開した。新年の挨拶メールの受け取りやコミュニティイベントへの参加，ゲーム内イベントのクリアなどで，115回以上の無料募集が可能になるという。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "LevelInfiniteは2026年12月27日，「勝利の女神：NIKKE」の新年SP放送で，新SSRニケ「ドロシー：ゴッデス」や新年イベントの情報を公開した。新年の挨拶メールの受け取りやコミュニティイベントへの参加，ゲーム内イベントのクリアなどで，115回以上の無料募集が可能になるという。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:01:22.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "75c2feb972b3e49b",
+      "title": "「美少女×バイク」なのにレースをあえて手放し，“恋愛そのもの”をゲームに。「チェイシング・カレイドライダー」は本気で恋ができる3D美少女RPG［インタビュー］",
+      "url": "https://www.4gamer.net/games/014/G101490/20261216009",
+      "summary": "Tencent傘下のFizzgleeStudioが手がける新作「チェイシング・カレイドライダー」の期間限定テスト「ドキドキテスト」が12月17日に始まった。責任者のClamkie氏に開発経緯や恋愛要素のこだわりを聞いた。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tencent傘下のFizzgleeStudioが手がける新作「チェイシング・カレイドライダー」の期間限定テスト「ドキドキテスト」が12月17日に始まった。責任者のClamkie氏に開発経緯や恋愛要素のこだわりを聞いた。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "937d7260906e5842",
+      "title": "えっ，ヒーロー育成コマンドバトルRPG「エリオスライジングヒーローズ」をとことん語っていいんですか!?【高坂知也さんの推し語り12】",
+      "url": "https://www.4gamer.net/games/470/G047073/20261214024",
+      "summary": "声優の高坂知也さんの連載「推し語り」第12回は，12月28日にオンライン版のサービスを終える「エリオスライジングヒーローズ」。6年かけて完結した物語と『ヒーロー』たちの魅力を語ってもらった。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "声優の高坂知也さんの連載「推し語り」第12回は，12月28日にオンライン版のサービスを終える「エリオスライジングヒーローズ」。6年かけて完結した物語と『ヒーロー』たちの魅力を語ってもらった。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "81a1e4c57e92caa7",
+      "title": "「セガNET麻雀 MJ」，映画「まどか☆マギカ」とのコラボイベントを開催",
+      "url": "https://www.4gamer.net/games/226/G022696/20261225042",
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "f0845ddbed7543bd",
+      "title": "「大阪ゲームダンジョン2」，作り手たちの年末。Nextフェス中止に悩む人，むしろ好機と見る人。東京の出展枠争いから，3日前に作り始めたゲーム，知事への感謝まで",
+      "url": "https://www.4gamer.net/games/070/G107048/20261228001",
+      "summary": "2026年12月26日にマイドームおおさかで開催された「大阪ゲームダンジョン2」の会場レポートをお届けしよう。なぜ大阪に出展したのか，中止になった2月のSteamNextフェスをどう見ているのか。聞いたお話や気になったタイトルを紹介しよう。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月26日にマイドームおおさかで開催された「大阪ゲームダンジョン2」の会場レポートをお届けしよう。なぜ大阪に出展したのか，中止になった2月のSteamNextフェスをどう見ているのか。聞いたお話や気になったタイトルを紹介しよう。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-28T01:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "bd892423ba7a0a05",
+      "title": "Access Accepted第884回：海外ゲーム通ならプレイしておくべき2026年のタイトル10選",
+      "url": "https://www.4gamer.net/games/036/G003691/20261225038",
+      "summary": "2026年も残りわずかとなった。海外ゲーム産業の動向を伝えてきた本連載も，これが年内最後の掲載だ。今年は「グランド・セフト・オートVI」が歴史的な成功を収める一方，生成AIの活用など，ゲーム制作の在り方にも大きな変化が見られた。恒例の年末企画として，今後のゲームデザインや市場の動向を読み解くうえで触れておきたい海外産の10作品を紹介しておこう。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年も残りわずかとなった。海外ゲーム産業の動向を伝えてきた本連載も，これが年内最後の掲載だ。今年は「グランド・セフト・オートVI」が歴史的な成功を収める一方，生成AIの活用など，ゲーム制作の在り方にも大きな変化が見られた。恒例の年末企画として，今後のゲームデザインや市場の動向を読み解くうえで触れておきたい海外産の10作品を紹介しておこう。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-27T23:20:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "fd69877afa5a6d5c",
+      "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月21日〜12月27日",
+      "url": "https://www.4gamer.net/games/040/G004099/20261227002",
+      "summary": "ジングルベルが鳴り響いた2026年12月21日〜12月27日，4Gamerに掲載された記事は238本でした。年内最後となるWeekly4Gamerですが，先週もいつものようにたくさんの記事が掲載されました。なので，こちらも負けずに4Gamerと世界のゲーム業界の1週間を振り返りますよ。",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ジングルベルが鳴り響いた2026年12月21日〜12月27日，4Gamerに掲載された記事は238本でした。年内最後となるWeekly4Gamerですが，先週もいつものようにたくさんの記事が掲載されました。なので，こちらも負けずに4Gamerと世界のゲーム業界の1週間を振り返りますよ。"
+        }
+      ],
+      "source": "4gamer",
+      "sourceName": "4Gamer",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.9,
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "00a8c9228523fcc4",
+      "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
+      "url": "https://automaton-media.com/articles/newsjp/20261228-487419",
+      "summary": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487419-header.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487419-header.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-27T16:00:08.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.987Z"
+    },
+    {
+      "id": "9efae5102f118932",
+      "title": "ゲームの「万人受けするかわからない、でも自分は好きすぎる要素」オブザイヤー。AUTOMATONライター陣が選ぶ、2026年屈指の“偏愛ポイント”",
+      "url": "https://automaton-media.com/articles/columnjp/20261227-487381",
+      "summary": "本稿では、年末企画第2弾としてAUTOMATONライター陣が「個人的に好きすぎてどうしても伝えたい要素」をピックアップ。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487381-header2.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487381-header2.jpg"
+        },
+        {
+          "type": "text",
+          "text": "本稿では、年末企画第2弾としてAUTOMATONライター陣が「個人的に好きすぎてどうしても伝えたい要素」をピックアップ。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-27T10:18:41.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.987Z"
+    },
+    {
+      "id": "63c4183e54144ce0",
+      "title": "『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年記念ライブは暖かかった。今週のゲーミング",
+      "url": "https://automaton-media.com/articles/now-gaming/20261227-487383",
+      "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。576回目です。",
+      "cover": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487383-001.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487383-001.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。576回目です。"
+        }
+      ],
+      "imageCount": 1,
+      "source": "automaton",
+      "sourceName": "AUTOMATON",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-27T09:24:51.000Z",
+      "fetchedAt": "2026-12-28T05:00:09.987Z"
+    },
+    {
+      "id": "48c134e506f37c47",
+      "title": "いま初代『スーパーマリオ』に異常なことが起きている？改造なしでゲームを書き換える、とんでもない技が編み出される",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193446.html",
+      "summary": "初代マリオにコントローラー入力でプログラムを流し込み、合成音声の歌や『マインスイーパー』、『Doom』の映像まで動かす実演が相次いでいます。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827178.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "初代マリオにコントローラー入力でプログラムを流し込み、合成音声の歌や『マインスイーパー』、『Doom』の映像まで動かす実演が相次いでいます。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827178.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T04:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "466c0c44049e53a6",
+      "title": "『GTA6』は、長年待った甲斐があった？ それとも物足りない？ レオナイダ州の新たな犯罪生活、その満足度を大募集【アンケート】",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193445.html",
+      "summary": "長年待ち続けた人も多い『GTA6』。新たな主人公、新たな物語で綴られたクライムアクションについて、あなたの評価をお聞かせください。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1826267.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "長年待ち続けた人も多い『GTA6』。新たな主人公、新たな物語で綴られたクライムアクションについて、あなたの評価をお聞かせください。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1826267.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T03:50:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "4416e3a302492b05",
+      "title": "【コスプレ】タンクトップから覗く素肌にドキッ！「ガチアクタ」ギータがブカブカの爪付きボトムスで座り込む無防備な姿が可愛い【写真9枚】",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193444.html",
+      "summary": "台湾で見つけた美女コスプレイヤーを紹介します。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1823167.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "台湾で見つけた美女コスプレイヤーを紹介します。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1823167.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T03:30:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "41c1bb02fff40264",
+      "title": "ギラギラで気分が上がる「マツケン」グッズが、1月1日しまむら店舗で発売！役立つ雑貨ほか、オンライン限定”抱き枕”など多数ラインナップ",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193443.html",
+      "summary": "しまむらで「松平健（マツケン）」グッズが2027年1月1日店舗、1月4日オンラインストアにて販売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827125.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "しまむらで「松平健（マツケン）」グッズが2027年1月1日店舗、1月4日オンラインストアにて販売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827125.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T03:20:40.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "3f6c9261fd9ed9c3",
+      "title": "『ドラクエ』「はぐれメタルがあらわれた！」スライムたちの半立体クリアマグネットが再販決定、キングスライムやホイミスライムのセットも",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193442.html",
+      "summary": "『ドラゴンクエスト』シリーズより「スマイルスライム アクリルクリアマグネット」が2027年5月15日に再販！予約受付も開始。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827088.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『ドラゴンクエスト』シリーズより「スマイルスライム アクリルクリアマグネット」が2027年5月15日に再販！予約受付も開始。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827088.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T03:20:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "3d1769c0fb49b122",
+      "title": "『ガンダム ローグオービット』の量産型MSが続々公開！モノアイな「ガルム」、騎士風の「ジエルダ」、ジムっぽい「ゼーガン」",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193441.html",
+      "summary": "『GUNDAM ROGUE ORBIT』にて、「バウバラム」「ケリィース」「ガンダムヘリックス」の量産型らしきMSが公開！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827054.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『GUNDAM ROGUE ORBIT』にて、「バウバラム」「ケリィース」「ガンダムヘリックス」の量産型らしきMSが公開！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827054.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T03:05:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "3ac2411ff8f48881",
+      "title": "『ウマ娘』や『ダビスタ』だけなんてもったいない！年末年始は競馬場で運試しをしてみませんか",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193440.html",
+      "summary": "初心者でも怖くない！競馬場に母と行ってみました。",
+      "cover": "https://www.inside-games.jp/imgs/rss/1826815.png",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "初心者でも怖くない！競馬場に母と行ってみました。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1826815.png"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T02:50:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "02c67207c0f8b969",
+      "title": "「機動戦士ガンダムSEED FREEDOM」12月29日に地上波初放送！500カット以上アップデート、シンの「分身はこうやるんだぁぁっ！」同時視聴企画も実施",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193439.html",
+      "summary": "2027年1月15日に控える新作「機動戦士ガンダムSEED FREEDOM ZERO」の劇場公開に向けて、「SEED FREEDOM」が地上波初放送！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1818607.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2027年1月15日に控える新作「機動戦士ガンダムSEED FREEDOM ZERO」の劇場公開に向けて、「SEED FREEDOM」が地上波初放送！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1818607.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T02:30:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "00714966bea390c8",
+      "title": "サンシャイン池崎の結婚を、「To LOVEる」矢吹健太郎先生がイラストでお祝い！古手川唯が「じゃっ ジャスティス!!」",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193438.html",
+      "summary": "サンシャイン池崎さんの結婚を、矢吹健太郎先生が「感謝のジャスティス1万回配信を観る古手川唯」のイラストでお祝い！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827034.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "サンシャイン池崎さんの結婚を、矢吹健太郎先生が「感謝のジャスティス1万回配信を観る古手川唯」のイラストでお祝い！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827034.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T02:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "fe1c20c5bc4e6827",
+      "title": "「シナモロール」25周年記念トップスシリーズが、1月1日パシオスで発売！シナモンのいろいろな表情をデザイン、オンラインストア限定アイテムも用意",
+      "url": "https://www.inside-games.jp/article/2026/12/28/193437.html",
+      "summary": "パシオスで「シナモロール」25周年記念トップスシリーズが2027年1月1日より発売！",
+      "cover": "https://www.inside-games.jp/imgs/rss/1827019.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "パシオスで「シナモロール」25周年記念トップスシリーズが2027年1月1日より発売！"
+        },
+        {
+          "type": "image",
+          "url": "https://www.inside-games.jp/imgs/rss/1827019.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "inside-games",
+      "sourceName": "inside-games",
+      "category": "game",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T01:45:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.064Z"
+    },
+    {
+      "id": "d17b553ffd390f61",
+      "title": "「からくりサーカス」「結界師」「マギ」など7作品がサンデーうぇぶりで全話無料公開 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CUUxfQ1otZ1dJenlpcE9PaDZyZVZyZ3Nla2ExUzl2UXAxM3ozdGVFWWR6Z2wzWnB3TERVQm5CSEVZYk10NUx4UDRFUV8?oc=5",
+      "summary": "「からくりサーカス」「結界師」「マギ」など7作品がサンデーうぇぶりで全話無料公開 ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「からくりサーカス」「結界師」「マギ」など7作品がサンデーうぇぶりで全話無料公開 ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.552Z"
+    },
+    {
+      "id": "52f5239e7eb2ddc0",
+      "title": "「でんぢゃらすじーさん」全シリーズなどコロコロのギャグマンガ24作品が全話無料公開 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FNGNEcW1qTW1OVHNFdkhINWl2S3NqcHVfbGFtWXdYWWpXZVVHa0RQMTBLZHgtR3NZLXd0M3JxWFI0QkN3MFM2aHZDdU8?oc=5",
+      "summary": "「でんぢゃらすじーさん」全シリーズなどコロコロのギャグマンガ24作品が全話無料公開 ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「でんぢゃらすじーさん」全シリーズなどコロコロのギャグマンガ24作品が全話無料公開 ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.552Z"
+    },
+    {
+      "id": "ecb2ea4a1870a46c",
+      "title": "空気みたいと言われたので、魔法で本当に消えてみせた地味令嬢が居場所を見つける話（試し読みあり） - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91blRDUGtYSldULUtUN0x6Z1RfM0lKMjVOcUpxY0FWQ3N5Z3lZdE4tRDdaWmRkUzFwYk8xeE11UkhOanUyd2hNTDA0MDc?oc=5",
+      "summary": "空気みたいと言われたので、魔法で本当に消えてみせた地味令嬢が居場所を見つける話（試し読みあり） ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "空気みたいと言われたので、魔法で本当に消えてみせた地味令嬢が居場所を見つける話（試し読みあり） ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T04:17:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.552Z"
+    },
+    {
+      "id": "f9ebbc0025a97622",
+      "title": "女子高生のカルト教団への復讐劇「キキキル」2巻発売 ビッコミで1巻分を無料公開 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51SUptUHR2U2c5Rk93VDluMkVjV180NzRmRE5MSXNFNXUxRnZodzI4QUlsdTFmZXdVU085c2RYd293cEN1aHVUcDRqYVM?oc=5",
+      "summary": "女子高生のカルト教団への復讐劇「キキキル」2巻発売 ビッコミで1巻分を無料公開 ナタリー",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "女子高生のカルト教団への復讐劇「キキキル」2巻発売 ビッコミで1巻分を無料公開 ナタリー"
+        }
+      ],
+      "source": "natalie-comic",
+      "sourceName": "コミックナタリー",
+      "category": "manga",
+      "lang": "ja",
+      "weight": 0.8,
+      "publishedAt": "2026-12-28T04:29:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.552Z"
+    },
+    {
+      "id": "d4d26720d1c34d02",
+      "title": "「ちいかわ」こんがり日焼けした姿がハワイ限定ぬいぐるみに♪ パジャマ姿の総柄生地も登場！",
+      "url": "https://animeanime.jp/article/2026/12/28/106022.html",
+      "summary": "『ちいかわ』より、ハワイ限定の「日焼けちいかわ ぬいぐるみ」と、アニメのシーチング生地が登場。ぬいぐるみは2027年1月1日より一部のハワイABCストアにて、生地は12月22日より全国の手芸店にて順次発売中だ。",
+      "cover": "https://animeanime.jp/imgs/rss/973590.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『ちいかわ』より、ハワイ限定の「日焼けちいかわ ぬいぐるみ」と、アニメのシーチング生地が登場。ぬいぐるみは2027年1月1日より一部のハワイABCストアにて、生地は12月22日より全国の手芸店にて順次発売中だ。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/973590.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T03:45:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "d27d3e7fcf6e2461",
+      "title": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
+      "url": "https://animeanime.jp/article/2026/12/28/106021.html",
+      "summary": "2026年も、声優たちの熱演に心を揺さぶられるアニメが数多く登場した。『タコピーの原罪』上田麗奈の言葉にならない感情を表現した泣きの演技、『魔法騎士レイアース』佐倉綾音の第一声、『呪術廻戦』小松未可子＆井上麻里奈の胸を締めつける掛け合い――。筆者が声優の演技に震えた3つの名シーンを振り返る。",
+      "cover": "https://animeanime.jp/imgs/rss/974287.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年も、声優たちの熱演に心を揺さぶられるアニメが数多く登場した。『タコピーの原罪』上田麗奈の言葉にならない感情を表現した泣きの演技、『魔法騎士レイアース』佐倉綾音の第一声、『呪術廻戦』小松未可子＆井上麻里奈の胸を締めつける掛け合い――。筆者が声優の演技に震えた3つの名シーンを振り返る。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/974287.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T03:15:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "d02815decd18fbc0",
+      "title": "「発表！今年イチバン聴いた歌  ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
+      "url": "https://animeanime.jp/article/2026/12/28/106020.html",
+      "summary": "2026年12月28日（月）17時30分より放送される『発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～』のタイムテーブルと、披露される楽曲、特別企画内容が公開された。",
+      "cover": "https://animeanime.jp/imgs/rss/972546.png",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2026年12月28日（月）17時30分より放送される『発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～』のタイムテーブルと、披露される楽曲、特別企画内容が公開された。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/972546.png"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T03:11:40.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "982c46c6951d2ca8",
+      "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
+      "url": "https://animeanime.jp/article/2026/12/28/106019.html",
+      "summary": "劇場版『名探偵コナン』の30周年記念作品となる第30弾『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。これを記念する冬休み特別企画として、歴代の人気作品がBS日テレで3夜連続放送されることが決定した。12月28日に『名探偵コナン 黒鉄の魚影（サブマリン）』、12月29日に『名探偵コナン 天空の難破船（ロスト・シップ）』、12月30日に『名探偵コナン から紅の恋歌（ラブレター）』を届ける。",
+      "cover": "https://animeanime.jp/imgs/rss/971260.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "劇場版『名探偵コナン』の30周年記念作品となる第30弾『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。これを記念する冬休み特別企画として、歴代の人気作品がBS日テレで3夜連続放送されることが決定した。12月28日に『名探偵コナン 黒鉄の魚影（サブマリン）』、12月29日に『名探偵コナン 天空の難破船（ロスト・シップ）』、12月30日に『名探偵コナン から紅の恋歌（ラブレター）』を届ける。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/971260.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T03:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "95d71e2592c80407",
+      "title": "“おやすみ五条悟”「呪術廻戦」最強の呪術師を封印した特級呪物・獄門疆のボックス型アクスタ、ポーチなど4アイテムが登場♪ なんでも封印！",
+      "url": "https://animeanime.jp/article/2026/12/28/106018.html",
+      "summary": "「獄門疆、開門」あの特級呪物が手軽に持ち運べるアイテムになってプレバンに登場☆",
+      "cover": "https://animeanime.jp/imgs/rss/972962.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "「獄門疆、開門」あの特級呪物が手軽に持ち運べるアイテムになってプレバンに登場☆"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/972962.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T02:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "9381f5849072db66",
+      "title": "「ムーミン」コミックスの名場面がマグボトルに♪ ムーミンとスニフの掛け合いをデザイン！スモーキーパステル全4色",
+      "url": "https://animeanime.jp/article/2026/12/28/106017.html",
+      "summary": "『ムーミン』より、コミックスアートをデザインしたスクリューハンドル付きマグボトルが登場。ムーミンとスニフのやり取りを英字の吹き出しで描いた全4色の500mlボトルで、真空二重構造により飲み物の温かさ、冷たさをキープする。",
+      "cover": "https://animeanime.jp/imgs/rss/973430.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『ムーミン』より、コミックスアートをデザインしたスクリューハンドル付きマグボトルが登場。ムーミンとスニフのやり取りを英字の吹き出しで描いた全4色の500mlボトルで、真空二重構造により飲み物の温かさ、冷たさをキープする。"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/973430.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T01:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "912ccce38e1db2c5",
+      "title": "「デート・ア・ライブ」十香、狂三、六喰の“でびデコパーカー”がかわいいのじゃ☆ パーカーを脱いだ精霊にドッキドキ♪【くじコレ】",
+      "url": "https://animeanime.jp/article/2026/12/28/106016.html",
+      "summary": "『デート・ア・ライブⅤ』の夜刀神十香、時崎狂三、星宮六喰が、かわいい“でびデコパーカー”で登場！",
+      "cover": "https://animeanime.jp/imgs/rss/973839.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『デート・ア・ライブⅤ』の夜刀神十香、時崎狂三、星宮六喰が、かわいい“でびデコパーカー”で登場！"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/973839.jpg"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T00:00:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "8ed7a4428bc88a24",
+      "title": "「死亡遊戯で飯を食う。」幽鬼の大胆ビキニ、水着姿にドキドキ☆ 描き下ろしイラスト使用の「WEBくじ」が発売中♪",
+      "url": "https://animeanime.jp/article/2026/12/28/106015.html",
+      "summary": "『死亡遊戯で飯を食う。』の碧眼の少女・幽鬼が4種類の水着で「WEBくじ」に登場！",
+      "cover": "https://animeanime.jp/imgs/rss/973842.png",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "『死亡遊戯で飯を食う。』の碧眼の少女・幽鬼が4種類の水着で「WEBくじ」に登場！"
+        },
+        {
+          "type": "image",
+          "url": "https://animeanime.jp/imgs/rss/973842.png"
+        }
+      ],
+      "imageCount": 1,
+      "source": "animeanime",
+      "sourceName": "アニメ！アニメ！",
+      "category": "anime",
+      "lang": "ja",
+      "weight": 0.7,
+      "publishedAt": "2026-12-27T22:30:03.000Z",
+      "fetchedAt": "2026-12-28T05:00:10.968Z"
+    },
+    {
+      "id": "bc95a65cc44d73fe",
+      "title": "如何应对AI黑客攻击支付机构",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "c3b80b9f1c804b41",
+      "title": "小蜘蛛卢卡斯",
+      "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E8%9C%98%E8%9B%9B%E5%8D%A2%E5%8D%A1%E6%96%AF",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "19b72f97174a0139",
+      "title": "中国新航母弹射器为什么是歪的",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%88%AA%E6%AF%8D%E5%BC%B9%E5%B0%84%E5%99%A8%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E6%AD%AA%E7%9A%84",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "1644cc1aa74293fc",
+      "title": "古巴国家主席称不惜代价捍卫主权",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E7%A7%B0%E4%B8%8D%E6%83%9C%E4%BB%A3%E4%BB%B7%E6%8D%8D%E5%8D%AB%E4%B8%BB%E6%9D%83",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "ff064eb553b46d97",
+      "title": "特朗普拒签芯片管制法案",
+      "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "7d294b57c3ed4879",
+      "title": "萨伊契奇当选塞尔维亚总统",
+      "url": "https://search.bilibili.com/all?keyword=%E8%90%A8%E4%BC%8A%E5%A5%91%E5%A5%87%E5%BD%93%E9%80%89%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "b67a911a53a769fc",
+      "title": "测算GPT额度被砍多少",
+      "url": "https://search.bilibili.com/all?keyword=%E6%B5%8B%E7%AE%97GPT%E9%A2%9D%E5%BA%A6%E8%A2%AB%E7%A0%8D%E5%A4%9A%E5%B0%91",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "dcbe53cd6dbc1baf",
+      "title": "索尼退场后光盘时代走向落幕了吗",
+      "url": "https://search.bilibili.com/all?keyword=%E7%B4%A2%E5%B0%BC%E9%80%80%E5%9C%BA%E5%90%8E%E5%85%89%E7%9B%98%E6%97%B6%E4%BB%A3%E8%B5%B0%E5%90%91%E8%90%BD%E5%B9%95%E4%BA%86%E5%90%97",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "4bf1728d3249ecef",
+      "title": "杨瀚森登场即送大帽",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9D%A8%E7%80%9A%E6%A3%AE%E7%99%BB%E5%9C%BA%E5%8D%B3%E9%80%81%E5%A4%A7%E5%B8%BD",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "4916ed762b45e358",
+      "title": "曼联逃离降级区",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E9%80%83%E7%A6%BB%E9%99%8D%E7%BA%A7%E5%8C%BA",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "7c6b512ed1197010",
+      "title": "王者孙权喜羊羊联动皮肤",
+      "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E5%AD%99%E6%9D%83%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E7%9A%AE%E8%82%A4",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "4b9abef96a28079b",
+      "title": "王者高渐离灰太狼皮肤",
+      "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E9%AB%98%E6%B8%90%E7%A6%BB%E7%81%B0%E5%A4%AA%E7%8B%BC%E7%9A%AE%E8%82%A4",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "c518510af0d60b2c",
+      "title": "为了COS原神集齐了125个角色",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BA%86COS%E5%8E%9F%E7%A5%9E%E9%9B%86%E9%BD%90%E4%BA%86125%E4%B8%AA%E8%A7%92%E8%89%B2",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "a1d01736da817698",
+      "title": "AI能自创理论改进数学了吗",
+      "url": "https://search.bilibili.com/all?keyword=AI%E8%83%BD%E8%87%AA%E5%88%9B%E7%90%86%E8%AE%BA%E6%94%B9%E8%BF%9B%E6%95%B0%E5%AD%A6%E4%BA%86%E5%90%97",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "5c381104587b51a6",
+      "title": "一诺戈娅FMVP皮肤",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E8%AF%BA%E6%88%88%E5%A8%85FMVP%E7%9A%AE%E8%82%A4",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "ade5c63ff4a9c361",
+      "title": "许飞厉娜算是爽文大结局吗",
+      "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E7%AE%97%E6%98%AF%E7%88%BD%E6%96%87%E5%A4%A7%E7%BB%93%E5%B1%80%E5%90%97",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "69eadc75be98fb57",
+      "title": "白银之城全角色配装介绍",
+      "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E8%A7%92%E8%89%B2%E9%85%8D%E8%A3%85%E4%BB%8B%E7%BB%8D",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "ed90439d345440bf",
+      "title": "手绘火影手游鸣人图标进化",
+      "url": "https://search.bilibili.com/all?keyword=%E6%89%8B%E7%BB%98%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8%E9%B8%A3%E4%BA%BA%E5%9B%BE%E6%A0%87%E8%BF%9B%E5%8C%96",
+      "source": "bilibili-hot",
+      "sourceName": "B站热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "publishedAt": "2026-12-28T05:00:11.065Z",
+      "fetchedAt": "2026-12-28T05:00:11.065Z"
+    },
+    {
+      "id": "008c7990146e2172",
+      "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
+      "url": "https://www.bilibili.com/video/BV1PZ2WzyEU8",
+      "cover": "https://i1.hdslb.com/bfs/archive/56dbdc478cb41f82bd26b072c40f20652beee6ba.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/56dbdc478cb41f82bd26b072c40f20652beee6ba.jpg",
+          "alt": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 586166,
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "cbeb7d5fdfcd2541",
+      "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
+      "cover": "https://i0.hdslb.com/bfs/archive/9a65655235b967cbd167d14842dcad25b0facf7d.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/9a65655235b967cbd167d14842dcad25b0facf7d.jpg",
+          "alt": "假如你成了古偶剧里被连累的九族【AI全民制作人】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 832959,
+      "publishedAt": "2026-12-27T12:38:23.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "adf52ab9c1d6d29b",
+      "title": "⚡️骁龙完全体⚡️爆降10℃！8EE6能效暴力改造计划",
+      "url": "https://www.bilibili.com/video/BV1xp2jzsEt7",
+      "cover": "https://i1.hdslb.com/bfs/archive/24e005fb568e65677ff9918b4379ca878fc29973.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/24e005fb568e65677ff9918b4379ca878fc29973.jpg",
+          "alt": "⚡️骁龙完全体⚡️爆降10℃！8EE6能效暴力改造计划"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 396418,
+      "publishedAt": "2026-12-27T10:42:54.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "db26b2b5ef085a97",
+      "title": "隋坡的年度top10？！",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+      "cover": "https://i0.hdslb.com/bfs/archive/abe82e740099a0378e55a840c295311cbce49efa.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/abe82e740099a0378e55a840c295311cbce49efa.jpg",
+          "alt": "隋坡的年度top10？！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 147578,
+      "publishedAt": "2026-12-28T03:30:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "bc660765d047af47",
+      "title": "手绘785张！跑起来吧鸣人！",
+      "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
+      "cover": "https://i0.hdslb.com/bfs/archive/014209f51953957a3cca58e4ff9bae641dca7a11.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/014209f51953957a3cca58e4ff9bae641dca7a11.jpg",
+          "alt": "手绘785张！跑起来吧鸣人！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 1237113,
+      "publishedAt": "2026-12-27T10:12:02.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "aa9113cabe72bbac",
+      "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1p42jzQEK7",
+      "cover": "https://i2.hdslb.com/bfs/archive/ce62624f58100fbdf5c642c6f8b04d62d64912fc.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/ce62624f58100fbdf5c642c6f8b04d62d64912fc.jpg",
+          "alt": "互相暗恋的爱情【可灵AI动画百万挑战赛】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 380162,
+      "publishedAt": "2026-12-27T10:01:25.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "cf32ef62e3149744",
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+      "cover": "https://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg",
+          "alt": "《绝区零》卡芙卡角色展示 | 蛛丝码迹"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 194453,
+      "publishedAt": "2026-12-28T04:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "0d3404c92115acab",
+      "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
+      "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
+      "cover": "https://i1.hdslb.com/bfs/archive/a6dee0954ef0abdb3bddc6de6a8a01855047d80a.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/a6dee0954ef0abdb3bddc6de6a8a01855047d80a.jpg",
+          "alt": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 665626,
+      "publishedAt": "2026-12-27T09:11:42.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "284118db3c22c0bd",
+      "title": "新三国up锐评老三国35：老来多惊梦，似有献刀人",
+      "url": "https://www.bilibili.com/video/BV1662nzbENh",
+      "cover": "https://i0.hdslb.com/bfs/archive/8df8e3d8dd87f775d598f71cbdf1b53fec07ae88.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/8df8e3d8dd87f775d598f71cbdf1b53fec07ae88.jpg",
+          "alt": "新三国up锐评老三国35：老来多惊梦，似有献刀人"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 132052,
+      "publishedAt": "2026-12-28T02:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "38e36f4c4cc5172e",
+      "title": "送的4个小弟，开局就被我整死了2个【剑与王国】",
+      "url": "https://www.bilibili.com/video/BV1uQ25zoEC6",
+      "cover": "https://i2.hdslb.com/bfs/archive/1ec7f247352d0488a7251c16b63e7a27f748f6bc.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/1ec7f247352d0488a7251c16b63e7a27f748f6bc.jpg",
+          "alt": "送的4个小弟，开局就被我整死了2个【剑与王国】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 172301,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "f60727fc09e8cfde",
+      "title": "《鸣潮》过场动画 | 旧日的黄昏",
+      "url": "https://www.bilibili.com/video/BV1sdSJzgEy1",
+      "cover": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+          "alt": "《鸣潮》过场动画 | 旧日的黄昏"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 339863,
+      "publishedAt": "2026-12-27T04:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "28c676213ca81e03",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "cover": "https://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg",
+          "alt": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 172374,
+      "publishedAt": "2026-12-27T15:00:18.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "82ca967e96ac3e60",
+      "title": "舌尖上的中庭【亚隆蒂兰人篇】【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1RtS4zkEhG",
+      "cover": "https://i2.hdslb.com/bfs/archive/96a4e3a50e28086e576e2e6a5bc5bea6c43ae90d.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/96a4e3a50e28086e576e2e6a5bc5bea6c43ae90d.jpg",
+          "alt": "舌尖上的中庭【亚隆蒂兰人篇】【AI全民制作人】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-popular",
+      "sourceName": "B站热门视频",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.7,
+      "hotValue": 974344,
+      "publishedAt": "2026-12-24T07:04:57.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.164Z"
+    },
+    {
+      "id": "e97bc120fd5d6902",
+      "title": "2027春晚小品《心病》- 烂梗篇",
+      "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
+      "cover": "https://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg",
+          "alt": "2027春晚小品《心病》- 烂梗篇"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 3523871,
+      "publishedAt": "2026-12-24T03:22:57.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "3aeb5c9d4ecd047f",
+      "title": "不该让奶奶看b站的",
+      "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
+      "cover": "https://i2.hdslb.com/bfs/archive/77fa3b47efc427945409018c880c74c748d72997.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/77fa3b47efc427945409018c880c74c748d72997.jpg",
+          "alt": "不该让奶奶看b站的"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 2301155,
+      "publishedAt": "2026-12-26T09:02:45.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "10cae6d524ac8eb7",
+      "title": "沈腾·斯内普与魁地奇比赛",
+      "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
+      "cover": "https://i1.hdslb.com/bfs/archive/8bb64541042f1eddea0ce7282347514c5ef5ecbf.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/8bb64541042f1eddea0ce7282347514c5ef5ecbf.jpg",
+          "alt": "沈腾·斯内普与魁地奇比赛"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 6434876,
+      "publishedAt": "2026-12-24T11:13:42.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "ded47088f2b6186a",
+      "title": "侠客行",
+      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
+      "cover": "https://i2.hdslb.com/bfs/archive/ff737a14f4b1e458de8141f7a35015b6f43065ad.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/ff737a14f4b1e458de8141f7a35015b6f43065ad.jpg",
+          "alt": "侠客行"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 2196276,
+      "publishedAt": "2026-12-25T01:32:11.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "b1aeb184c5905966",
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "cover": "https://i0.hdslb.com/bfs/archive/051959e0fbe708838d618c19fb0f33f31a87853e.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/051959e0fbe708838d618c19fb0f33f31a87853e.jpg",
+          "alt": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1856932,
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "af2fe9b9c311919b",
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "cover": "https://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/0e65bddf00c7cfac4b441f7b126741138f8387e6.jpg",
+          "alt": "和Links徒步三天，拍出了影视飓风最长的一期"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 3590447,
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "096c5f991d4e077b",
+      "title": "“祖国会记得我们，亲人会感激我们！\"",
+      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
+      "cover": "https://i2.hdslb.com/bfs/archive/e986f2a9884bf39e09f3a9ee62b8527dc167bfe5.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/e986f2a9884bf39e09f3a9ee62b8527dc167bfe5.jpg",
+          "alt": "“祖国会记得我们，亲人会感激我们！\""
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 2424254,
+      "publishedAt": "2026-12-24T03:50:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "a53cad63b91e5545",
+      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+      "cover": "https://i0.hdslb.com/bfs/archive/280296e77d2fb5a457d39570051ca64e666fa6be.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/280296e77d2fb5a457d39570051ca64e666fa6be.jpg",
+          "alt": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 5798240,
+      "publishedAt": "2026-12-24T04:25:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "32751d8b4656c56d",
+      "title": "请停留3秒，为毛主席献花，今天是毛泽东同志诞辰133周年（编辑：嘉忆）",
+      "url": "https://www.bilibili.com/video/BV17jUjzjEMV",
+      "cover": "https://i2.hdslb.com/bfs/archive/1457084386677c735dc2d16117bd312ca2335e1e.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/1457084386677c735dc2d16117bd312ca2335e1e.jpg",
+          "alt": "请停留3秒，为毛主席献花，今天是毛泽东同志诞辰133周年（编辑：嘉忆）"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 966089,
+      "publishedAt": "2026-12-25T16:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "56fa719e6adc1980",
+      "title": "《旋转の餐厅》",
+      "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
+      "cover": "https://i2.hdslb.com/bfs/archive/6f66959787b1ba97adba3890a37ee2fed25d4d31.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/6f66959787b1ba97adba3890a37ee2fed25d4d31.jpg",
+          "alt": "《旋转の餐厅》"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 3311088,
+      "publishedAt": "2026-12-25T06:59:18.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "15d573f929b71bdb",
+      "title": "《猫咪代码开源》",
+      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+      "cover": "https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg",
+          "alt": "《猫咪代码开源》"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 7035160,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "4fee5fb563d00797",
+      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
+      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
+      "cover": "https://i1.hdslb.com/bfs/archive/4cedd0765f75c49927815fa624fac91303c71000.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/4cedd0765f75c49927815fa624fac91303c71000.jpg",
+          "alt": "当搜打撤遇上无畏契约手游，会发生什么？"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 502439,
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "556ab784694c5f66",
+      "title": "蒲公英不屈",
+      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
+      "cover": "https://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i1.hdslb.com/bfs/archive/60810c72f1035da72d650581cb0cf7fcefab1765.jpg",
+          "alt": "蒲公英不屈"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 4300948,
+      "publishedAt": "2026-12-25T11:41:08.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "ac34a6bec0164ea0",
+      "title": "做题王，遇到不会做的题你会怎么办？",
+      "url": "https://www.bilibili.com/video/BV1HyS3z1Er6",
+      "cover": "https://i2.hdslb.com/bfs/archive/3a849f10e49ab49d2629c9115c5c5245b3e55ebe.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/3a849f10e49ab49d2629c9115c5c5245b3e55ebe.jpg",
+          "alt": "做题王，遇到不会做的题你会怎么办？"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 863508,
+      "publishedAt": "2026-12-25T14:44:33.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "7d176ca990f9148b",
+      "title": "这节体育课，咱们上体育！！！",
+      "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
+      "cover": "https://i0.hdslb.com/bfs/archive/3f41eeda36b83fd940cb31dffe5bbb7be1c3f823.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/3f41eeda36b83fd940cb31dffe5bbb7be1c3f823.jpg",
+          "alt": "这节体育课，咱们上体育！！！"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 3939622,
+      "publishedAt": "2026-12-25T05:09:20.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "380bcab34bed7295",
+      "title": "在这个小镇，每个人出生自带稀有度",
+      "url": "https://www.bilibili.com/video/BV1EAStzUEA2",
+      "cover": "https://i0.hdslb.com/bfs/archive/21131460cdd5acc07826ab75ba100018b180ed6e.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i0.hdslb.com/bfs/archive/21131460cdd5acc07826ab75ba100018b180ed6e.jpg",
+          "alt": "在这个小镇，每个人出生自带稀有度"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1244244,
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "086736841c48de66",
+      "title": "哇哦~你跳的真扎啤",
+      "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
+      "cover": "https://i2.hdslb.com/bfs/archive/83c11aac694b7b352ba9fd34b05a1fec49cda483.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/83c11aac694b7b352ba9fd34b05a1fec49cda483.jpg",
+          "alt": "哇哦~你跳的真扎啤"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1798551,
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "f551d82d0933800f",
+      "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
+      "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
+      "cover": "https://i2.hdslb.com/bfs/archive/791cc64bde9376783ff45e7102147e4ded61f89c.jpg",
+      "blocks": [
+        {
+          "type": "image",
+          "url": "https://i2.hdslb.com/bfs/archive/791cc64bde9376783ff45e7102147e4ded61f89c.jpg",
+          "alt": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......"
+        }
+      ],
+      "imageCount": 1,
+      "source": "bilibili-ranking",
+      "sourceName": "B站全站日榜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 2329201,
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "fetchedAt": "2026-12-28T05:00:11.185Z"
+    },
+    {
+      "id": "d9d3334b137072ad",
+      "title": "男子为讨吉利在新房放烟花女儿气炸",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 2050445,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "4b0524b05cc2bed2",
+      "title": "陕西34岁高中教师坠亡",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%99%95%E8%A5%BF34%E5%B2%81%E9%AB%98%E4%B8%AD%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1558710,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "a8a9fb3c360bd65e",
+      "title": "冬季户外运动释放文旅消费新活力",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%86%AC%E5%AD%A3%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E9%87%8A%E6%94%BE%E6%96%87%E6%97%85%E6%B6%88%E8%B4%B9%E6%96%B0%E6%B4%BB%E5%8A%9B%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1223611,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "1bda7a4d5577b9af",
+      "title": "DeepSeek研究员自曝将失业",
+      "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E8%87%AA%E6%9B%9D%E5%B0%86%E5%A4%B1%E4%B8%9A%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1203980,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "ebb9e07bfd777a9d",
+      "title": "王者喜羊羊联动原班人马",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%8A%A8%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 1101887,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "2293c35986806cfb",
+      "title": "羊了个羊成被执行人",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A%E6%88%90%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 687300,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "04b2d6f1e634b4d3",
+      "title": "赵冬苓 生子当如青稚",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E5%86%AC%E8%8B%93%20%E7%94%9F%E5%AD%90%E5%BD%93%E5%A6%82%E9%9D%92%E7%A8%9A%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 678274,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "6f01ea68b872c8ca",
+      "title": "千万别穿珊瑚绒睡衣做饭了",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%83%E4%B8%87%E5%88%AB%E7%A9%BF%E7%8F%8A%E7%91%9A%E7%BB%92%E7%9D%A1%E8%A1%A3%E5%81%9A%E9%A5%AD%E4%BA%86%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 655180,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "01b95bdffbde8481",
+      "title": "紫色大丽花",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 550019,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "82d3b8439ae59165",
+      "title": "金枝欲孽掌心雪",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%9E%9D%E6%AC%B2%E5%AD%BD%E6%8E%8C%E5%BF%83%E9%9B%AA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 548241,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "7f637db2912117d4",
+      "title": "演员杨采钰和丈夫张弘正",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%BC%94%E5%91%98%E6%9D%A8%E9%87%87%E9%92%B0%E5%92%8C%E4%B8%88%E5%A4%AB%E5%BC%A0%E5%BC%98%E6%AD%A3%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 548229,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "f0b354313a243293",
+      "title": "米津玄师疑似发表不当言论",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%88%E7%96%91%E4%BC%BC%E5%8F%91%E8%A1%A8%E4%B8%8D%E5%BD%93%E8%A8%80%E8%AE%BA%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 547981,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "5a7b94bfe7dd6fe1",
+      "title": "大疆竞业纠纷取证手段被认定正当",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E7%96%86%E7%AB%9E%E4%B8%9A%E7%BA%A0%E7%BA%B7%E5%8F%96%E8%AF%81%E6%89%8B%E6%AE%B5%E8%A2%AB%E8%AE%A4%E5%AE%9A%E6%AD%A3%E5%BD%93%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 547679,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "13e138270e0660c9",
+      "title": "许飞 退群",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%20%E9%80%80%E7%BE%A4%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 547209,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "f1a7ccc85594766a",
+      "title": "时代峰峻发严正声明",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%E5%8F%91%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 546931,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "a9f94657131b4539",
+      "title": "女教师遭多名男生围堵画面曝光",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E7%94%B7%E7%94%9F%E5%9B%B4%E5%A0%B5%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 543801,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "2903d060b665ab82",
+      "title": "海南省省长要求查清谁在通风报信",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%8D%97%E7%9C%81%E7%9C%81%E9%95%BF%E8%A6%81%E6%B1%82%E6%9F%A5%E6%B8%85%E8%B0%81%E5%9C%A8%E9%80%9A%E9%A3%8E%E6%8A%A5%E4%BF%A1%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 525098,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "ad8f9c4716b19b29",
+      "title": "华山负债80亿门票钱不归自己",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E5%B1%B1%E8%B4%9F%E5%80%BA80%E4%BA%BF%E9%97%A8%E7%A5%A8%E9%92%B1%E4%B8%8D%E5%BD%92%E8%87%AA%E5%B7%B1%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 521393,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "866ab5f798285019",
+      "title": "米村拌饭回应员工被罚站",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E5%9B%9E%E5%BA%94%E5%91%98%E5%B7%A5%E8%A2%AB%E7%BD%9A%E7%AB%99%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 505250,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "b5a3eccc9725caae",
+      "title": "黄轩演长生不刻意扮傻",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E8%BD%A9%E6%BC%94%E9%95%BF%E7%94%9F%E4%B8%8D%E5%88%BB%E6%84%8F%E6%89%AE%E5%82%BB%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 489077,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "5ab67f92c7fbab34",
+      "title": "34岁教师坠亡高中曾涉生命健康纠纷",
+      "url": "https://s.weibo.com/weibo?q=%2334%E5%B2%81%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%E9%AB%98%E4%B8%AD%E6%9B%BE%E6%B6%89%E7%94%9F%E5%91%BD%E5%81%A5%E5%BA%B7%E7%BA%A0%E7%BA%B7%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 476784,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "d4ef6e95cf149737",
+      "title": "青稚 破圈",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%20%E7%A0%B4%E5%9C%88%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 461440,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "dfde0358576aadfa",
+      "title": "孙千Burberry官宣照",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%8D%83Burberry%E5%AE%98%E5%AE%A3%E7%85%A7%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 445660,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "9cb6889c7e38667e",
+      "title": "杨采钰张弘正没办婚礼",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E9%87%87%E9%92%B0%E5%BC%A0%E5%BC%98%E6%AD%A3%E6%B2%A1%E5%8A%9E%E5%A9%9A%E7%A4%BC%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 405716,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "47d80503b0fa03e5",
+      "title": "官方回应陕西男教师在家中坠楼",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E9%99%95%E8%A5%BF%E7%94%B7%E6%95%99%E5%B8%88%E5%9C%A8%E5%AE%B6%E4%B8%AD%E5%9D%A0%E6%A5%BC%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 405021,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "6946a32b7b043d4d",
+      "title": "奉劝大家旧车千万不要卖",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%89%E5%8A%9D%E5%A4%A7%E5%AE%B6%E6%97%A7%E8%BD%A6%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E5%8D%96%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 401421,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
+    },
+    {
+      "id": "a61a86be1da73160",
+      "title": "高中教师坠亡当地成立调查组",
+      "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E4%B8%AD%E6%95%99%E5%B8%88%E5%9D%A0%E4%BA%A1%E5%BD%93%E5%9C%B0%E6%88%90%E7%AB%8B%E8%B0%83%E6%9F%A5%E7%BB%84%23",
+      "source": "weibo-hot",
+      "sourceName": "微博热搜",
+      "category": "general",
+      "lang": "zh",
+      "weight": 0.6,
+      "hotValue": 389677,
+      "publishedAt": "2026-12-28T05:00:12.561Z",
+      "fetchedAt": "2026-12-28T05:00:12.561Z"
     }
   ],
   "sources": [
@@ -4519,111 +6979,110 @@
       "source": "ann-news",
       "ok": true,
       "count": 20,
-      "durationMs": 522
+      "durationMs": 91
     },
     {
       "source": "ann-all",
       "ok": true,
       "count": 15,
-      "durationMs": 111
+      "durationMs": 76
     },
     {
       "source": "animecorner",
       "ok": true,
       "count": 15,
-      "durationMs": 147
+      "durationMs": 105
     },
     {
       "source": "animeherald",
       "ok": true,
       "count": 10,
-      "durationMs": 1563
+      "durationMs": 1890
     },
     {
       "source": "anitrendz",
       "ok": true,
       "count": 10,
-      "durationMs": 512
+      "durationMs": 427
     },
     {
       "source": "mal-news",
       "ok": true,
       "count": 10,
-      "durationMs": 277
+      "durationMs": 260
     },
     {
       "source": "crunchyroll-news",
       "ok": true,
       "count": 10,
-      "durationMs": 584
+      "durationMs": 445,
+      "retried": true
     },
     {
       "source": "google-anime-news",
       "ok": true,
       "count": 10,
-      "durationMs": 578
+      "durationMs": 395
     },
     {
       "source": "4gamer",
       "ok": true,
       "count": 15,
-      "durationMs": 1107
+      "durationMs": 1293
     },
     {
       "source": "automaton",
       "ok": true,
       "count": 10,
-      "durationMs": 135
+      "durationMs": 76
     },
     {
       "source": "inside-games",
       "ok": true,
       "count": 10,
-      "durationMs": 1072
+      "durationMs": 1076
     },
     {
       "source": "natalie-comic",
       "ok": true,
       "count": 15,
-      "durationMs": 533
+      "durationMs": 445
     },
     {
       "source": "animeanime",
       "ok": true,
       "count": 10,
-      "durationMs": 1231
+      "durationMs": 416
     },
     {
       "source": "bangumi-calendar",
       "ok": true,
       "count": 14,
-      "durationMs": 938
+      "durationMs": 216
     },
     {
       "source": "bilibili-hot",
       "ok": true,
       "count": 30,
-      "durationMs": 618
+      "durationMs": 449
     },
     {
       "source": "bilibili-popular",
       "ok": true,
       "count": 20,
-      "durationMs": 506
+      "durationMs": 554
     },
     {
       "source": "bilibili-ranking",
-      "ok": false,
-      "count": 0,
-      "error": "bili code=-352 -352",
-      "durationMs": 229,
-      "retried": true
+      "ok": true,
+      "count": 20,
+      "durationMs": 895
     },
     {
       "source": "weibo-hot",
       "ok": true,
-      "count": 29,
-      "durationMs": 1073
+      "count": 28,
+      "durationMs": 1302
     }
   ]
 }
